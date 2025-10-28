@@ -1,5 +1,6 @@
 'use client';
 
+import { useEffect } from 'react';
 import { Check, Zap, Target, Calculator, Calendar, Sparkles } from 'lucide-react';
 
 interface HeroProps {
@@ -8,6 +9,20 @@ interface HeroProps {
 }
 
 export default function Hero({ onBookCall, onCalculate }: HeroProps) {
+  useEffect(() => {
+    // Load Calendly widget script for embedded calendar
+    const script = document.createElement('script');
+    script.src = 'https://assets.calendly.com/assets/external/widget.js';
+    script.async = true;
+    document.body.appendChild(script);
+
+    return () => {
+      // Cleanup script on unmount
+      if (document.body.contains(script)) {
+        document.body.removeChild(script);
+      }
+    };
+  }, []);
   return (
     <section id="hero" className="relative pt-32 pb-24 md:pt-40 md:pb-32 overflow-hidden">
       {/* Background Gradient */}
@@ -105,24 +120,12 @@ export default function Hero({ onBookCall, onCalculate }: HeroProps) {
               No sales pitch. We'll map your highest-ROI automation opportunities.
             </p>
 
-            {/* Calendly Placeholder / Embed */}
-            <div className="bg-slate-100 rounded-lg p-8 min-h-[400px] flex items-center justify-center border-2 border-dashed border-slate-300">
-              <div className="text-center space-y-4">
-                <Calendar className="w-16 h-16 text-teal mx-auto" aria-hidden="true" />
-                <p className="text-slate-600 font-medium">
-                  Calendar widget will appear here
-                </p>
-                <p className="text-sm text-slate-500">
-                  (Add your Calendly embed code)
-                </p>
-                <button
-                  onClick={onBookCall}
-                  className="px-6 py-3 bg-teal-bright text-white rounded-lg font-semibold hover:bg-teal-dark transition-all"
-                >
-                  Book Now
-                </button>
-              </div>
-            </div>
+            {/* Calendly Inline Widget */}
+            <div
+              className="calendly-inline-widget"
+              data-url="https://calendly.com/jasonriello-corereceptionai/30min"
+              style={{ minWidth: '320px', height: '500px' }}
+            />
 
             {/* Trust Indicators */}
             <div className="space-y-2 pt-4">
