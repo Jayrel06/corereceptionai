@@ -1,8 +1,10 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Calculator, Calendar, Mail, ChevronDown } from 'lucide-react';
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
+import { trackEvent } from '@/lib/analytics';
+import { logEvent } from '@/lib/selfHostedAnalytics';
 
 interface ROICalculatorProps {
   onBookCall: () => void;
@@ -41,8 +43,16 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps) {
   const [currentConversion, setCurrentConversion] = useState<number>(2);
   const [adminHours, setAdminHours] = useState<number>(15);
   const [hourlyValue, setHourlyValue] = useState<number>(75);
+  const [calculatorStarted, setCalculatorStarted] = useState<boolean>(false);
 
   const handleIndustryChange = (newIndustry: string) => {
+    // Track first interaction with calculator
+    if (!calculatorStarted) {
+      setCalculatorStarted(true);
+      trackEvent('roi_calculator_start', { industry: newIndustry });
+      logEvent('roi_calculator_start', { industry: newIndustry });
+    }
+
     setIndustry(newIndustry);
     const data = industries[newIndustry];
     setAvgJobValue(data.avgJob);

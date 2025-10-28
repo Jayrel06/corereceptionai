@@ -2,16 +2,28 @@
 
 import { useEffect } from 'react';
 import { X, Calendar } from 'lucide-react';
+import { trackEvent } from '@/lib/analytics';
+import { logEvent } from '@/lib/selfHostedAnalytics';
 
 interface CalendlyModalProps {
   isOpen: boolean;
   onClose: () => void;
+  source?: string; // Track where the modal was opened from
 }
 
-export default function CalendlyModal({ isOpen, onClose }: CalendlyModalProps) {
+export default function CalendlyModal({ isOpen, onClose, source = 'unknown' }: CalendlyModalProps) {
   useEffect(() => {
-    // Load Calendly widget script
+    // Load Calendly widget script and track modal open
     if (isOpen) {
+      // Track modal open event
+      trackEvent('calendly_modal_open', {
+        source: source,
+        timestamp: new Date().toISOString(),
+      });
+      logEvent('calendly_modal_open', {
+        source: source,
+      });
+
       const script = document.createElement('script');
       script.src = 'https://assets.calendly.com/assets/external/widget.js';
       script.async = true;
@@ -24,7 +36,7 @@ export default function CalendlyModal({ isOpen, onClose }: CalendlyModalProps) {
         }
       };
     }
-  }, [isOpen]);
+  }, [isOpen, source]);
 
   if (!isOpen) return null;
 
