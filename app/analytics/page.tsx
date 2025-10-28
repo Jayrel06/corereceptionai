@@ -277,7 +277,9 @@ export default function AnalyticsDashboard() {
                     />
                     {isDropoff && (
                       <div className="absolute right-2 top-1/2 -translate-y-1/2">
-                        <AlertCircle className="w-4 h-4 text-white" title="Significant drop-off" />
+                        <span title="Significant drop-off">
+                          <AlertCircle className="w-4 h-4 text-white" />
+                        </span>
                       </div>
                     )}
                   </div>
