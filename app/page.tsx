@@ -10,6 +10,7 @@ import Services from '@/components/Services';
 import Industries from '@/components/Industries';
 import ROICalculator from '@/components/ROICalculator';
 import BeforeAfter from '@/components/BeforeAfter';
+import Founder from '@/components/Founder';
 import FAQ from '@/components/FAQ';
 import TechnicalCredibility from '@/components/TechnicalCredibility';
 import FinalCTA from '@/components/FinalCTA';
@@ -77,6 +78,9 @@ export default function Home() {
 
       {/* Before/After */}
       <BeforeAfter />
+
+      {/* Founder */}
+      <Founder onBookCall={handleBookCall} />
 
       {/* FAQ */}
       <FAQ />

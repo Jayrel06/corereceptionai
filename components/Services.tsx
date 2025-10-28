@@ -11,6 +11,7 @@ export default function Services({ onBookCall }: ServicesProps) {
     {
       icon: Globe,
       badge: 'FASTEST ROI',
+      gradient: 'from-cyan-500 to-blue-500',
       popular: false,
       name: 'Professional Website + AI Chat',
       price: '$1,000-$3,000',
@@ -28,6 +29,7 @@ export default function Services({ onBookCall }: ServicesProps) {
     {
       icon: Phone,
       badge: 'MOST POPULAR',
+      gradient: 'from-teal-500 to-emerald-500',
       popular: true,
       name: '24/7 AI Receptionist',
       price: '$1,000 setup',
@@ -45,6 +47,7 @@ export default function Services({ onBookCall }: ServicesProps) {
     {
       icon: Workflow,
       badge: 'HIGHEST VALUE',
+      gradient: 'from-purple-500 to-pink-500',
       popular: false,
       name: 'Workflow Automation',
       price: '$5,000-$15,000',
@@ -62,6 +65,7 @@ export default function Services({ onBookCall }: ServicesProps) {
     {
       icon: Rocket,
       badge: 'ENTERPRISE',
+      gradient: 'from-amber-500 to-orange-500',
       popular: false,
       name: 'Full AI Transformation',
       price: '$10,000-$50,000',
@@ -98,24 +102,34 @@ export default function Services({ onBookCall }: ServicesProps) {
             return (
               <div
                 key={index}
-                className={`relative bg-white rounded-xl p-6 ${
+                className={`relative bg-white rounded-2xl p-6 transition-all ${
                   service.popular
-                    ? 'ring-2 ring-teal-500 shadow-xl'
-                    : 'border border-slate-200 hover:shadow-lg transition-shadow'
+                    ? 'ring-2 ring-teal-500 shadow-2xl scale-105 lg:scale-110'
+                    : 'border border-slate-200 hover:shadow-xl hover:border-slate-300'
                 }`}
               >
                 {service.popular && (
-                  <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 px-3 py-1 bg-teal-500 text-white text-xs font-bold rounded-full">
-                    MOST POPULAR
+                  <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 px-4 py-1.5 bg-gradient-to-r from-teal-500 to-emerald-500 text-white text-xs font-bold rounded-full shadow-lg flex items-center gap-1">
+                    <span className="text-lg">✦</span> MOST POPULAR
                   </div>
                 )}
 
-                <Icon className="w-10 h-10 text-teal-500 mb-4" />
-                <div className="text-xs text-slate-500 font-medium mb-2">{service.badge}</div>
+                {/* Icon with gradient background */}
+                <div className={`inline-flex items-center justify-center w-14 h-14 rounded-xl bg-gradient-to-br ${service.gradient} mb-4 shadow-lg`}>
+                  <Icon className="w-7 h-7 text-white" />
+                </div>
+
+                <div className={`inline-block px-2 py-1 text-xs font-bold rounded mb-3 bg-gradient-to-r ${service.gradient} bg-clip-text text-transparent`}>
+                  {service.badge}
+                </div>
+
                 <h3 className="text-xl font-bold text-navy-900 mb-2">{service.name}</h3>
-                <div className="text-2xl font-bold text-teal-500 mb-1">{service.price}</div>
-                <div className="text-sm text-slate-600 mb-4">{service.recurring}</div>
-                <div className="text-sm text-slate-500 mb-4">{service.timeline}</div>
+
+                <div className={`text-2xl font-bold mb-1 bg-gradient-to-r ${service.gradient} bg-clip-text text-transparent`}>
+                  {service.price}
+                </div>
+                <div className="text-sm text-slate-600 mb-2">{service.recurring}</div>
+                <div className="text-sm text-teal-600 font-medium mb-4">{service.timeline}</div>
                 <p className="text-sm text-slate-700 mb-4">{service.description}</p>
 
                 <ul className="space-y-2 mb-6">
@@ -127,14 +141,16 @@ export default function Services({ onBookCall }: ServicesProps) {
                   ))}
                 </ul>
 
-                <div className="text-xs text-slate-500 mb-4">Best for: {service.bestFor}</div>
+                <div className="text-xs text-slate-500 mb-4">
+                  <span className="font-semibold">Best for:</span> {service.bestFor}
+                </div>
 
                 {onBookCall && (
                   <button
                     onClick={onBookCall}
-                    className={`w-full py-2 rounded-lg font-semibold flex items-center justify-center gap-2 ${
+                    className={`w-full py-3 rounded-lg font-semibold flex items-center justify-center gap-2 transition-all ${
                       service.popular
-                        ? 'bg-teal-500 text-white hover:bg-teal-600'
+                        ? `bg-gradient-to-r ${service.gradient} text-white hover:shadow-lg hover:scale-105`
                         : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
                     }`}
                   >
@@ -148,24 +164,30 @@ export default function Services({ onBookCall }: ServicesProps) {
         </div>
 
         {/* Bottom Trust Section */}
-        <div className="bg-slate-50 rounded-xl p-8 max-w-4xl mx-auto">
-          <h3 className="text-2xl font-bold text-navy-900 text-center mb-8">
+        <div className="bg-gradient-to-br from-slate-50 to-slate-100 rounded-2xl p-10 max-w-4xl mx-auto shadow-lg border border-slate-200">
+          <h3 className="text-2xl font-bold text-navy-900 text-center mb-10">
             Why Service Businesses Choose CoreReceptionAI
           </h3>
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid md:grid-cols-3 gap-8">
             <div className="text-center">
-              <Clock className="w-12 h-12 text-teal-500 mx-auto mb-3" />
-              <p className="font-bold text-navy-900 mb-2">Fast Implementation</p>
+              <div className="inline-flex items-center justify-center w-16 h-16 rounded-xl bg-gradient-to-br from-teal-500 to-emerald-500 mx-auto mb-4 shadow-lg">
+                <Clock className="w-8 h-8 text-white" />
+              </div>
+              <p className="font-bold text-navy-900 mb-2 text-lg">Fast Implementation</p>
               <p className="text-sm text-slate-600">Start seeing results in days, not months</p>
             </div>
             <div className="text-center">
-              <Shield className="w-12 h-12 text-teal-500 mx-auto mb-3" />
-              <p className="font-bold text-navy-900 mb-2">You Own Everything</p>
+              <div className="inline-flex items-center justify-center w-16 h-16 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-500 mx-auto mb-4 shadow-lg">
+                <Shield className="w-8 h-8 text-white" />
+              </div>
+              <p className="font-bold text-navy-900 mb-2 text-lg">You Own Everything</p>
               <p className="text-sm text-slate-600">No vendor lock-in. All systems are yours.</p>
             </div>
             <div className="text-center">
-              <TrendingUp className="w-12 h-12 text-teal-500 mx-auto mb-3" />
-              <p className="font-bold text-navy-900 mb-2">Proven ROI</p>
+              <div className="inline-flex items-center justify-center w-16 h-16 rounded-xl bg-gradient-to-br from-purple-500 to-pink-500 mx-auto mb-4 shadow-lg">
+                <TrendingUp className="w-8 h-8 text-white" />
+              </div>
+              <p className="font-bold text-navy-900 mb-2 text-lg">Proven ROI</p>
               <p className="text-sm text-slate-600">Average 425% return in first year</p>
             </div>
           </div>
