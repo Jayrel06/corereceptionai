@@ -1,261 +1,253 @@
 'use client';
 
-import { Globe, Phone, Target, Zap } from 'lucide-react';
-import { useState } from 'react';
+import { Check, Phone, Workflow, Rocket, ArrowRight, Shield, TrendingUp, Clock } from 'lucide-react';
 
-export default function Services() {
-  const [expandedCard, setExpandedCard] = useState<number | null>(null);
+interface ServicesProps {
+  onBookCall?: () => void;
+}
 
-  const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  };
-
-  const services = [
-    {
-      icon: Globe,
-      title: 'Website + AI Assistant',
-      badge: 'Most Popular',
-      featured: true,
-      sectionId: 'website-ai',
-      description:
-        'Professional, mobile-optimized website that converts visitors into customers. Includes 24/7 AI chat assistant that answers questions and books appointments while you sleep.',
-      bestFor: 'Any service business that needs more leads from their website',
-      features: [
-        'Mobile-first design (60% of traffic is mobile)',
-        'ROI calculator customized for your services',
-        'Multi-step contact forms that convert',
-        'AI chatbot trained on your business',
-        'Built in 1-2 weeks (like this site)',
-      ],
-      results: '3-5x more qualified leads from same traffic',
-      investment: '$1,000-$3,000 one-time',
-      ctaText: 'See Examples',
-    },
-    {
-      icon: Phone,
-      title: '24/7 AI Receptionist',
-      badge: null,
-      featured: false,
-      sectionId: 'phone-receptionist',
-      description:
-        'Answers calls, qualifies leads, books appointments, sends quotes. Sounds human, works 24/7, never misses a call.',
-      bestFor: 'HVAC, plumbing, roofing companies missing 20+ calls/week',
-      features: [
-        "Natural-sounding voice AI (most callers don't notice)",
-        'Calendar integration (auto-books appointments)',
-        'Lead qualification (prioritizes high-value calls)',
-        'Transfer to you with full context for complex questions',
-      ],
-      results: '60-80% call capture rate (up from 40%)',
-      investment: '$200/month + $1,000 setup',
-      roi: 'Pays for itself with 1-2 recovered jobs/month',
-      ctaText: 'Learn More',
-    },
-    {
-      icon: Target,
-      title: 'Automated Lead Scoring',
-      badge: null,
-      featured: false,
-      sectionId: 'lead-scoring',
-      description:
-        'AI analyzes every inbound lead from web forms, calls, and emails—then prioritizes them by revenue potential so you focus on the money.',
-      bestFor: 'Contractors, law firms, professional services getting 50+ leads/month',
-      features: [
-        'Automatic lead scoring (1-10 scale)',
-        'Smart routing to right team member',
-        'Instant alerts for high-value leads',
-        'Integration with your existing tools',
-      ],
-      results: '3-5x faster response to high-value leads',
-      investment: '$5,000-$8,000 build + $300/month',
-      ctaText: 'Learn More',
-    },
-    {
-      icon: Zap,
-      title: 'Custom Workflow Automation',
-      badge: null,
-      featured: false,
-      sectionId: 'workflow-automation',
-      description:
-        'Connect your scheduling, invoicing, and communication systems so they talk to each other. Eliminate manual data entry and repetitive follow-up tasks.',
-      bestFor: 'Any business doing 10+ hours/week of admin work',
-      features: [
-        'Custom-built for your exact workflows',
-        'Connects all your existing tools',
-        'Automated follow-ups and reminders',
-        'Real-time reporting and analytics',
-      ],
-      results: '15-25 hours saved per week (= $600-$1,200 value)',
-      investment: '$5,000-$10,000 custom build',
-      roi: 'Breaks even in 4-8 weeks',
-      ctaText: 'Learn More',
-    },
-  ];
-
+export default function Services({ onBookCall }: ServicesProps) {
   return (
-    <section id="services" className="py-24 bg-slate-50">
+    <section id="services" className="py-20 bg-white">
       <div className="max-w-container mx-auto px-6">
         {/* Headline */}
-        <div className="text-center mb-16 max-w-3xl mx-auto">
+        <div className="text-center mb-12 max-w-3xl mx-auto">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-navy mb-4">
-            Services Built to Drive Revenue, Not Just Save Time
+            The Only AI Consulting Firm That Starts at $200/Month
           </h2>
           <p className="text-lg md:text-xl text-slate-600">
-            Start small, scale up. Every service is designed to pay for itself.
+            Because we're confident our results will make you want more.
           </p>
         </div>
 
-        {/* Services Grid */}
-        <div className="grid md:grid-cols-2 gap-8">
-          {services.map((service, index) => {
-            const Icon = service.icon;
-            const isExpanded = expandedCard === index;
-
-            return (
-              <div
-                key={index}
-                className={`bg-white rounded-xl p-8 shadow-md hover:shadow-lg transition-all border-2 ${
-                  service.featured
-                    ? 'border-teal ring-2 ring-teal/20'
-                    : 'border-slate-200 hover:border-teal'
-                }`}
-              >
-                {/* Badge */}
-                {service.badge && (
-                  <div className="mb-4">
-                    <span className="inline-block px-3 py-1 rounded-full bg-teal text-white text-sm font-semibold">
-                      {service.badge}
-                    </span>
-                  </div>
-                )}
-
-                {/* Icon and Title */}
-                <div className="flex items-start gap-4 mb-4">
-                  <div className="w-10 h-10 rounded-lg bg-teal/10 flex items-center justify-center flex-shrink-0">
-                    <Icon className="w-6 h-6 text-teal" aria-hidden="true" />
-                  </div>
-                  <h3 className="text-2xl font-bold text-navy">{service.title}</h3>
-                </div>
-
-                {/* Description */}
-                <p className="text-slate-600 mb-4 leading-relaxed">{service.description}</p>
-
-                {/* Best For */}
-                <div className="mb-4">
-                  <p className="text-sm font-semibold text-navy mb-1">Best For:</p>
-                  <p className="text-sm text-slate-600">{service.bestFor}</p>
-                </div>
-
-                {/* Features */}
-                <div className="mb-4">
-                  <p className="text-sm font-semibold text-navy mb-2">What You Get:</p>
-                  <ul className="space-y-2">
-                    {service.features.map((feature, idx) => (
-                      <li key={idx} className="text-sm text-slate-600 flex items-start gap-2">
-                        <span className="text-teal mt-0.5">•</span>
-                        <span>{feature}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                {/* Results */}
-                <div className="mb-4 p-3 bg-emerald-50 rounded-lg border border-emerald-200">
-                  <p className="text-sm font-semibold text-emerald-700">Results: {service.results}</p>
-                </div>
-
-                {/* Investment */}
-                <div className="mb-4">
-                  <p className="text-lg font-bold text-navy">Investment: {service.investment}</p>
-                  {service.roi && <p className="text-sm text-slate-600 mt-1">{service.roi}</p>}
-                </div>
-
-                {/* CTA */}
-                <button
-                  onClick={() => {
-                    if (service.featured) {
-                      setExpandedCard(isExpanded ? null : index);
-                    } else {
-                      scrollToSection(service.sectionId);
-                    }
-                  }}
-                  className="w-full px-6 py-3 text-teal font-semibold hover:text-teal-dark transition-colors text-center"
-                >
-                  {service.ctaText} →
-                </button>
-
-                {/* Expanded Content (for "See Examples") */}
-                {isExpanded && service.featured && (
-                  <div className="mt-4 pt-4 border-t border-slate-200">
-                    <p className="text-sm text-slate-600 italic">
-                      Example: This website was built in 48 hours using our process. Every element you see is
-                      what we can build for your business.
-                    </p>
-                  </div>
-                )}
-              </div>
-            );
-          })}
+        {/* Tier Progression */}
+        <div className="flex flex-col md:flex-row items-center justify-center gap-4 mb-16 max-w-4xl mx-auto">
+          <div className="flex flex-col items-center text-center p-4 bg-slate-50 rounded-lg min-w-[150px]">
+            <div className="w-12 h-12 rounded-full bg-emerald-500 text-white flex items-center justify-center font-bold text-xl mb-2">1</div>
+            <div className="font-bold text-navy mb-1">Prove Value</div>
+            <div className="text-sm text-slate-600">($200/mo)</div>
+          </div>
+          <ArrowRight className="w-6 h-6 text-slate-400 hidden md:block" />
+          <div className="flex flex-col items-center text-center p-4 bg-slate-50 rounded-lg min-w-[150px]">
+            <div className="w-12 h-12 rounded-full bg-teal text-white flex items-center justify-center font-bold text-xl mb-2">2</div>
+            <div className="font-bold text-navy mb-1">Automate Workflows</div>
+            <div className="text-sm text-slate-600">($5K-$15K)</div>
+          </div>
+          <ArrowRight className="w-6 h-6 text-slate-400 hidden md:block" />
+          <div className="flex flex-col items-center text-center p-4 bg-slate-50 rounded-lg min-w-[150px]">
+            <div className="w-12 h-12 rounded-full bg-orange-500 text-white flex items-center justify-center font-bold text-xl mb-2">3</div>
+            <div className="font-bold text-navy mb-1">Transform Operations</div>
+            <div className="text-sm text-slate-600">($10K-$50K)</div>
+          </div>
+          <ArrowRight className="w-6 h-6 text-slate-400 hidden md:block" />
+          <div className="flex flex-col items-center text-center p-4 bg-gradient-to-br from-yellow-50 to-orange-50 rounded-lg border-2 border-yellow-400 min-w-[150px]">
+            <div className="text-3xl mb-2">🏆</div>
+            <div className="font-bold text-navy mb-1">Market Leader</div>
+            <div className="text-sm text-emerald-600 font-semibold">(425% ROI)</div>
+          </div>
         </div>
 
-        {/* Detail Sections for Scroll Targets */}
-        <div className="mt-16 space-y-12">
-          {/* Website + AI Assistant Detail */}
-          <div id="website-ai" className="scroll-mt-20">
-            <div className="bg-white rounded-xl p-8 shadow-md border-2 border-teal">
-              <h3 className="text-2xl font-bold text-navy mb-4 flex items-center gap-3">
-                <Globe className="w-8 h-8 text-teal" />
-                Website + AI Assistant - Full Details
-              </h3>
-              <p className="text-slate-600 leading-relaxed">
-                This service provides a complete digital foundation for your business with a professional, mobile-optimized
-                website paired with an intelligent AI assistant that works 24/7 to convert visitors into customers.
-              </p>
+        {/* Tier Cards */}
+        <div className="grid md:grid-cols-3 gap-8 mb-16">
+          {/* Phase 1: Foundation */}
+          <div className="relative bg-white border-2 border-emerald-500 rounded-xl p-8 shadow-lg hover:shadow-xl transition-all">
+            <div className="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-emerald-500 text-white px-6 py-1 rounded-full text-sm font-bold">
+              LOWEST RISK
             </div>
+
+            <h3 className="text-2xl font-bold text-navy mt-4 mb-3">Phase 1: AI Reception Foundation</h3>
+            <div className="mb-6">
+              <span className="text-4xl font-bold text-orange-500">$200</span>
+              <span className="text-slate-600">/month</span>
+            </div>
+
+            {/* ROI Highlight */}
+            <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-4 mb-6">
+              <p className="font-bold text-navy mb-2">Typical Results:</p>
+              <ul className="text-sm text-slate-700 space-y-1">
+                <li>• Captures 30-50 missed calls/month</li>
+                <li>• Worth $5K-$15K in revenue</li>
+                <li>• Pays for itself with ONE recovered job</li>
+              </ul>
+            </div>
+
+            <h4 className="font-bold text-navy mb-3">You Get:</h4>
+            <ul className="space-y-3 mb-6">
+              {[
+                '24/7 AI receptionist (unlimited calls)',
+                'Natural voice (customers won\'t know)',
+                'Appointment scheduling',
+                'Lead qualification',
+                'Text confirmations',
+                'Live transfer for VIP calls',
+                'Weekly performance reports',
+                'Direct access to Jason'
+              ].map((feature, idx) => (
+                <li key={idx} className="flex items-start gap-2 text-sm text-slate-700">
+                  <Check className="w-5 h-5 text-emerald-500 flex-shrink-0 mt-0.5" />
+                  <span>{feature}</span>
+                </li>
+              ))}
+            </ul>
+
+            {/* Guarantee */}
+            <div className="bg-emerald-50 border border-emerald-200 rounded-lg p-4 mb-4">
+              <p className="text-sm font-bold text-emerald-800 mb-1">🛡️ Zero-Risk Guarantee:</p>
+              <p className="text-xs text-slate-700">Cancel anytime. No contracts. If you don't recover 5x your investment in 90 days, we refund everything.</p>
+            </div>
+
+            <p className="text-sm italic text-slate-600 mb-6">
+              "Start here. 87% of clients upgrade within 6 months after seeing results."
+            </p>
+
+            {onBookCall && (
+              <button
+                onClick={onBookCall}
+                className="w-full px-6 py-4 bg-emerald-500 text-white rounded-lg font-bold hover:bg-emerald-600 transition-all shadow-md hover:shadow-lg"
+              >
+                Start AI Reception Today
+                <div className="text-sm font-normal mt-1">Setup in 48 hours</div>
+              </button>
+            )}
           </div>
 
-          {/* Phone Receptionist Detail */}
-          <div id="phone-receptionist" className="scroll-mt-20">
-            <div className="bg-white rounded-xl p-8 shadow-md border-2 border-teal">
-              <h3 className="text-2xl font-bold text-navy mb-4 flex items-center gap-3">
-                <Phone className="w-8 h-8 text-teal" />
-                24/7 AI Receptionist - Full Details
-              </h3>
-              <p className="text-slate-600 leading-relaxed">
-                Never miss another call with our AI receptionist that sounds natural, qualifies leads, books appointments,
-                and seamlessly transfers complex questions to your team with full context.
+          {/* Phase 2: Automation */}
+          <div className="relative bg-white border-2 border-teal rounded-xl p-8 shadow-lg hover:shadow-xl transition-all">
+            <div className="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-teal text-white px-6 py-1 rounded-full text-sm font-bold">
+              MOST POPULAR
+            </div>
+
+            <h3 className="text-2xl font-bold text-navy mt-4 mb-3">Phase 2: Workflow Automation</h3>
+            <div className="mb-6">
+              <span className="text-4xl font-bold text-orange-500">$5K-$15K</span>
+              <span className="text-slate-600 block text-sm mt-1">+ $300-$500/mo operations</span>
+            </div>
+
+            {/* ROI Highlight */}
+            <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 mb-6">
+              <p className="font-bold text-navy mb-2">Typical Results:</p>
+              <ul className="text-sm text-slate-700 space-y-1">
+                <li>• Save 15-25 hours/week</li>
+                <li>• $25K-$75K annual value</li>
+                <li>• ROI in 2-6 months</li>
+              </ul>
+            </div>
+
+            <h4 className="font-bold text-navy mb-3">You Get:</h4>
+            <ul className="space-y-3 mb-6">
+              {[
+                'Full workflow audit (find $$$ leaks)',
+                'Custom automation build',
+                'CRM/scheduling integration',
+                'Automated follow-ups',
+                'Lead scoring & routing',
+                'Real-time reporting',
+                'Everything from Phase 1',
+                'Ongoing optimization'
+              ].map((feature, idx) => (
+                <li key={idx} className="flex items-start gap-2 text-sm text-slate-700">
+                  <Check className="w-5 h-5 text-teal flex-shrink-0 mt-0.5" />
+                  <span>{feature}</span>
+                </li>
+              ))}
+            </ul>
+
+            <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 mb-4">
+              <p className="text-sm text-slate-700">
+                <strong>Perfect for:</strong> Companies doing $300K-$2M/year ready to eliminate bottlenecks
               </p>
             </div>
+
+            {onBookCall && (
+              <button
+                onClick={onBookCall}
+                className="w-full px-6 py-4 bg-teal text-white rounded-lg font-bold hover:bg-teal-dark transition-all shadow-md hover:shadow-lg"
+              >
+                Book Strategy Session
+                <div className="text-sm font-normal mt-1">Discuss your workflows</div>
+              </button>
+            )}
           </div>
 
-          {/* Lead Scoring Detail */}
-          <div id="lead-scoring" className="scroll-mt-20">
-            <div className="bg-white rounded-xl p-8 shadow-md border-2 border-teal">
-              <h3 className="text-2xl font-bold text-navy mb-4 flex items-center gap-3">
-                <Target className="w-8 h-8 text-teal" />
-                Automated Lead Scoring - Full Details
-              </h3>
-              <p className="text-slate-600 leading-relaxed">
-                Our AI analyzes every inbound lead from all sources, automatically scores them by revenue potential,
-                and routes high-value opportunities to the right team members for immediate follow-up.
+          {/* Phase 3: Transformation */}
+          <div className="relative bg-gradient-to-br from-slate-50 to-orange-50 border-2 border-orange-500 rounded-xl p-8 shadow-lg hover:shadow-xl transition-all">
+            <div className="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-orange-500 text-white px-6 py-1 rounded-full text-sm font-bold">
+              HIGHEST ROI
+            </div>
+
+            <h3 className="text-2xl font-bold text-navy mt-4 mb-3">Phase 3: Full Transformation</h3>
+            <div className="mb-6">
+              <span className="text-4xl font-bold text-orange-500">$10K-$50K</span>
+              <span className="text-slate-600 block text-sm mt-1">Custom scope & timeline</span>
+            </div>
+
+            {/* ROI Highlight */}
+            <div className="bg-orange-100 border border-orange-300 rounded-lg p-4 mb-6">
+              <p className="font-bold text-navy mb-2">Typical Results:</p>
+              <ul className="text-sm text-slate-700 space-y-1">
+                <li>• 425% ROI in Year 1</li>
+                <li>• $100K-$500K revenue increase</li>
+                <li>• Competitive advantage</li>
+              </ul>
+            </div>
+
+            <h4 className="font-bold text-navy mb-3">You Get:</h4>
+            <ul className="space-y-3 mb-6">
+              {[
+                'Complete operations audit',
+                'Custom AI strategy roadmap',
+                'End-to-end automation',
+                'Industry-specific AI tools',
+                'Team training & SOPs',
+                'Competitive intelligence',
+                'Everything from Phase 1 & 2',
+                'Quarterly optimization'
+              ].map((feature, idx) => (
+                <li key={idx} className="flex items-start gap-2 text-sm text-slate-700">
+                  <Check className="w-5 h-5 text-orange-500 flex-shrink-0 mt-0.5" />
+                  <span>{feature}</span>
+                </li>
+              ))}
+            </ul>
+
+            <div className="bg-orange-100 border border-orange-300 rounded-lg p-4 mb-4">
+              <p className="text-sm text-slate-700">
+                <strong>Perfect for:</strong> $1M-$10M+ companies ready to dominate their market
               </p>
             </div>
-          </div>
 
-          {/* Workflow Automation Detail */}
-          <div id="workflow-automation" className="scroll-mt-20">
-            <div className="bg-white rounded-xl p-8 shadow-md border-2 border-teal">
-              <h3 className="text-2xl font-bold text-navy mb-4 flex items-center gap-3">
-                <Zap className="w-8 h-8 text-teal" />
-                Custom Workflow Automation - Full Details
-              </h3>
-              <p className="text-slate-600 leading-relaxed">
-                We build custom integrations that connect your scheduling, invoicing, CRM, and communication tools,
-                eliminating manual data entry and automating repetitive follow-ups to save 15-25 hours per week.
-              </p>
+            {onBookCall && (
+              <button
+                onClick={onBookCall}
+                className="w-full px-6 py-4 bg-orange-500 text-white rounded-lg font-bold hover:bg-orange-600 transition-all shadow-md hover:shadow-lg"
+              >
+                Book Transformation Call
+                <div className="text-sm font-normal mt-1">Limited availability</div>
+              </button>
+            )}
+          </div>
+        </div>
+
+        {/* Bottom Trust Section */}
+        <div className="bg-slate-50 rounded-xl p-8 max-w-4xl mx-auto">
+          <h3 className="text-2xl font-bold text-navy text-center mb-8">
+            Why Service Businesses Choose CoreReceptionAI
+          </h3>
+          <div className="grid md:grid-cols-3 gap-6">
+            <div className="text-center">
+              <Clock className="w-12 h-12 text-teal mx-auto mb-3" />
+              <p className="font-bold text-navy mb-2">Fast Implementation</p>
+              <p className="text-sm text-slate-600">Start seeing results in days, not months</p>
+            </div>
+            <div className="text-center">
+              <Shield className="w-12 h-12 text-teal mx-auto mb-3" />
+              <p className="font-bold text-navy mb-2">You Own Everything</p>
+              <p className="text-sm text-slate-600">No vendor lock-in. All systems are yours.</p>
+            </div>
+            <div className="text-center">
+              <TrendingUp className="w-12 h-12 text-teal mx-auto mb-3" />
+              <p className="font-bold text-navy mb-2">Proven ROI</p>
+              <p className="text-sm text-slate-600">Average 425% return in first year</p>
             </div>
           </div>
         </div>

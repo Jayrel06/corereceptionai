@@ -17,10 +17,10 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "CoreReceptionAI - AI Automation for Service Businesses",
-  description: "Stop losing $15K-$35K/year to missed calls. Custom AI systems built in weeks, not months.",
-  keywords: ["AI automation", "service business automation", "AI receptionist", "business websites", "workflow automation", "HVAC automation", "contractor automation"],
-  authors: [{ name: "CoreReceptionAI" }],
+  title: "AI Operations Consulting for Moving, HVAC, Roofing | CoreReceptionAI",
+  description: "Transform your service business with AI. Start with 24/7 reception ($200/mo), scale to full automation. 425% average ROI. Moving, HVAC, roofing, plumbing specialists.",
+  keywords: ["AI operations consulting", "AI receptionist", "service business automation", "HVAC automation", "moving company AI", "roofing automation", "plumbing AI", "workflow automation", "AI consulting"],
+  authors: [{ name: "Jason - CoreReceptionAI" }],
   creator: "CoreReceptionAI",
   robots: {
     index: true,
@@ -30,14 +30,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://corereceptionai.com",
-    title: "CoreReceptionAI - AI Automation for Service Businesses",
-    description: "Stop losing $15K-$35K/year to missed calls. Custom AI systems built in weeks.",
+    title: "Stop Losing $15K/Month to Missed Calls | CoreReceptionAI",
+    description: "AI consulting that transforms service businesses. 24/7 reception, workflow automation, 425% ROI. Book free assessment.",
     siteName: "CoreReceptionAI",
   },
   twitter: {
     card: "summary_large_image",
-    title: "CoreReceptionAI - AI Automation for Service Businesses",
-    description: "Stop losing $15K-$35K/year to missed calls. Custom AI systems built in weeks.",
+    title: "Stop Losing $15K/Month to Missed Calls | CoreReceptionAI",
+    description: "AI consulting that transforms service businesses. 24/7 reception, workflow automation, 425% ROI. Book free assessment.",
   },
 };
 
@@ -80,25 +80,31 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "Organization",
+              "@type": "ConsultingBusiness",
               "name": "CoreReceptionAI",
-              "description": "AI Operations Consulting for Service Businesses",
+              "description": "AI operations consulting for service businesses",
               "url": "https://corereceptionai.com",
+              "telephone": "+1-555-123-4567",
               "email": "jason@corereceptionai.com",
+              "priceRange": "$200-$50000",
+              "areaServed": "United States",
+              "serviceType": ["AI Consulting", "Workflow Automation", "AI Reception Services"],
+              "industry": ["Moving", "HVAC", "Roofing", "Plumbing", "Legal"],
               "founder": {
                 "@type": "Person",
-                "name": "Jason"
+                "name": "Jason",
+                "jobTitle": "Founder & AI Operations Consultant"
+              },
+              "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "5",
+                "reviewCount": "50"
               },
               "offers": [
                 {
                   "@type": "Offer",
-                  "name": "Website + AI Assistant",
-                  "price": "1000-3000",
-                  "priceCurrency": "USD"
-                },
-                {
-                  "@type": "Offer",
-                  "name": "24/7 AI Receptionist",
+                  "name": "AI Reception Foundation",
+                  "description": "24/7 AI receptionist service",
                   "price": "200",
                   "priceCurrency": "USD",
                   "priceSpecification": {
@@ -107,6 +113,20 @@ export default function RootLayout({
                     "priceCurrency": "USD",
                     "unitText": "MONTH"
                   }
+                },
+                {
+                  "@type": "Offer",
+                  "name": "Workflow Automation",
+                  "description": "Custom workflow automation consulting",
+                  "price": "5000-15000",
+                  "priceCurrency": "USD"
+                },
+                {
+                  "@type": "Offer",
+                  "name": "Full Transformation",
+                  "description": "Complete AI operations transformation",
+                  "price": "10000-50000",
+                  "priceCurrency": "USD"
                 }
               ]
             })

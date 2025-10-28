@@ -1,83 +1,79 @@
-import { PhoneMissed, MousePointerClick, Clock, TrendingDown } from 'lucide-react';
+interface ProblemProps {
+  onBookCall?: () => void;
+}
 
-export default function Problem() {
+export default function Problem({ onBookCall }: ProblemProps) {
   const problems = [
     {
-      icon: PhoneMissed,
-      stat: '40-60% of calls go to voicemail',
-      impact: '$3K-$8K lost revenue/month',
-      subtext: "Every missed call is a competitor's win",
-      color: 'red',
+      title: 'The 3am Problem',
+      lossAmount: "You're losing $15,000/month",
+      description: "At 3am, your customer's pipe bursts. They call you: voicemail. They call your competitor: AI answers, books emergency service, sends confirmation.",
+      question: "Who gets the $2,500 emergency call?"
     },
     {
-      icon: MousePointerClick,
-      stat: '95% of visitors leave without engaging',
-      impact: '$2K-$5K wasted marketing spend',
-      subtext: "Your website isn't working for you",
-      color: 'red',
+      title: 'The Moving Season Massacre',
+      lossAmount: '60% of peak season calls → voicemail',
+      description: "June-August brings 3x normal volume. Your receptionist handles 1 call at a time. Your AI-powered competitor handles unlimited calls simultaneously.",
+      question: "Each missed call = $800-$2,500 gone forever."
     },
     {
-      icon: Clock,
-      stat: '15-25 hours/week on admin tasks',
-      impact: '$600-$1,200 opportunity cost/week',
-      subtext: 'Time you could spend closing deals',
-      color: 'amber',
+      title: 'The Quote Speed War',
+      lossAmount: '70% book with whoever quotes first',
+      description: "Your process: Call back → Schedule estimate → Send quote (24-48 hours). Their AI process: Instant quote on call → Book on spot (3 minutes).",
+      question: "You're losing before you even call back."
     },
     {
-      icon: TrendingDown,
-      stat: 'Slow follow-up = 80% lost leads',
-      impact: '$4K-$10K in missed opportunities',
-      subtext: 'Speed wins in service businesses',
-      color: 'red',
-    },
+      title: 'The Integration Nightmare',
+      lossAmount: '20 hours/week on admin tasks',
+      description: "Manual data entry. Double-booking. Missed follow-ups. While you're doing paperwork, they're closing deals.",
+      question: "Your time value: $100/hour. Annual loss: $96,000."
+    }
   ];
 
   return (
-    <section id="problem" className="py-24 bg-white">
+    <section id="problem" className="py-20 bg-slate-50">
       <div className="max-w-container mx-auto px-6">
         {/* Headline */}
         <div className="text-center mb-16 max-w-3xl mx-auto">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-navy mb-4">
-            How Much Revenue Are You Losing Every Month?
+            Every Day You Wait, Your Competitors Get Stronger
           </h2>
-          <p className="text-lg md:text-xl text-slate-600">
-            Most service businesses are bleeding $5K-$15K/month from preventable problems.
-          </p>
         </div>
 
         {/* Problem Grid */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
-          {problems.map((problem, index) => {
-            const Icon = problem.icon;
-            const iconColor =
-              problem.color === 'red'
-                ? 'text-red-500'
-                : problem.color === 'amber'
-                ? 'text-amber-500'
-                : 'text-red-500';
-
-            return (
-              <div
-                key={index}
-                className="bg-slate-50 rounded-xl p-6 border border-slate-200 hover:border-red-300 transition-all"
-              >
-                <div className="flex flex-col items-center text-center space-y-4">
-                  <Icon className={`w-12 h-12 ${iconColor}`} aria-hidden="true" />
-                  <p className="font-bold text-navy text-lg leading-snug">{problem.stat}</p>
-                  <p className="font-semibold text-red-600 text-base">{problem.impact}</p>
-                  <p className="text-sm text-slate-600">{problem.subtext}</p>
-                </div>
-              </div>
-            );
-          })}
+        <div className="grid sm:grid-cols-1 md:grid-cols-2 gap-10 mb-16">
+          {problems.map((problem, index) => (
+            <div
+              key={index}
+              className="bg-white rounded-xl p-8 border-l-4 border-orange-500 shadow-md hover:shadow-lg transition-all"
+            >
+              <h3 className="text-2xl font-bold text-navy mb-4">{problem.title}</h3>
+              <p className="text-2xl md:text-3xl font-bold text-orange-500 mb-4">
+                {problem.lossAmount}
+              </p>
+              <p className="text-slate-700 leading-relaxed mb-4">
+                {problem.description}
+              </p>
+              <p className="font-bold text-navy">
+                {problem.question}
+              </p>
+            </div>
+          ))}
         </div>
 
-        {/* Bottom Stat */}
-        <div className="text-center space-y-3 max-w-2xl mx-auto">
-          <p className="text-2xl md:text-3xl font-bold text-teal">
-            Average Service Business Loses $15,000-$35,000/Year
+        {/* Bottom CTA */}
+        <div className="text-center space-y-6 max-w-2xl mx-auto bg-white rounded-xl p-8 shadow-lg">
+          <p className="text-2xl md:text-3xl font-bold text-navy">
+            The gap widens every day. Your choice: Catch up or get left behind.
           </p>
-          <p className="text-lg text-slate-600">From problems AI can solve in 2-8 weeks</p>
+          {onBookCall && (
+            <button
+              onClick={onBookCall}
+              className="px-12 py-5 bg-orange-500 text-white rounded-lg font-bold text-xl hover:bg-orange-600 transition-all shadow-lg hover:shadow-xl hover:scale-105"
+            >
+              Stop Losing. Start Winning. Book Your Audit.
+            </button>
+          )}
         </div>
       </div>
     </section>

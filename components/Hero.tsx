@@ -1,7 +1,7 @@
 'use client';
 
-import { useEffect } from 'react';
-import { Check, Zap, Target, Calculator, Calendar, Sparkles } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { Check, Zap, Target, Calculator, Calendar, TrendingUp, Shield, Clock } from 'lucide-react';
 
 interface HeroProps {
   onBookCall: () => void;
@@ -9,6 +9,16 @@ interface HeroProps {
 }
 
 export default function Hero({ onBookCall, onCalculate }: HeroProps) {
+  const [currentTickerIndex, setCurrentTickerIndex] = useState(0);
+
+  const tickerMessages = [
+    "Moving company in Dallas just recovered $12K in missed calls this month",
+    "HVAC company in Phoenix: 95% call capture rate, up from 40%",
+    "Roofing contractor in Orlando: $340K recovered after storm season",
+    "Plumbing company in Denver: 23x faster emergency dispatch",
+    "Legal firm in Atlanta: 40% more consultations booked"
+  ];
+
   useEffect(() => {
     // Load Calendly widget script for embedded calendar
     const script = document.createElement('script');
@@ -16,139 +26,129 @@ export default function Hero({ onBookCall, onCalculate }: HeroProps) {
     script.async = true;
     document.body.appendChild(script);
 
+    // Rotate ticker messages
+    const interval = setInterval(() => {
+      setCurrentTickerIndex((prev) => (prev + 1) % tickerMessages.length);
+    }, 5000);
+
     return () => {
       // Cleanup script on unmount
       if (document.body.contains(script)) {
         document.body.removeChild(script);
       }
+      clearInterval(interval);
     };
   }, []);
+
   return (
-    <section id="hero" className="relative pt-32 pb-24 md:pt-40 md:pb-32 overflow-hidden">
-      {/* Background Gradient */}
-      <div className="absolute inset-0 bg-gradient-to-br from-navy via-navy-light to-teal/20 opacity-95"></div>
+    <>
+      {/* Urgency Banner */}
+      <div className="bg-orange-500 text-white py-3 px-6 text-center font-semibold">
+        ⚡ Currently accepting 3 new clients for November. Book your assessment today.
+      </div>
 
-      {/* Grid Pattern Overlay */}
-      <div
-        className="absolute inset-0 opacity-10"
-        style={{
-          backgroundImage: `
-            linear-gradient(to right, #06b6d4 1px, transparent 1px),
-            linear-gradient(to bottom, #06b6d4 1px, transparent 1px)
-          `,
-          backgroundSize: '4rem 4rem'
-        }}
-      ></div>
+      <section id="hero" className="relative pt-20 pb-24 md:pt-32 md:pb-32 overflow-hidden min-h-screen flex items-center">
+        {/* Background Gradient */}
+        <div className="absolute inset-0 bg-gradient-to-br from-navy via-navy-light to-teal/20 opacity-95"></div>
 
-      <div className="relative max-w-container mx-auto px-6">
-        <div className="grid md:grid-cols-2 gap-12 lg:gap-16 items-center">
-          {/* Left Column - Text Content */}
-          <div className="text-white space-y-6">
-            {/* Badge */}
-            <div>
-              <span className="inline-flex items-center px-4 py-2 rounded-full bg-teal/20 text-teal border border-teal/30 text-sm font-semibold">
-                AI Operations Consulting
-              </span>
-            </div>
+        {/* Grid Pattern Overlay */}
+        <div
+          className="absolute inset-0 opacity-10"
+          style={{
+            backgroundImage: `
+              linear-gradient(to right, #06b6d4 1px, transparent 1px),
+              linear-gradient(to bottom, #06b6d4 1px, transparent 1px)
+            `,
+            backgroundSize: '4rem 4rem'
+          }}
+        ></div>
 
-            {/* H1 */}
-            <h1 className="text-4xl md:text-5xl lg:text-hero font-extrabold leading-tight tracking-tight">
-              Scale Your Service Business Without Hiring
-            </h1>
-
-            {/* Subheading */}
-            <p className="text-lg md:text-xl text-slate-300 font-normal leading-relaxed">
-              Custom AI systems that handle calls, qualify leads, and automate workflows—built in weeks, not months.
+        <div className="relative max-w-container mx-auto px-6 w-full">
+          <div className="text-center mb-16">
+            {/* Trust Signal Above Headline */}
+            <p className="uppercase tracking-wider text-sm text-slate-400 mb-6">
+              Trusted by 50+ Moving, HVAC, Roofing & Plumbing Companies
             </p>
 
-            {/* Meta-proof Badge */}
-            <div className="flex items-center gap-2 text-sm text-slate-400 italic">
-              <Sparkles className="w-4 h-4 text-teal" aria-hidden="true" />
-              <span>This Website Built by CoreReceptionAI in 48 Hours</span>
+            {/* Main Headline */}
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight text-white mb-6">
+              Your Competitors Are Using AI to Steal Your Customers.
+              <br />
+              <span className="text-orange-500">We Level the Playing Field in 2-8 Weeks.</span>
+            </h1>
+
+            {/* Subheadline */}
+            <p className="text-lg md:text-xl text-slate-300 font-normal leading-relaxed max-w-4xl mx-auto mb-8">
+              Strategic AI consulting that transforms service businesses from overwhelmed to automated.
+              Start with 24/7 AI reception ($200/mo), scale to complete transformation ($10K-$50K).
+              <br />
+              <strong className="text-white">Average client ROI: 425% in Year 1.</strong>
+            </p>
+
+            {/* Social Proof Ticker */}
+            <div className="bg-slate-800/50 border border-teal/30 rounded-lg p-4 mb-8 max-w-3xl mx-auto">
+              <div className="flex items-center justify-center gap-3 text-slate-200">
+                <span className="flex h-3 w-3 relative">
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-3 w-3 bg-red-500"></span>
+                </span>
+                <span className="font-semibold">LIVE:</span>
+                <span className="text-sm md:text-base">{tickerMessages[currentTickerIndex]}</span>
+              </div>
             </div>
 
-            {/* Credibility Bullets */}
-            <div className="space-y-4 pt-4">
-              <div className="flex items-start gap-3">
-                <div className="flex-shrink-0 w-6 h-6 rounded-full bg-teal/20 flex items-center justify-center mt-0.5">
-                  <Check className="w-4 h-4 text-teal" aria-hidden="true" />
-                </div>
-                <span className="text-slate-200 font-medium">Working AI systems in 1-8 weeks</span>
-              </div>
-              <div className="flex items-start gap-3">
-                <div className="flex-shrink-0 w-6 h-6 rounded-full bg-teal/20 flex items-center justify-center mt-0.5">
-                  <Zap className="w-4 h-4 text-teal" aria-hidden="true" />
-                </div>
-                <span className="text-slate-200 font-medium">Built on enterprise-grade automation platforms</span>
-              </div>
-              <div className="flex items-start gap-3">
-                <div className="flex-shrink-0 w-6 h-6 rounded-full bg-teal/20 flex items-center justify-center mt-0.5">
-                  <Target className="w-4 h-4 text-teal" aria-hidden="true" />
-                </div>
-                <span className="text-slate-200 font-medium">ROI-focused: Only implement what drives revenue</span>
-              </div>
-            </div>
-
-            {/* CTAs */}
-            <div className="flex flex-col sm:flex-row gap-4 pt-6">
+            {/* Dual CTA Strategy */}
+            <div className="flex flex-col sm:flex-row gap-5 justify-center mb-10">
               <button
                 onClick={onBookCall}
-                className="flex items-center justify-center gap-2 px-8 py-4 bg-teal-bright text-white rounded-lg font-bold text-lg hover:bg-teal-dark transition-all shadow-lg hover:shadow-xl hover:scale-105"
-                aria-label="Book Free Strategy Call"
+                className="flex flex-col items-center justify-center px-10 py-5 bg-orange-500 text-white rounded-lg font-bold text-lg hover:bg-orange-600 transition-all shadow-lg hover:shadow-xl hover:scale-105"
+                aria-label="Book Your Free AI Audit"
               >
-                <Calendar className="w-5 h-5" aria-hidden="true" />
-                <span>Book Free Strategy Call</span>
+                <span className="flex items-center gap-2">
+                  <Calendar className="w-5 h-5" aria-hidden="true" />
+                  Book Your Free AI Audit
+                </span>
+                <span className="text-sm opacity-90 mt-1">(30-min call, no sales pitch)</span>
               </button>
               <button
                 onClick={onCalculate}
-                className="flex items-center justify-center gap-2 px-8 py-4 bg-transparent border-2 border-white text-white rounded-lg font-bold text-lg hover:bg-white hover:text-navy transition-all"
-                aria-label="Calculate Your ROI"
+                className="flex flex-col items-center justify-center px-10 py-5 bg-transparent border-2 border-white text-white rounded-lg font-bold text-lg hover:bg-white hover:text-navy transition-all"
+                aria-label="Calculate Your Lost Revenue"
               >
-                <Calculator className="w-5 h-5" aria-hidden="true" />
-                <span>Calculate Your ROI</span>
+                <span className="flex items-center gap-2">
+                  <Calculator className="w-5 h-5" aria-hidden="true" />
+                  Calculate Your Lost Revenue
+                </span>
+                <span className="text-sm opacity-90 mt-1">(takes 30 seconds)</span>
               </button>
             </div>
-          </div>
 
-          {/* Right Column - Calendar Card */}
-          <div className="bg-white rounded-xl shadow-2xl p-8 space-y-4">
-            {/* Calendar Headline */}
-            <h2 className="text-2xl font-bold text-navy">
-              Talk to the Founder - Free 30-Min Strategy Call
-            </h2>
-            <p className="text-slate-600">
-              No sales pitch. We'll map your highest-ROI automation opportunities.
-            </p>
-
-            {/* Calendly Inline Widget */}
-            <div
-              className="calendly-inline-widget"
-              data-url="https://calendly.com/jasonriello-corereceptionai/30min"
-              style={{ minWidth: '320px', height: '500px' }}
-            />
-
-            {/* Trust Indicators */}
-            <div className="space-y-2 pt-4">
-              <div className="flex items-center gap-2 text-sm text-slate-600">
-                <Check className="w-4 h-4 text-teal flex-shrink-0" aria-hidden="true" />
-                <span>Usually respond within 2 hours</span>
+            {/* Immediate Value Prop Grid */}
+            <div className="grid md:grid-cols-3 gap-6 max-w-3xl mx-auto mb-12">
+              <div className="bg-slate-800/30 border border-teal/20 rounded-lg p-5 text-center">
+                <Clock className="w-8 h-8 text-teal mx-auto mb-2" />
+                <p className="font-bold text-white mb-1">Start Tomorrow</p>
+                <p className="text-sm text-slate-300">AI reception live in 48 hours</p>
               </div>
-              <div className="flex items-center gap-2 text-sm text-slate-600">
-                <Check className="w-4 h-4 text-teal flex-shrink-0" aria-hidden="true" />
-                <span>30-minute strategy session</span>
+              <div className="bg-slate-800/30 border border-teal/20 rounded-lg p-5 text-center">
+                <Shield className="w-8 h-8 text-teal mx-auto mb-2" />
+                <p className="font-bold text-white mb-1">You Own Everything</p>
+                <p className="text-sm text-slate-300">No vendor lock-in, ever</p>
               </div>
-              <div className="flex items-center gap-2 text-sm text-slate-600">
-                <Check className="w-4 h-4 text-teal flex-shrink-0" aria-hidden="true" />
-                <span>No commitment required</span>
-              </div>
-              <div className="flex items-center gap-2 text-sm text-amber-600 font-semibold">
-                <Check className="w-4 h-4 text-amber-600 flex-shrink-0" aria-hidden="true" />
-                <span>Taking 3 new clients this month</span>
+              <div className="bg-slate-800/30 border border-teal/20 rounded-lg p-5 text-center">
+                <TrendingUp className="w-8 h-8 text-teal mx-auto mb-2" />
+                <p className="font-bold text-white mb-1">Founder-Led</p>
+                <p className="text-sm text-slate-300">Work directly with Jason</p>
               </div>
             </div>
           </div>
+
+          {/* Scroll Indicator */}
+          <div className="text-center text-slate-400 text-sm animate-bounce">
+            ↓ See how much revenue you're losing ↓
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </>
   );
 }

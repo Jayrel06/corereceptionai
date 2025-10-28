@@ -14,6 +14,7 @@ import TechnicalCredibility from '@/components/TechnicalCredibility';
 import FinalCTA from '@/components/FinalCTA';
 import Footer from '@/components/Footer';
 import CalendlyModal from '@/components/CalendlyModal';
+import StickyCTA from '@/components/StickyCTA';
 
 export default function Home() {
   const [isCalendlyOpen, setIsCalendlyOpen] = useState(false);
@@ -59,13 +60,13 @@ export default function Home() {
       <SocialProof />
 
       {/* Problem Section */}
-      <Problem />
+      <Problem onBookCall={handleBookCall} />
 
       {/* Solution / How It Works */}
       <Solution />
 
       {/* Services */}
-      <Services />
+      <Services onBookCall={handleBookCall} />
 
       {/* ROI Calculator */}
       <ROICalculator onBookCall={handleBookCall} />
@@ -87,6 +88,9 @@ export default function Home() {
 
       {/* Calendly Modal */}
       <CalendlyModal isOpen={isCalendlyOpen} onClose={handleCloseCalendly} />
+
+      {/* Sticky CTA Bar */}
+      <StickyCTA onBookCall={handleBookCall} />
     </main>
   );
 }
