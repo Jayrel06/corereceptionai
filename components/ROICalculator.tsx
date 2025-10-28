@@ -368,6 +368,42 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps) {
                 <span>Book Call to Unlock This ROI</span>
               </button>
               <button
+                onClick={() => {
+                  // Get calculation values from state
+                  const annualOpportunity = Math.round(totalOpportunity);
+                  const roiPercent = roiPercentage;
+                  const netRoi = Math.round(netROI);
+                  const breakEven = breakEvenMonths;
+                  const investment = totalInvestment;
+
+                  // Validate that calculation is complete
+                  if (!annualOpportunity || annualOpportunity === 0) {
+                    alert('Please complete the ROI calculation first');
+                    return;
+                  }
+
+                  // Format email content
+                  const subject = encodeURIComponent('My CoreReceptionAI ROI Analysis');
+                  const body = encodeURIComponent(`Hi Jason,
+
+Here's my ROI analysis from CoreReceptionAI:
+
+📊 RESULTS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Annual Opportunity: $${annualOpportunity.toLocaleString()}
+ROI: ${roiPercent}%
+Net ROI: $${netRoi.toLocaleString()}
+Break Even: ${breakEven} months
+Total Investment: $${investment.toLocaleString()}
+
+I'd like to discuss implementing AI automation for my business.
+
+Generated from: https://corereceptionai.com/calculator
+  `.trim());
+
+                  // Open email client
+                  window.location.href = `mailto:jasonriello@corereceptionai.com?subject=${subject}&body=${body}`;
+                }}
                 className="w-full flex items-center justify-center gap-2 px-6 py-4 border-2 border-teal text-teal rounded-lg font-bold hover:bg-teal hover:text-white transition-all"
                 aria-label="Email Me This Report"
               >

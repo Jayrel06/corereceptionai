@@ -6,12 +6,20 @@ import { useState } from 'react';
 export default function Services() {
   const [expandedCard, setExpandedCard] = useState<number | null>(null);
 
+  const scrollToSection = (sectionId: string) => {
+    const element = document.getElementById(sectionId);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
   const services = [
     {
       icon: Globe,
       title: 'Website + AI Assistant',
       badge: 'Most Popular',
       featured: true,
+      sectionId: 'website-ai',
       description:
         'Professional, mobile-optimized website that converts visitors into customers. Includes 24/7 AI chat assistant that answers questions and books appointments while you sleep.',
       bestFor: 'Any service business that needs more leads from their website',
@@ -31,6 +39,7 @@ export default function Services() {
       title: '24/7 AI Receptionist',
       badge: null,
       featured: false,
+      sectionId: 'phone-receptionist',
       description:
         'Answers calls, qualifies leads, books appointments, sends quotes. Sounds human, works 24/7, never misses a call.',
       bestFor: 'HVAC, plumbing, roofing companies missing 20+ calls/week',
@@ -50,6 +59,7 @@ export default function Services() {
       title: 'Automated Lead Scoring',
       badge: null,
       featured: false,
+      sectionId: 'lead-scoring',
       description:
         'AI analyzes every inbound lead from web forms, calls, and emails—then prioritizes them by revenue potential so you focus on the money.',
       bestFor: 'Contractors, law firms, professional services getting 50+ leads/month',
@@ -68,6 +78,7 @@ export default function Services() {
       title: 'Custom Workflow Automation',
       badge: null,
       featured: false,
+      sectionId: 'workflow-automation',
       description:
         'Connect your scheduling, invoicing, and communication systems so they talk to each other. Eliminate manual data entry and repetitive follow-up tasks.',
       bestFor: 'Any business doing 10+ hours/week of admin work',
@@ -164,7 +175,13 @@ export default function Services() {
 
                 {/* CTA */}
                 <button
-                  onClick={() => setExpandedCard(isExpanded ? null : index)}
+                  onClick={() => {
+                    if (service.featured) {
+                      setExpandedCard(isExpanded ? null : index);
+                    } else {
+                      scrollToSection(service.sectionId);
+                    }
+                  }}
                   className="w-full px-6 py-3 text-teal font-semibold hover:text-teal-dark transition-colors text-center"
                 >
                   {service.ctaText} →
@@ -182,6 +199,65 @@ export default function Services() {
               </div>
             );
           })}
+        </div>
+
+        {/* Detail Sections for Scroll Targets */}
+        <div className="mt-16 space-y-12">
+          {/* Website + AI Assistant Detail */}
+          <div id="website-ai" className="scroll-mt-20">
+            <div className="bg-white rounded-xl p-8 shadow-md border-2 border-teal">
+              <h3 className="text-2xl font-bold text-navy mb-4 flex items-center gap-3">
+                <Globe className="w-8 h-8 text-teal" />
+                Website + AI Assistant - Full Details
+              </h3>
+              <p className="text-slate-600 leading-relaxed">
+                This service provides a complete digital foundation for your business with a professional, mobile-optimized
+                website paired with an intelligent AI assistant that works 24/7 to convert visitors into customers.
+              </p>
+            </div>
+          </div>
+
+          {/* Phone Receptionist Detail */}
+          <div id="phone-receptionist" className="scroll-mt-20">
+            <div className="bg-white rounded-xl p-8 shadow-md border-2 border-teal">
+              <h3 className="text-2xl font-bold text-navy mb-4 flex items-center gap-3">
+                <Phone className="w-8 h-8 text-teal" />
+                24/7 AI Receptionist - Full Details
+              </h3>
+              <p className="text-slate-600 leading-relaxed">
+                Never miss another call with our AI receptionist that sounds natural, qualifies leads, books appointments,
+                and seamlessly transfers complex questions to your team with full context.
+              </p>
+            </div>
+          </div>
+
+          {/* Lead Scoring Detail */}
+          <div id="lead-scoring" className="scroll-mt-20">
+            <div className="bg-white rounded-xl p-8 shadow-md border-2 border-teal">
+              <h3 className="text-2xl font-bold text-navy mb-4 flex items-center gap-3">
+                <Target className="w-8 h-8 text-teal" />
+                Automated Lead Scoring - Full Details
+              </h3>
+              <p className="text-slate-600 leading-relaxed">
+                Our AI analyzes every inbound lead from all sources, automatically scores them by revenue potential,
+                and routes high-value opportunities to the right team members for immediate follow-up.
+              </p>
+            </div>
+          </div>
+
+          {/* Workflow Automation Detail */}
+          <div id="workflow-automation" className="scroll-mt-20">
+            <div className="bg-white rounded-xl p-8 shadow-md border-2 border-teal">
+              <h3 className="text-2xl font-bold text-navy mb-4 flex items-center gap-3">
+                <Zap className="w-8 h-8 text-teal" />
+                Custom Workflow Automation - Full Details
+              </h3>
+              <p className="text-slate-600 leading-relaxed">
+                We build custom integrations that connect your scheduling, invoicing, CRM, and communication tools,
+                eliminating manual data entry and automating repetitive follow-ups to save 15-25 hours per week.
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
