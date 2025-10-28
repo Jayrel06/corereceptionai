@@ -69,8 +69,8 @@ export default function CalendlyModal({ isOpen, onClose, source = 'unknown' }: C
 
           {/* Trust Indicators */}
           <div className="mt-6 space-y-2 text-center">
-            <p className="text-sm text-slate-600">✓ No sales pitch • ✓ 30-minute session • ✓ Free consultation</p>
-            <p className="text-sm text-amber-600 font-semibold">⚡ Taking 3 new clients this month</p>
+            <p className="text-sm text-slate-600">No sales pitch • 30-minute session • Free consultation</p>
+            <p className="text-sm text-amber-600 font-semibold">Taking 3 new clients this month</p>
           </div>
         </div>
       </div>

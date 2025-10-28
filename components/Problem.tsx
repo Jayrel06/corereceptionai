@@ -1,3 +1,5 @@
+'use client';
+
 interface ProblemProps {
   onBookCall?: () => void;
 }
@@ -6,27 +8,27 @@ export default function Problem({ onBookCall }: ProblemProps) {
   const problems = [
     {
       title: 'The 3am Problem',
-      lossAmount: "You're losing $15,000/month",
-      description: "At 3am, your customer's pipe bursts. They call you: voicemail. They call your competitor: AI answers, books emergency service, sends confirmation.",
-      question: "Who gets the $2,500 emergency call?"
+      lossAmount: '$15,000/month lost',
+      description: 'Pipe bursts. Customer calls. You: voicemail. Competitor: AI books $2,500 emergency job.',
+      emphasis: 'Who gets the emergency call?'
     },
     {
-      title: 'The Moving Season Massacre',
-      lossAmount: '60% of peak season calls → voicemail',
-      description: "June-August brings 3x normal volume. Your receptionist handles 1 call at a time. Your AI-powered competitor handles unlimited calls simultaneously.",
-      question: "Each missed call = $800-$2,500 gone forever."
+      title: 'Moving Season Chaos',
+      lossAmount: '60% calls to voicemail',
+      description: 'Peak season. 3x volume. You handle 1 call. Competitors handle unlimited.',
+      emphasis: 'Each missed = $1,200 lost forever.'
     },
     {
-      title: 'The Quote Speed War',
-      lossAmount: '70% book with whoever quotes first',
-      description: "Your process: Call back → Schedule estimate → Send quote (24-48 hours). Their AI process: Instant quote on call → Book on spot (3 minutes).",
-      question: "You're losing before you even call back."
+      title: 'Quote Speed War',
+      lossAmount: '70% book fastest quote',
+      description: 'You: 24-48 hour quotes. Them: 3 minute AI quotes.',
+      emphasis: 'Game over before you start.'
     },
     {
-      title: 'The Integration Nightmare',
-      lossAmount: '20 hours/week on admin tasks',
-      description: "Manual data entry. Double-booking. Missed follow-ups. While you're doing paperwork, they're closing deals.",
-      question: "Your time value: $100/hour. Annual loss: $96,000."
+      title: 'Admin Prison',
+      lossAmount: '20 hours/week wasted',
+      description: 'Manual entry. Double-booking. Missed follow-ups.',
+      emphasis: '$96,000/year opportunity cost.'
     }
   ];
 
@@ -35,8 +37,8 @@ export default function Problem({ onBookCall }: ProblemProps) {
       <div className="max-w-container mx-auto px-6">
         {/* Headline */}
         <div className="text-center mb-16 max-w-3xl mx-auto">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-navy mb-4">
-            Every Day You Wait, Your Competitors Get Stronger
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-navy-900 mb-4">
+            Stop Bleeding Money Every Day
           </h2>
         </div>
 
@@ -45,17 +47,17 @@ export default function Problem({ onBookCall }: ProblemProps) {
           {problems.map((problem, index) => (
             <div
               key={index}
-              className="bg-white rounded-xl p-8 border-l-4 border-orange-500 shadow-md hover:shadow-lg transition-all"
+              className="bg-white rounded-xl p-8 border-l-4 border-teal-500 shadow-md hover:shadow-lg transition-all"
             >
-              <h3 className="text-2xl font-bold text-navy mb-4">{problem.title}</h3>
-              <p className="text-2xl md:text-3xl font-bold text-orange-500 mb-4">
+              <h3 className="text-2xl font-bold text-navy-900 mb-4">{problem.title}</h3>
+              <p className="text-2xl md:text-3xl font-bold text-teal-500 mb-4">
                 {problem.lossAmount}
               </p>
               <p className="text-slate-700 leading-relaxed mb-4">
                 {problem.description}
               </p>
-              <p className="font-bold text-navy">
-                {problem.question}
+              <p className="font-bold text-navy-900">
+                {problem.emphasis}
               </p>
             </div>
           ))}
@@ -63,15 +65,15 @@ export default function Problem({ onBookCall }: ProblemProps) {
 
         {/* Bottom CTA */}
         <div className="text-center space-y-6 max-w-2xl mx-auto bg-white rounded-xl p-8 shadow-lg">
-          <p className="text-2xl md:text-3xl font-bold text-navy">
-            The gap widens every day. Your choice: Catch up or get left behind.
+          <p className="text-2xl md:text-3xl font-bold text-navy-900">
+            Stop bleeding money. Start tomorrow.
           </p>
           {onBookCall && (
             <button
               onClick={onBookCall}
-              className="px-12 py-5 bg-orange-500 text-white rounded-lg font-bold text-xl hover:bg-orange-600 transition-all shadow-lg hover:shadow-xl hover:scale-105"
+              className="px-12 py-5 bg-teal-500 text-white rounded-lg font-bold text-xl hover:bg-teal-600 transition-all shadow-lg hover:shadow-xl hover:scale-105"
             >
-              Stop Losing. Start Winning. Book Your Audit.
+              Book Your AI Audit Now
             </button>
           )}
         </div>

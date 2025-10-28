@@ -7,6 +7,7 @@ import SocialProof from '@/components/SocialProof';
 import Problem from '@/components/Problem';
 import Solution from '@/components/Solution';
 import Services from '@/components/Services';
+import Industries from '@/components/Industries';
 import ROICalculator from '@/components/ROICalculator';
 import BeforeAfter from '@/components/BeforeAfter';
 import FAQ from '@/components/FAQ';
@@ -67,6 +68,9 @@ export default function Home() {
 
       {/* Services */}
       <Services onBookCall={handleBookCall} />
+
+      {/* Industries */}
+      <Industries />
 
       {/* ROI Calculator */}
       <ROICalculator onBookCall={handleBookCall} />
