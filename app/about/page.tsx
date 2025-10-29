@@ -49,19 +49,16 @@ export default function AboutPage() {
                 border: '1px solid rgba(217, 119, 6, 0.3)',
               }}
             >
-              Early Access Program
+              Limited Capacity
             </div>
             <h2 className="text-3xl font-bold mb-6" style={{ color: 'var(--navy-primary)' }}>
-              Early Access Program
+              Limited Capacity
             </h2>
             <p className="text-lg mb-4" style={{ color: 'var(--gray-dark)' }}>
-              CoreReceptionAI is brand new. I'm currently taking on 3 founding clients this month.
+              I work directly with a limited number of clients at a time to ensure each implementation gets the attention it deserves.
             </p>
             <p className="text-lg mb-6" style={{ color: 'var(--gray-dark)' }}>
-              What you get as an early client: Priority pricing, direct access to me throughout the build, white-glove implementation, and systems that have already been proven in my own business.
-            </p>
-            <p className="text-lg font-semibold" style={{ color: 'var(--blue-accent)' }}>
-              Next available start date: December 2nd, 2024
+              What you get: Direct access to me throughout the build, white-glove implementation, and systems that have already been proven in my own business.
             </p>
           </Card>
         </div>
