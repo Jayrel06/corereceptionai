@@ -579,3 +579,19 @@ html {
 .animation-delay-300 {
   animation-delay: 300ms;
 }
+
+/* Fix for NO GLYPH rendering issues */
+svg[class*="lucide"] {
+  display: inline-block !important;
+}
+
+/* Hide broken glyph boxes */
+[aria-hidden="true"]:empty {
+  display: none !important;
+}
+
+/* Prevent tofu boxes from showing */
+*::before,
+*::after {
+  font-variant-ligatures: none;
+}
