@@ -4,21 +4,6 @@ import Button from '@/components/ui/Button';
 export default function AboutPage() {
   return (
     <div className="min-h-screen">
-      {/* Hero - Properly Styled */}
-      <section className="py-20" style={{ backgroundColor: '#0f172a' }}>
-        <div className="max-w-4xl mx-auto px-6 text-center">
-          <div className="inline-block mb-6 animate-fade-in">
-            <span className="text-sm font-medium tracking-wider uppercase" style={{ color: '#D4AF37' }}>
-              About CoreReceptionAI
-            </span>
-          </div>
-          <h1 className="text-3xl md:text-4xl font-bold text-white animate-fade-in-delay-1">
-            Built by a founder who spent 2 years automating his own business,{' '}
-            <span style={{ color: '#D4AF37' }}>now helping others do the same.</span>
-          </h1>
-        </div>
-      </section>
-
       {/* Founder Story */}
       <section className="py-20 px-6 pattern-hexgrid" style={{ backgroundColor: 'white' }}>
         <div className="max-w-4xl mx-auto">
