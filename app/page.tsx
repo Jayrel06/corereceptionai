@@ -30,7 +30,7 @@ export default function HomePage() {
 
             {/* Subheadline - 20px, max 48ch */}
             <p className="mx-auto mt-8 max-w-[48ch] text-xl text-slate-600 leading-relaxed animate-fade-in-delay-2">
-              AI-powered receptionist + custom automation built to handle calls, scheduling, and follow-ups automatically.
+              Complete AI operations system: AI receptionist, workflow automation, and custom integrations—all working together to run your business 24/7.
             </p>
 
             {/* Secondary value prop with icons */}
@@ -39,19 +39,19 @@ export default function HomePage() {
                 <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center">
                   <Check className="h-3 w-3 text-green-600" />
                 </div>
-                <span className="font-medium">Automated call handling</span>
+                <span className="font-medium">AI call handling + automation</span>
               </div>
               <div className="flex items-center gap-2">
                 <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center">
                   <Check className="h-3 w-3 text-green-600" />
                 </div>
-                <span className="font-medium">24/7 availability</span>
+                <span className="font-medium">Custom workflow integrations</span>
               </div>
               <div className="flex items-center gap-2">
                 <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center">
                   <Check className="h-3 w-3 text-green-600" />
                 </div>
-                <span className="font-medium">Fast 1-2 week setup</span>
+                <span className="font-medium">1-2 week implementation</span>
               </div>
             </div>
 
@@ -68,10 +68,10 @@ export default function HomePage() {
               </a>
 
               <Link
-                href="/services"
+                href="/#calculator"
                 className="inline-flex items-center justify-center px-8 py-4 bg-white text-text-secondary text-lg font-semibold rounded-xl border-2 border-slate-300 hover:border-primary hover:bg-bg-tertiary transition-all duration-200 shadow-card hover:shadow-card-hover"
               >
-                View Our Services
+                Calculate Your ROI
               </Link>
             </div>
 
@@ -157,7 +157,7 @@ export default function HomePage() {
                 <p className="text-body-sm text-text-tertiary mt-1">One-time fee</p>
               </div>
 
-              <Link href="/services" className="inline-flex items-center justify-center w-full px-6 py-3 bg-primary text-white text-sm font-semibold rounded-lg hover:bg-primary-dark hover:-translate-y-0.5 transition-all duration-200 shadow-button group">
+              <Link href="/#calculator" className="inline-flex items-center justify-center w-full px-6 py-3 bg-primary text-white text-sm font-semibold rounded-lg hover:bg-primary-dark hover:-translate-y-0.5 transition-all duration-200 shadow-button group">
                 Learn More
                 <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </Link>
@@ -208,7 +208,7 @@ export default function HomePage() {
                 <p className="text-body-sm text-text-tertiary mt-1">+ $1,000 setup</p>
               </div>
 
-              <Link href="/services" className="inline-flex items-center justify-center w-full px-6 py-3 bg-primary text-white text-sm font-semibold rounded-lg hover:bg-primary-dark hover:-translate-y-0.5 transition-all duration-200 shadow-button hover:shadow-glow-sm group">
+              <Link href="/#calculator" className="inline-flex items-center justify-center w-full px-6 py-3 bg-primary text-white text-sm font-semibold rounded-lg hover:bg-primary-dark hover:-translate-y-0.5 transition-all duration-200 shadow-button hover:shadow-glow-sm group">
                 Learn More
                 <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </Link>

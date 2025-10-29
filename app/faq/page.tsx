@@ -71,10 +71,10 @@ export default function FAQPage() {
                     const isOpen = openIndex === index;
                     
                     return (
-                      <div key={qIndex} className="group">
+                      <div key={qIndex} className="group mb-3">
                         <button
                           onClick={() => setOpenIndex(isOpen ? null : index)}
-                          className="w-full flex items-center justify-between p-6 bg-white rounded-xl border border-slate-200 hover:border-[#D4AF37] hover:shadow-lg transition-all duration-300 text-left"
+                          className="w-full flex items-center justify-between p-6 bg-white rounded-xl border-2 border-slate-200 hover:border-[#D4AF37] hover:shadow-lg transition-all duration-300 text-left"
                         >
                           <span className="text-lg font-semibold text-slate-900 pr-8">
                             {faq.q}
@@ -91,7 +91,7 @@ export default function FAQPage() {
                             isOpen ? 'max-h-96 opacity-100 mt-2' : 'max-h-0 opacity-0'
                           }`}
                         >
-                          <div className="p-6 bg-slate-50 rounded-xl border border-slate-200">
+                          <div className="p-6 bg-slate-50 rounded-xl border-2 border-slate-200">
                             <p className="text-slate-700 leading-relaxed">{faq.a}</p>
                           </div>
                         </div>
