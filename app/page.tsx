@@ -14,7 +14,7 @@ export default function HomePage() {
         <div className="relative mx-auto max-w-5xl">
           <div className="text-center">
             {/* Badge with glass effect */}
-            <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary-50 border border-primary-200 rounded-full text-sm font-medium text-primary shadow-button mb-8 animate-fade-in">
+            <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary-50 border border-primary-200 rounded-full text-sm font-medium text-primary shadow-button mb-8 animate-fade-in animate-float">
               <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
@@ -23,18 +23,18 @@ export default function HomePage() {
             </div>
 
             {/* Headline - 60px desktop, 40px mobile */}
-            <h1 className="text-5xl md:text-7xl font-bold text-text-primary text-balance leading-tight tracking-tight animate-slide-up">
+            <h1 className="text-5xl md:text-7xl font-bold text-text-primary text-balance leading-tight tracking-tight animate-fade-in-delay-1">
               Scale Your Business With AI<span className="text-primary">—</span>
               <span className="block mt-2 gradient-text">Without Hiring</span>
             </h1>
 
             {/* Subheadline - 20px, max 48ch */}
-            <p className="mx-auto mt-8 max-w-[48ch] text-xl text-slate-600 leading-relaxed">
+            <p className="mx-auto mt-8 max-w-[48ch] text-xl text-slate-600 leading-relaxed animate-fade-in-delay-2">
               AI-powered receptionist + custom automation built specifically for your roofing, HVAC, or service business.
             </p>
 
             {/* Secondary value prop with icons */}
-            <div className="flex items-center justify-center gap-6 mt-6 text-sm text-slate-700 flex-wrap">
+            <div className="flex items-center justify-center gap-6 mt-6 text-sm text-slate-700 flex-wrap animate-fade-in-delay-3">
               <div className="flex items-center gap-2">
                 <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center">
                   <Check className="h-3 w-3 text-green-600" />
@@ -61,7 +61,7 @@ export default function HomePage() {
                 href="https://calendly.com/jasonriello-corereceptionai/30min"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group inline-flex items-center justify-center px-8 py-4 bg-primary text-white text-lg font-semibold rounded-xl hover:bg-primary-dark transition-all duration-200 hover:-translate-y-1 shadow-glow-sm hover:shadow-glow"
+                className="group inline-flex items-center justify-center px-8 py-4 bg-primary text-white text-lg font-semibold rounded-xl hover:bg-primary-dark transition-all duration-200 hover:-translate-y-1 shadow-glow-sm hover:shadow-glow hover-lift hover-glow-teal active-press"
               >
                 Book Free Strategy Call
                 <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
@@ -101,7 +101,7 @@ export default function HomePage() {
       </section>
 
       {/* Problem Statement Section - Enhanced with Visual Hierarchy */}
-      <section className="relative py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-bg-secondary border-b border-slate-200">
+      <section className="relative py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-bg-secondary border-b border-slate-200 pattern-dots">
         <div className="relative mx-auto max-w-7xl">
           <div className="text-center mb-16">
             <div className="badge badge-outline mb-6 text-error border-error-light bg-error-light">
@@ -117,7 +117,7 @@ export default function HomePage() {
 
           <div className="grid gap-8 md:grid-cols-3">
             {/* Problem Card 1 */}
-            <div className="group bg-white border-2 border-slate-200 rounded-2xl p-8 hover:border-error hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1">
+            <div className="group bg-white border-2 border-slate-200 rounded-2xl p-8 hover:border-error hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1 hover-lift">
               <div className="flex items-center justify-center w-14 h-14 bg-error-light rounded-xl mb-6 group-hover:scale-110 transition-transform duration-300">
                 <Phone className="h-7 w-7 text-error" />
               </div>
@@ -137,7 +137,7 @@ export default function HomePage() {
             </div>
 
             {/* Problem Card 2 */}
-            <div className="group bg-white border-2 border-slate-200 rounded-2xl p-8 hover:border-warning hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1">
+            <div className="group bg-white border-2 border-slate-200 rounded-2xl p-8 hover:border-warning hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1 hover-lift">
               <div className="flex items-center justify-center w-14 h-14 bg-warning-light rounded-xl mb-6 group-hover:scale-110 transition-transform duration-300">
                 <Clock className="h-7 w-7 text-warning" />
               </div>
@@ -157,7 +157,7 @@ export default function HomePage() {
             </div>
 
             {/* Problem Card 3 */}
-            <div className="group bg-white border-2 border-slate-200 rounded-2xl p-8 hover:border-warning hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1">
+            <div className="group bg-white border-2 border-slate-200 rounded-2xl p-8 hover:border-warning hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1 hover-lift">
               <div className="flex items-center justify-center w-14 h-14 bg-warning-light rounded-xl mb-6 group-hover:scale-110 transition-transform duration-300">
                 <Users className="h-7 w-7 text-warning" />
               </div>
@@ -410,7 +410,7 @@ export default function HomePage() {
       </section>
 
       {/* Why CoreReceptionAI - Founder Section */}
-      <section id="about" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-bg-secondary border-b border-slate-200">
+      <section id="about" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-bg-secondary border-b border-slate-200 pattern-hexgrid">
         <div className="relative mx-auto max-w-4xl">
           <div className="text-center mb-12">
             <div className="badge badge-outline mb-6">
@@ -442,15 +442,15 @@ export default function HomePage() {
 
             <div className="mt-10 pt-8 border-t border-slate-200">
               <div className="grid md:grid-cols-3 gap-6 text-center">
-                <div>
+                <div className="animate-fade-in-delay-1">
                   <div className="text-h3 text-primary mb-1">2+ Years</div>
                   <div className="text-body-sm text-text-tertiary">Deep AI Learning</div>
                 </div>
-                <div>
+                <div className="animate-fade-in-delay-2">
                   <div className="text-h3 text-primary mb-1">100% Custom</div>
                   <div className="text-body-sm text-text-tertiary">No Templates Used</div>
                 </div>
-                <div>
+                <div className="animate-fade-in-delay-3">
                   <div className="text-h3 text-primary mb-1">Local Focus</div>
                   <div className="text-body-sm text-text-tertiary">Service Businesses</div>
                 </div>
@@ -468,7 +468,7 @@ export default function HomePage() {
       </section>
 
       {/* How It Works - Process/Stats - Enhanced */}
-      <section id="process" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white border-b border-slate-200">
+      <section id="process" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white border-b border-slate-200 pattern-noise">
 
         <div className="relative mx-auto max-w-7xl">
           <div className="text-center mb-12">
@@ -481,7 +481,7 @@ export default function HomePage() {
           </div>
 
           <div className="grid gap-6 md:grid-cols-3">
-            <div className="group bg-white border-2 border-gold rounded-2xl p-8 hover:shadow-2xl hover:shadow-glow hover:-translate-y-1 transition-all text-center">
+            <div className="group bg-white border-2 border-gold rounded-2xl p-8 hover:shadow-2xl hover:shadow-glow hover:-translate-y-1 transition-all text-center animate-fade-in-delay-1 hover-border-glow">
               <div className="text-6xl font-bold gradient-text mb-4">
                 1-2 weeks
               </div>
@@ -489,7 +489,7 @@ export default function HomePage() {
               <p className="text-sm text-slate-600">Most projects delivered quickly</p>
             </div>
 
-            <div className="group bg-white border-2 border-gold rounded-2xl p-8 hover:shadow-2xl hover:shadow-glow hover:-translate-y-1 transition-all text-center">
+            <div className="group bg-white border-2 border-gold rounded-2xl p-8 hover:shadow-2xl hover:shadow-glow hover:-translate-y-1 transition-all text-center animate-fade-in-delay-2 hover-border-glow">
               <div className="text-6xl font-bold gradient-text mb-4">
                 Direct
               </div>
@@ -497,7 +497,7 @@ export default function HomePage() {
               <p className="text-sm text-slate-600">Work directly with Jason</p>
             </div>
 
-            <div className="group bg-white border-2 border-gold rounded-2xl p-8 hover:shadow-2xl hover:shadow-glow hover:-translate-y-1 transition-all text-center">
+            <div className="group bg-white border-2 border-gold rounded-2xl p-8 hover:shadow-2xl hover:shadow-glow hover:-translate-y-1 transition-all text-center animate-fade-in-delay-3 hover-border-glow">
               <div className="text-6xl font-bold gradient-text mb-4">
                 Industry
               </div>

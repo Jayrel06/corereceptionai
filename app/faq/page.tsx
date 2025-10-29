@@ -71,10 +71,10 @@ export default function FAQPage() {
                     const isOpen = openIndex === index;
                     
                     return (
-                      <div key={qIndex} className="bg-white border border-slate-200 rounded-lg overflow-hidden hover:border-primary-200 transition-all duration-200">
+                      <div key={qIndex} className="bg-white border border-slate-200 rounded-lg overflow-hidden hover:border-primary-200 transition-all duration-200 hover-scale">
                         <button
                           onClick={() => setOpenIndex(isOpen ? null : index)}
-                          className="w-full px-6 py-5 flex items-center justify-between text-left hover:bg-slate-50 transition-colors"
+                          className="w-full px-6 py-5 flex items-center justify-between text-left hover:bg-slate-50 transition-colors gpu-accelerated"
                         >
                           <span className="text-lg font-bold text-slate-900 pr-8">{faq.q}</span>
                           <ChevronDown 

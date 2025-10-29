@@ -15,7 +15,7 @@ export default function AboutPage() {
       </section>
 
       {/* Founder Story */}
-      <section className="py-20 px-6" style={{ backgroundColor: 'white' }}>
+      <section className="py-20 px-6 pattern-hexgrid" style={{ backgroundColor: 'white' }}>
         <div className="max-w-4xl mx-auto">
           <h2 className="text-4xl font-bold mb-8" style={{ color: 'var(--navy-primary)' }}>
             Why CoreReceptionAI Exists
@@ -40,7 +40,7 @@ export default function AboutPage() {
       {/* Early Access */}
       <section className="py-20 px-6" style={{ backgroundColor: 'var(--gray-light)' }}>
         <div className="max-w-4xl mx-auto">
-          <Card variant="bordered" className="p-8 border-2 border-[#D4AF37]">
+          <Card variant="bordered" className="p-8 border-2 border-[#D4AF37] animate-pulse-glow">
             <div
               className="inline-block px-4 py-2 rounded-full text-sm font-semibold mb-6"
               style={{
@@ -71,7 +71,7 @@ export default function AboutPage() {
             Why Work With Me
           </h2>
           <div className="grid md:grid-cols-2 gap-8">
-            <Card variant="bordered">
+            <Card variant="bordered" className="hover-lift">
               <h3 className="text-2xl font-bold mb-4" style={{ color: 'var(--navy-primary)' }}>
                 You Own Everything
               </h3>
@@ -79,7 +79,7 @@ export default function AboutPage() {
                 No vendor lock-in. No recurring fees for things you should own. You get the source code, the systems, and the knowledge to maintain or modify everything yourself.
               </p>
             </Card>
-            <Card variant="bordered">
+            <Card variant="bordered" className="hover-lift">
               <h3 className="text-2xl font-bold mb-4" style={{ color: 'var(--navy-primary)' }}>
                 Built by a Founder
               </h3>
@@ -87,7 +87,7 @@ export default function AboutPage() {
                 I'm not an agency. I'm a business owner who built these systems for myself first. I understand the ROI pressure, the time constraints, and what actually works.
               </p>
             </Card>
-            <Card variant="bordered">
+            <Card variant="bordered" className="hover-lift">
               <h3 className="text-2xl font-bold mb-4" style={{ color: 'var(--navy-primary)' }}>
                 Proven Systems
               </h3>
@@ -95,7 +95,7 @@ export default function AboutPage() {
                 Everything I build for clients is based on systems I've already tested and refined in my own business over two years. No experiments on your dime.
               </p>
             </Card>
-            <Card variant="bordered">
+            <Card variant="bordered" className="hover-lift">
               <h3 className="text-2xl font-bold mb-4" style={{ color: 'var(--navy-primary)' }}>
                 Fast Turnaround
               </h3>
