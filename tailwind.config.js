@@ -6,13 +6,16 @@ module.exports = {
   ],
   theme: {
     extend: {
-      // Professional Color System - Stripe/Vercel inspired
+      // Professional Color System - Foundation-First Design System
       colors: {
         // Primary Blue (use sparingly - CTAs and accents only)
         primary: {
           DEFAULT: '#2563eb',      // blue-600
           dark: '#1e40af',         // blue-700 - hover states
           light: '#3b82f6',        // blue-500 - backgrounds
+          50: '#eff6ff',
+          100: '#dbeafe',
+          200: '#bfdbfe',
         },
         // Backgrounds (prefer white, use slate sparingly)
         bg: {
@@ -25,6 +28,20 @@ module.exports = {
           primary: '#0f172a',      // slate-900 - headings
           secondary: '#334155',    // slate-700 - body
           tertiary: '#64748b',     // slate-500 - captions
+        },
+        // Semantic colors
+        success: {
+          DEFAULT: '#10b981',      // green-500
+          light: '#d1fae5',        // green-100
+          dark: '#065f46',         // green-800
+        },
+        warning: {
+          DEFAULT: '#f59e0b',      // amber-500
+          light: '#fef3c7',        // amber-100
+        },
+        error: {
+          DEFAULT: '#ef4444',      // red-500
+          light: '#fee2e2',        // red-100
         },
       },
       // Typography scale - clean hierarchy
@@ -57,16 +74,46 @@ module.exports = {
         'container': '1280px',    // 7xl - main content
         'narrow': '1024px',       // 5xl - text-heavy sections
       },
-      // Border radius - only 2 values for consistency
+      // Border radius - consistent values
       borderRadius: {
         'DEFAULT': '8px',
         'lg': '12px',
+        'xl': '16px',
+        '2xl': '20px',
       },
-      // Box shadows - subtle, professional
+      // Box shadows - subtle, professional with glass morphism support
       boxShadow: {
         'card': '0 1px 3px 0 rgb(0 0 0 / 0.1)',
         'card-hover': '0 4px 12px 0 rgb(0 0 0 / 0.1)',
         'button': '0 1px 2px 0 rgb(0 0 0 / 0.05)',
+        'glass': '0 8px 32px 0 rgba(31, 38, 135, 0.15)',
+        'glow': '0 0 20px rgba(37, 99, 235, 0.3)',
+        'glow-sm': '0 0 10px rgba(37, 99, 235, 0.2)',
+      },
+      // Backdrop blur for glass morphism
+      backdropBlur: {
+        'xs': '2px',
+        'glass': '12px',
+      },
+      // Animation keyframes
+      keyframes: {
+        'fade-in': {
+          '0%': { opacity: '0', transform: 'translateY(10px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        'slide-up': {
+          '0%': { opacity: '0', transform: 'translateY(20px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        'pulse-glow': {
+          '0%, 100%': { boxShadow: '0 0 10px rgba(37, 99, 235, 0.2)' },
+          '50%': { boxShadow: '0 0 20px rgba(37, 99, 235, 0.4)' },
+        },
+      },
+      animation: {
+        'fade-in': 'fade-in 0.5s ease-out',
+        'slide-up': 'slide-up 0.6s ease-out',
+        'pulse-glow': 'pulse-glow 2s ease-in-out infinite',
       },
     },
   },

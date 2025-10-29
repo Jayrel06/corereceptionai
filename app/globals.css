@@ -4,6 +4,7 @@
 
 /* ============================================
    CoreReceptionAI Design System
+   Foundation-First Approach
    Professional B2B SaaS - Stripe/Vercel Inspired
    ============================================ */
 
@@ -26,8 +27,11 @@
 
   /* Semantic Colors */
   --success: #10b981;     /* green-500 */
+  --success-light: #d1fae5;
   --warning: #f59e0b;     /* amber-500 */
+  --warning-light: #fef3c7;
   --error: #ef4444;       /* red-500 */
+  --error-light: #fee2e2;
 
   /* Backgrounds */
   --bg-primary: #ffffff;
@@ -151,6 +155,50 @@
     box-shadow: 0 4px 12px 0 rgb(0 0 0 / 0.1);
   }
 
+  /* GLASS MORPHISM COMPONENTS */
+  .glass {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+  }
+
+  .glass-dark {
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  /* BADGE COMPONENT */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    border-radius: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.025em;
+  }
+
+  .badge-primary {
+    background: var(--primary-blue);
+    color: white;
+  }
+
+  .badge-success {
+    background: var(--success-light);
+    color: var(--success);
+  }
+
+  .badge-outline {
+    background: transparent;
+    border: 2px solid var(--slate-300);
+    color: var(--text-secondary);
+  }
+
   /* SECTION CONTAINER - Consistent spacing */
   .section {
     padding: 80px 16px;
@@ -169,6 +217,14 @@
 
   .section-slate {
     background: var(--bg-secondary);
+  }
+
+  /* GRADIENT TEXT */
+  .gradient-text {
+    background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-light) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
   }
 }
 
