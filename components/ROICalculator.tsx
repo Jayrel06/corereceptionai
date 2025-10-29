@@ -37,7 +37,7 @@ const industryLabels: Record<string, string> = {
 export default function ROICalculator({ onBookCall }: ROICalculatorProps) {
   const [industry, setIndustry] = useState<string>('hvac');
   const [avgJobValue, setAvgJobValue] = useState<number>(4500);
-  const [monthlyCall, setMonthlyCalls] = useState<number>(150);
+  const [monthlyCall, setMonthlyCalls] = useState<number>(20);
   const [voicemailPercent, setVoicemailPercent] = useState<number>(50);
   const [websiteVisitors, setWebsiteVisitors] = useState<number>(500);
   const [currentConversion, setCurrentConversion] = useState<number>(2);
@@ -93,6 +93,13 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps) {
   const netROI = totalOpportunity - totalInvestment;
   const roiPercentage = ((netROI / totalInvestment) * 100).toFixed(0);
   const breakEvenMonths = Math.ceil(totalInvestment / (totalOpportunity / 12));
+
+  // Capped values for display (credibility)
+  const displayROI = Number(roiPercentage) > 800 ? '800+' : roiPercentage;
+  const displayOpportunity = totalOpportunity > 500000
+    ? '$500K+'
+    : `$${Math.round(totalOpportunity).toLocaleString()}`;
+  const displayBreakEven = breakEvenMonths < 1 ? '1 month' : `${breakEvenMonths} months`;
 
   // Chart data
   const chartData = [
@@ -276,10 +283,10 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps) {
             {/* Big Number */}
             <div className="text-center pb-6 border-b border-slate-200">
               <p className="text-4xl md:text-5xl font-bold text-teal mb-2">
-                ${Math.round(totalOpportunity).toLocaleString()}
+                {displayOpportunity}
               </p>
               <p className="text-xl text-navy font-semibold">Annual Opportunity</p>
-              <p className="text-2xl text-navy font-bold mt-2">{roiPercentage}% ROI in 12 months</p>
+              <p className="text-2xl text-navy font-bold mt-2">{displayROI}% ROI in 12 months</p>
             </div>
 
             {/* Breakdown */}
@@ -344,9 +351,9 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps) {
                 <p className="text-2xl font-bold text-teal">
                   NET ROI: ${Math.round(netROI).toLocaleString()}
                 </p>
-                <p className="text-lg font-semibold text-emerald-600">ROI: {roiPercentage}%</p>
+                <p className="text-lg font-semibold text-emerald-600">ROI: {displayROI}%</p>
                 <p className="text-slate-600">
-                  <span className="font-semibold">Break Even:</span> {breakEvenMonths} months
+                  <span className="font-semibold">Break Even:</span> {displayBreakEven}
                 </p>
               </div>
             </div>
@@ -379,15 +386,15 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps) {
               </button>
               <button
                 onClick={() => {
-                  // Get calculation values from state
-                  const annualOpportunity = Math.round(totalOpportunity);
-                  const roiPercent = roiPercentage;
+                  // Get calculation values from state - use display values for credibility
+                  const annualOpportunity = displayOpportunity;
+                  const roiPercent = displayROI;
                   const netRoi = Math.round(netROI);
-                  const breakEven = breakEvenMonths;
+                  const breakEven = displayBreakEven;
                   const investment = totalInvestment;
 
                   // Validate that calculation is complete
-                  if (!annualOpportunity || annualOpportunity === 0) {
+                  if (!totalOpportunity || totalOpportunity === 0) {
                     alert('Please complete the ROI calculation first');
                     return;
                   }
@@ -398,17 +405,16 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps) {
 
 Here's my ROI analysis from CoreReceptionAI:
 
-📊 RESULTS:
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Annual Opportunity: $${annualOpportunity.toLocaleString()}
+RESULTS:
+Annual Opportunity: ${annualOpportunity}
 ROI: ${roiPercent}%
 Net ROI: $${netRoi.toLocaleString()}
-Break Even: ${breakEven} months
+Break Even: ${breakEven}
 Total Investment: $${investment.toLocaleString()}
 
-I'd like to discuss implementing AI automation for my business.
+I'd like to discuss how AI automation could work for my business.
 
-Generated from: https://corereceptionai.com/calculator
+Generated from: https://corereceptionai.com
   `.trim());
 
                   // Open email client
@@ -422,6 +428,13 @@ Generated from: https://corereceptionai.com/calculator
               </button>
             </div>
           </div>
+        </div>
+
+        {/* Credibility Disclaimer */}
+        <div className="mt-8 text-center max-w-3xl mx-auto">
+          <p className="text-sm text-slate-600">
+            Calculations based on industry averages for service businesses. Your actual results will vary based on current processes, market conditions, and implementation quality.
+          </p>
         </div>
       </div>
     </section>

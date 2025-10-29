@@ -39,12 +39,12 @@ export default function FinalCTA({ onBookCall }: FinalCTAProps) {
   const revenue = watch('revenue');
 
   const painPoints = [
-    { value: 'calls', label: '📞 Missing too many calls' },
-    { value: 'website', label: '🌐 Need a better website' },
-    { value: 'admin', label: '⏰ Drowning in admin work' },
-    { value: 'scale', label: '📈 Can\'t scale without hiring' },
-    { value: 'followup', label: '🔄 Slow follow-up losing leads' },
-    { value: 'unsure', label: '❓ Not sure—need help figuring it out' },
+    { value: 'calls', label: 'Missing too many calls' },
+    { value: 'website', label: 'Need a better website' },
+    { value: 'admin', label: 'Drowning in admin work' },
+    { value: 'scale', label: 'Can\'t scale without hiring' },
+    { value: 'followup', label: 'Slow follow-up losing leads' },
+    { value: 'unsure', label: 'Not sure—need help figuring it out' },
   ];
 
   const onSubmit = async (data: FormData) => {

@@ -64,22 +64,25 @@ export default function Hero({ onBookCall, onCalculate }: HeroProps) {
             </div>
 
             {/* CTAs */}
-            <div className="flex flex-col sm:flex-row gap-4 mb-8">
+            <div className="flex flex-col gap-4 mb-8">
               <button
                 onClick={onBookCall}
                 className="group px-8 py-4 bg-gradient-to-r from-teal-500 to-teal-600 text-white rounded-xl font-semibold text-lg hover:from-teal-600 hover:to-teal-700 transition-all flex items-center justify-center gap-2 shadow-xl shadow-teal-500/25"
               >
                 <Calendar className="w-5 h-5" />
-                Book Free AI Audit
+                Book Free Strategy Call
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </button>
-              <button
-                onClick={onCalculate}
-                className="px-8 py-4 bg-white/10 backdrop-blur-sm text-white border border-white/20 rounded-xl font-semibold text-lg hover:bg-white/20 transition-all flex items-center justify-center gap-2"
-              >
-                <Calculator className="w-5 h-5" />
-                Calculate Lost Revenue
-              </button>
+              <p className="text-sm text-slate-400 text-center">
+                Or email{' '}
+                <a
+                  href="mailto:jason@corereceptionai.com"
+                  className="text-teal-400 hover:text-teal-300 underline transition-colors"
+                >
+                  jason@corereceptionai.com
+                </a>
+                {' '}for quick questions
+              </p>
             </div>
           </div>
 
@@ -118,20 +121,20 @@ export default function Hero({ onBookCall, onCalculate }: HeroProps) {
         <div className="mt-20 pt-8 border-t border-white/10">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div>
-              <div className="text-2xl font-bold text-white">50+</div>
-              <div className="text-sm text-slate-400">Businesses Automated</div>
+              <div className="text-2xl font-bold text-white">6</div>
+              <div className="text-sm text-slate-400">Current Clients</div>
             </div>
             <div>
-              <div className="text-2xl font-bold text-white">48hr</div>
+              <div className="text-2xl font-bold text-white">1-2 weeks</div>
               <div className="text-sm text-slate-400">Average Setup Time</div>
             </div>
             <div>
-              <div className="text-2xl font-bold text-white">94%</div>
-              <div className="text-sm text-slate-400">Client Retention</div>
+              <div className="text-2xl font-bold text-white">100%</div>
+              <div className="text-sm text-slate-400">Direct Founder Access</div>
             </div>
             <div>
-              <div className="text-2xl font-bold text-white">24/7</div>
-              <div className="text-sm text-slate-400">Founder Support</div>
+              <div className="text-2xl font-bold text-white">3</div>
+              <div className="text-sm text-slate-400">Spots Left This Month</div>
             </div>
           </div>
         </div>
