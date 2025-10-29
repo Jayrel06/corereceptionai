@@ -19,7 +19,7 @@ export default function FAQPage() {
       category: 'Pricing & Payment',
       questions: [
         { q: 'What forms of payment do you accept?', a: 'Bank transfer, credit card, or PayPal. For projects over $5,000, I can split payment into milestones.' },
-        { q: 'Are there any hidden fees?', a: 'No. You pay for hosting/domain separately (typically $20-35/month total), but that goes directly to the provider, not me.' },
+        { q: 'Are there any hidden fees?', a: 'No hidden fees. The quoted price includes everything: implementation, training, and ongoing support. The only additional costs are third-party services you choose to use (like AI API credits or phone systems), which you pay directly to those providers.' },
         { q: 'Can I get a refund if I am not satisfied?', a: 'For one-time projects, we do milestone-based payment. You approve each stage before paying. For monthly services like AI Receptionist, cancel anytime with no penalty.' },
       ],
     },
@@ -35,7 +35,7 @@ export default function FAQPage() {
       category: 'About the Service',
       questions: [
         { q: 'Are you an agency or a solo consultant?', a: 'Solo consultant. It is just me, Jason. Everything I build for you, I build myself. No outsourcing, no junior developers.' },
-        { q: 'Do you have a portfolio or case studies?', a: 'CoreReceptionAI launched in November 2024, so I do not have client case studies yet. However, all these systems were built and tested in my own business over 2 years before I started offering them to clients.' },
+        { q: 'Do you have a portfolio or case studies?', a: 'Every system I build is custom, so I don\'t have public case studies. However, CoreReceptionAI itself runs on these exact systems—AI website creation, automated chatbots, lead generation workflows, and more. I use what I sell. During the strategy call, I can show you how these systems work and how they\'d apply to your business.' },
         { q: 'What industries do you work with?', a: 'Primarily service businesses: moving companies, HVAC, roofing, plumbing, legal, consulting. If you book appointments and answer calls, these systems will work for you.' },
       ],
     },
