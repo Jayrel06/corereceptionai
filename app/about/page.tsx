@@ -22,7 +22,7 @@ export default function AboutPage() {
           </h2>
           <div className="space-y-6" style={{ color: 'var(--gray-dark)' }}>
             <p className="text-lg">
-              I'm Jason, and I started CoreReceptionAI in November 2024 after spending two years building automation systems for my own service business.
+              I'm Jason, and I started CoreReceptionAI after spending two years building automation systems for my own service business.
             </p>
             <p className="text-lg">
               I wasn't trying to build an AI consulting company. I was trying to solve a problem: my business was growing, but I couldn't hire fast enough. Every call I missed was money left on the table. Every manual task was time I couldn't spend on high-value work.
@@ -31,7 +31,7 @@ export default function AboutPage() {
               So I built systems. First, an AI phone system that answered calls 24/7. Then lead scoring to filter out tire-kickers. Then automated scheduling, follow-ups, and invoicing. Over two years, I turned what required a team of 5 into something I could run solo.
             </p>
             <p className="text-lg">
-              Other business owners kept asking: "How did you build that?" After explaining it for the hundredth time, I realized I should just build it for them.
+              Other service business owners saw what I'd built and wanted the same systems. That's when I realized I could package these proven solutions as a service.
             </p>
             <p className="text-lg">
               CoreReceptionAI is me taking those same systems I built for myself and packaging them as a service. You get proven, tested automation without spending years figuring it out yourself.
@@ -55,7 +55,7 @@ export default function AboutPage() {
               Early Access Program
             </div>
             <h2 className="text-3xl font-bold mb-6" style={{ color: 'var(--navy-primary)' }}>
-              Launched November 2024
+              Early Access Program
             </h2>
             <p className="text-lg mb-4" style={{ color: 'var(--gray-dark)' }}>
               CoreReceptionAI is brand new. I'm currently taking on 3 founding clients this month.
