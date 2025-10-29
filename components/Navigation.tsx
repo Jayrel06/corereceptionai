@@ -45,7 +45,7 @@ export default function Navigation() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'bg-white/95 backdrop-blur-xl border-b border-slate-200 shadow-sm'
+          ? 'bg-white/95 backdrop-blur-glass border-b border-slate-200 shadow-card'
           : 'bg-white/80 backdrop-blur-sm'
       }`}
     >
@@ -54,7 +54,7 @@ export default function Navigation() {
           {/* Logo */}
           <Link
             href="/"
-            className="text-xl font-semibold tracking-tight text-slate-900 hover:text-blue-600 transition-colors cursor-pointer"
+            className="text-xl font-semibold tracking-tight text-text-primary hover:text-primary transition-colors duration-200 cursor-pointer"
           >
             CoreReceptionAI
           </Link>
@@ -66,7 +66,7 @@ export default function Navigation() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="px-4 py-2 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-all"
+                  className="px-4 py-2 text-sm font-medium text-text-tertiary hover:text-text-primary hover:bg-bg-tertiary rounded-lg transition-all duration-200"
                 >
                   {link.label}
                 </Link>
@@ -75,7 +75,7 @@ export default function Navigation() {
                   key={link.href}
                   href={link.href}
                   onClick={(e) => smoothScroll(e, link.href)}
-                  className="px-4 py-2 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-all"
+                  className="px-4 py-2 text-sm font-medium text-text-tertiary hover:text-text-primary hover:bg-bg-tertiary rounded-lg transition-all duration-200"
                 >
                   {link.label}
                 </a>
@@ -89,7 +89,7 @@ export default function Navigation() {
               href="https://calendly.com/jasonriello-corereceptionai/30min"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center px-6 py-2.5 bg-blue-600 text-white text-sm font-semibold rounded-lg hover:bg-blue-700 transition-all shadow-sm"
+              className="inline-flex items-center justify-center px-6 py-2.5 bg-primary text-white text-sm font-semibold rounded-lg hover:bg-primary-dark hover:-translate-y-0.5 transition-all duration-200 shadow-button hover:shadow-glow-sm"
             >
               Book Strategy Call
             </a>
@@ -122,7 +122,7 @@ export default function Navigation() {
 
       {/* Mobile Full Menu */}
       {mobileOpen && (
-        <div className="lg:hidden border-t border-slate-200 bg-white/98 backdrop-blur-xl">
+        <div className="lg:hidden border-t border-slate-200 bg-white/98 backdrop-blur-glass animate-slide-up">
           <div className="px-6 py-6 space-y-1 max-w-7xl mx-auto">
             {navLinks.map((link) =>
               link.isPage ? (
@@ -130,7 +130,7 @@ export default function Navigation() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setMobileOpen(false)}
-                  className="block px-4 py-3 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-all"
+                  className="block px-4 py-3 text-sm font-medium text-text-tertiary hover:text-text-primary hover:bg-bg-tertiary rounded-lg transition-all duration-200"
                 >
                   {link.label}
                 </Link>
@@ -139,7 +139,7 @@ export default function Navigation() {
                   key={link.href}
                   href={link.href}
                   onClick={(e) => smoothScroll(e, link.href)}
-                  className="block px-4 py-3 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-all"
+                  className="block px-4 py-3 text-sm font-medium text-text-tertiary hover:text-text-primary hover:bg-bg-tertiary rounded-lg transition-all duration-200"
                 >
                   {link.label}
                 </a>
@@ -150,7 +150,7 @@ export default function Navigation() {
                 href="https://calendly.com/jasonriello-corereceptionai/30min"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center w-full px-6 py-3 bg-blue-600 text-white text-sm font-semibold rounded-lg hover:bg-blue-700 transition-all shadow-sm"
+                className="flex items-center justify-center w-full px-6 py-3 bg-primary text-white text-sm font-semibold rounded-lg hover:bg-primary-dark transition-all duration-200 shadow-button"
               >
                 Book Strategy Call
               </a>
