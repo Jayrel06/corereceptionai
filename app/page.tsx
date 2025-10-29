@@ -273,192 +273,192 @@ export default function HomePage() {
 
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
             {/* Service 1 - Website Development */}
-            <div className="group bg-white border border-slate-200 rounded-2xl p-8 hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+            <div className="group bg-white border border-slate-200 rounded-2xl p-8 hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 hover:border-primary-200">
               <div className="mb-6">
-                <h3 className="text-2xl font-bold text-slate-900 mb-2">Website Development</h3>
-                <p className="text-slate-600">Professional site that converts</p>
+                <h3 className="text-h4 text-text-primary mb-2">Website Development</h3>
+                <p className="text-body-sm text-text-tertiary">Professional site that converts</p>
               </div>
 
               <ul className="space-y-3 mb-8">
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-5 h-5 bg-blue-50 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-3 w-3 text-blue-600" />
+                  <div className="flex-shrink-0 w-5 h-5 bg-primary-50 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-3 w-3 text-primary" />
                   </div>
-                  <span className="ml-3 text-sm text-slate-700">Custom design & development</span>
+                  <span className="ml-3 text-body-sm text-text-secondary">Custom design & development</span>
                 </li>
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-5 h-5 bg-blue-50 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-3 w-3 text-blue-600" />
+                  <div className="flex-shrink-0 w-5 h-5 bg-primary-50 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-3 w-3 text-primary" />
                   </div>
-                  <span className="ml-3 text-sm text-slate-700">Mobile-optimized & fast</span>
+                  <span className="ml-3 text-body-sm text-text-secondary">Mobile-optimized & fast</span>
                 </li>
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-5 h-5 bg-blue-50 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-3 w-3 text-blue-600" />
+                  <div className="flex-shrink-0 w-5 h-5 bg-primary-50 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-3 w-3 text-primary" />
                   </div>
-                  <span className="ml-3 text-sm text-slate-700">SEO & analytics included</span>
+                  <span className="ml-3 text-body-sm text-text-secondary">SEO & analytics included</span>
                 </li>
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-5 h-5 bg-blue-50 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-3 w-3 text-blue-600" />
+                  <div className="flex-shrink-0 w-5 h-5 bg-primary-50 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-3 w-3 text-primary" />
                   </div>
-                  <span className="ml-3 text-sm text-slate-700">1-2 week delivery</span>
+                  <span className="ml-3 text-body-sm text-text-secondary">1-2 week delivery</span>
                 </li>
               </ul>
 
               <div className="border-t border-slate-200 pt-6 mb-6">
                 <div className="flex items-baseline gap-2">
-                  <span className="text-3xl font-bold text-slate-900">$1,000-$3,000</span>
+                  <span className="text-3xl font-bold text-text-primary">$1,000-$3,000</span>
                 </div>
-                <p className="text-sm text-slate-500 mt-1">One-time fee</p>
+                <p className="text-body-sm text-text-tertiary mt-1">One-time fee</p>
               </div>
 
-              <Link href="/services" className="inline-flex items-center justify-center w-full px-6 py-3 bg-blue-600 text-white text-sm font-semibold rounded-lg hover:bg-blue-700 transition-all shadow-sm group">
+              <Link href="/services" className="inline-flex items-center justify-center w-full px-6 py-3 bg-primary text-white text-sm font-semibold rounded-lg hover:bg-primary-dark hover:-translate-y-0.5 transition-all duration-200 shadow-button group">
                 Learn More
                 <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
 
             {/* Service 2 - AI Receptionist (Featured) */}
-            <div className="group relative bg-gradient-to-br from-blue-50 to-white border-2 border-blue-600 rounded-2xl p-8 hover:shadow-2xl hover:shadow-blue-600/20 hover:-translate-y-2 transition-all duration-300">
+            <div className="group relative bg-gradient-to-br from-primary-50 to-white border-2 border-primary rounded-2xl p-8 hover:shadow-glow hover:-translate-y-2 transition-all duration-300 animate-fade-in">
               <div className="mb-6">
-                <div className="inline-block px-3 py-1 bg-blue-600 text-white text-xs font-semibold rounded-full mb-3">
+                <div className="badge badge-primary mb-3">
                   MOST POPULAR
                 </div>
-                <h3 className="text-2xl font-bold text-slate-900 mb-2">AI Receptionist</h3>
-                <p className="text-slate-600">Never miss a call again</p>
+                <h3 className="text-h4 text-text-primary mb-2">AI Receptionist</h3>
+                <p className="text-body-sm text-text-tertiary">Never miss a call again</p>
               </div>
 
               <ul className="space-y-3 mb-8">
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-5 h-5 bg-blue-100 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-3 w-3 text-blue-600" />
+                  <div className="flex-shrink-0 w-5 h-5 bg-primary-100 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-3 w-3 text-primary" />
                   </div>
-                  <span className="ml-3 text-sm text-slate-700">24/7 call answering</span>
+                  <span className="ml-3 text-body-sm text-text-secondary">24/7 call answering</span>
                 </li>
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-5 h-5 bg-blue-100 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-3 w-3 text-blue-600" />
+                  <div className="flex-shrink-0 w-5 h-5 bg-primary-100 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-3 w-3 text-primary" />
                   </div>
-                  <span className="ml-3 text-sm text-slate-700">Appointment booking</span>
+                  <span className="ml-3 text-body-sm text-text-secondary">Appointment booking</span>
                 </li>
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-5 h-5 bg-blue-100 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-3 w-3 text-blue-600" />
+                  <div className="flex-shrink-0 w-5 h-5 bg-primary-100 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-3 w-3 text-primary" />
                   </div>
-                  <span className="ml-3 text-sm text-slate-700">Call routing & escalation</span>
+                  <span className="ml-3 text-body-sm text-text-secondary">Call routing & escalation</span>
                 </li>
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-5 h-5 bg-blue-100 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-3 w-3 text-blue-600" />
+                  <div className="flex-shrink-0 w-5 h-5 bg-primary-100 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-3 w-3 text-primary" />
                   </div>
-                  <span className="ml-3 text-sm text-slate-700">48-hour setup</span>
+                  <span className="ml-3 text-body-sm text-text-secondary">48-hour setup</span>
                 </li>
               </ul>
 
               <div className="border-t border-slate-200 pt-6 mb-6">
                 <div className="flex items-baseline gap-2">
-                  <span className="text-3xl font-bold text-slate-900">$200</span>
-                  <span className="text-slate-600">/month</span>
+                  <span className="text-3xl font-bold text-text-primary">$200</span>
+                  <span className="text-text-tertiary">/month</span>
                 </div>
-                <p className="text-sm text-slate-600 mt-1">+ $1,000 setup</p>
+                <p className="text-body-sm text-text-tertiary mt-1">+ $1,000 setup</p>
               </div>
 
-              <Link href="/services" className="inline-flex items-center justify-center w-full px-6 py-3 bg-blue-600 text-white text-sm font-semibold rounded-lg hover:bg-blue-700 transition-all shadow-sm group">
+              <Link href="/services" className="inline-flex items-center justify-center w-full px-6 py-3 bg-primary text-white text-sm font-semibold rounded-lg hover:bg-primary-dark hover:-translate-y-0.5 transition-all duration-200 shadow-button hover:shadow-glow-sm group">
                 Learn More
                 <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
 
             {/* Service 3 - Custom Workflow */}
-            <div className="group bg-white border border-slate-200 rounded-2xl p-8 hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+            <div className="group bg-white border border-slate-200 rounded-2xl p-8 hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 hover:border-primary-200">
               <div className="mb-6">
-                <h3 className="text-2xl font-bold text-slate-900 mb-2">Custom Workflow</h3>
-                <p className="text-slate-600">Automate your unique process</p>
+                <h3 className="text-h4 text-text-primary mb-2">Custom Workflow</h3>
+                <p className="text-body-sm text-text-tertiary">Automate your unique process</p>
               </div>
 
               <ul className="space-y-3 mb-8">
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-5 h-5 bg-blue-50 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-3 w-3 text-blue-600" />
+                  <div className="flex-shrink-0 w-5 h-5 bg-primary-50 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-3 w-3 text-primary" />
                   </div>
-                  <span className="ml-3 text-sm text-slate-700">Lead qualification & routing</span>
+                  <span className="ml-3 text-body-sm text-text-secondary">Lead qualification & routing</span>
                 </li>
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-5 h-5 bg-blue-50 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-3 w-3 text-blue-600" />
+                  <div className="flex-shrink-0 w-5 h-5 bg-primary-50 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-3 w-3 text-primary" />
                   </div>
-                  <span className="ml-3 text-sm text-slate-700">CRM integration</span>
+                  <span className="ml-3 text-body-sm text-text-secondary">CRM integration</span>
                 </li>
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-5 h-5 bg-blue-50 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-3 w-3 text-blue-600" />
+                  <div className="flex-shrink-0 w-5 h-5 bg-primary-50 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-3 w-3 text-primary" />
                   </div>
-                  <span className="ml-3 text-sm text-slate-700">Follow-up automation</span>
+                  <span className="ml-3 text-body-sm text-text-secondary">Follow-up automation</span>
                 </li>
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-5 h-5 bg-blue-50 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-3 w-3 text-blue-600" />
+                  <div className="flex-shrink-0 w-5 h-5 bg-primary-50 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-3 w-3 text-primary" />
                   </div>
-                  <span className="ml-3 text-sm text-slate-700">Custom to your business</span>
+                  <span className="ml-3 text-body-sm text-text-secondary">Custom to your business</span>
                 </li>
               </ul>
 
               <div className="border-t border-slate-200 pt-6 mb-6">
                 <div className="flex items-baseline gap-2">
-                  <span className="text-3xl font-bold text-slate-900">$5,000-$10,000</span>
+                  <span className="text-3xl font-bold text-text-primary">$5,000-$10,000</span>
                 </div>
-                <p className="text-sm text-slate-500 mt-1">One-time setup</p>
+                <p className="text-body-sm text-text-tertiary mt-1">One-time setup</p>
               </div>
 
-              <Link href="/contact" className="inline-flex items-center justify-center w-full px-6 py-3 bg-white text-blue-600 text-sm font-semibold rounded-lg border-2 border-blue-600 hover:bg-slate-50 transition-all shadow-sm group">
+              <Link href="/contact" className="inline-flex items-center justify-center w-full px-6 py-3 bg-white text-primary text-sm font-semibold rounded-lg border-2 border-primary hover:bg-bg-tertiary hover:-translate-y-0.5 transition-all duration-200 shadow-button group">
                 Get Quote
                 <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
 
             {/* Service 4 - Ongoing Retainer */}
-            <div className="group bg-white border border-slate-200 rounded-2xl p-8 hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+            <div className="group bg-white border border-slate-200 rounded-2xl p-8 hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 hover:border-primary-200">
               <div className="mb-6">
-                <h3 className="text-2xl font-bold text-slate-900 mb-2">Ongoing Retainer</h3>
-                <p className="text-slate-600">Continuous optimization</p>
+                <h3 className="text-h4 text-text-primary mb-2">Ongoing Retainer</h3>
+                <p className="text-body-sm text-text-tertiary">Continuous optimization</p>
               </div>
 
               <ul className="space-y-3 mb-8">
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-5 h-5 bg-blue-50 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-3 w-3 text-blue-600" />
+                  <div className="flex-shrink-0 w-5 h-5 bg-primary-50 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-3 w-3 text-primary" />
                   </div>
-                  <span className="ml-3 text-sm text-slate-700">Monthly improvements</span>
+                  <span className="ml-3 text-body-sm text-text-secondary">Monthly improvements</span>
                 </li>
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-5 h-5 bg-blue-50 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-3 w-3 text-blue-600" />
+                  <div className="flex-shrink-0 w-5 h-5 bg-primary-50 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-3 w-3 text-primary" />
                   </div>
-                  <span className="ml-3 text-sm text-slate-700">Priority support</span>
+                  <span className="ml-3 text-body-sm text-text-secondary">Priority support</span>
                 </li>
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-5 h-5 bg-blue-50 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-3 w-3 text-blue-600" />
+                  <div className="flex-shrink-0 w-5 h-5 bg-primary-50 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-3 w-3 text-primary" />
                   </div>
-                  <span className="ml-3 text-sm text-slate-700">Performance reporting</span>
+                  <span className="ml-3 text-body-sm text-text-secondary">Performance reporting</span>
                 </li>
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-5 h-5 bg-blue-50 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-3 w-3 text-blue-600" />
+                  <div className="flex-shrink-0 w-5 h-5 bg-primary-50 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-3 w-3 text-primary" />
                   </div>
-                  <span className="ml-3 text-sm text-slate-700">New automation rollout</span>
+                  <span className="ml-3 text-body-sm text-text-secondary">New automation rollout</span>
                 </li>
               </ul>
 
               <div className="border-t border-slate-200 pt-6 mb-6">
                 <div className="flex items-baseline gap-2">
-                  <span className="text-3xl font-bold text-slate-900">$1,500-$3,000</span>
+                  <span className="text-3xl font-bold text-text-primary">$1,500-$3,000</span>
                 </div>
-                <p className="text-sm text-slate-500 mt-1">Per month</p>
+                <p className="text-body-sm text-text-tertiary mt-1">Per month</p>
               </div>
 
-              <Link href="/contact" className="inline-flex items-center justify-center w-full px-6 py-3 bg-white text-blue-600 text-sm font-semibold rounded-lg border-2 border-blue-600 hover:bg-slate-50 transition-all shadow-sm group">
+              <Link href="/contact" className="inline-flex items-center justify-center w-full px-6 py-3 bg-white text-primary text-sm font-semibold rounded-lg border-2 border-primary hover:bg-bg-tertiary hover:-translate-y-0.5 transition-all duration-200 shadow-button group">
                 Discuss Retainer
                 <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </Link>
