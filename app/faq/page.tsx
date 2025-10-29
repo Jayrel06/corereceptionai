@@ -1,13 +1,83 @@
+import Card from '@/components/ui/Card';
+import Button from '@/components/ui/Button';
+
 export default function FAQPage() {
+  const faqs = [
+    {
+      category: 'Getting Started',
+      questions: [
+        { q: 'How do I know which service I need?', a: 'Book a free strategy call. I will help you identify which automation will have the biggest impact on your business. Most clients start with either the AI Receptionist ($200/month) or a Website + AI Assistant ($2,500-5,000).' },
+        { q: 'How long does implementation take?', a: 'AI Receptionist: 48 hours. Website + AI: 1-2 weeks. Lead Scoring: 3-5 days. Custom Automation: 1-4 weeks depending on complexity.' },
+        { q: 'Do I need to sign a long-term contract?', a: 'No. The AI Receptionist is month-to-month. Everything else is a one-time fee with no ongoing obligations.' },
+      ],
+    },
+    {
+      category: 'Pricing & Payment',
+      questions: [
+        { q: 'What forms of payment do you accept?', a: 'Bank transfer, credit card, or PayPal. For projects over $5,000, I can split payment into milestones.' },
+        { q: 'Are there any hidden fees?', a: 'No. You pay for hosting/domain separately (typically $20-35/month total), but that goes directly to the provider, not me.' },
+        { q: 'Can I get a refund if I am not satisfied?', a: 'For one-time projects, we do milestone-based payment. You approve each stage before paying. For monthly services like AI Receptionist, cancel anytime with no penalty.' },
+      ],
+    },
+    {
+      category: 'Technical',
+      questions: [
+        { q: 'What if I already have a website?', a: 'I can add AI chat to your existing site, or we can rebuild if needed. I will evaluate what makes sense during our call.' },
+        { q: 'Can you integrate with my existing tools?', a: 'Yes. I work with most common CRMs, calendars, and business tools (Salesforce, HubSpot, Google Calendar, Calendly, etc.). If you use something specific, ask during our call.' },
+        { q: 'What happens if something breaks?', a: 'I provide 30 days of free support after launch. After that, I am available at $100/hour for fixes or updates.' },
+      ],
+    },
+    {
+      category: 'About the Service',
+      questions: [
+        { q: 'Are you an agency or a solo consultant?', a: 'Solo consultant. It is just me, Jason. Everything I build for you, I build myself. No outsourcing, no junior developers.' },
+        { q: 'Do you have a portfolio or case studies?', a: 'CoreReceptionAI launched in November 2024, so I do not have client case studies yet. However, all these systems were built and tested in my own business over 2 years before I started offering them to clients.' },
+        { q: 'What industries do you work with?', a: 'Primarily service businesses: moving companies, HVAC, roofing, plumbing, legal, consulting. If you book appointments and answer calls, these systems will work for you.' },
+      ],
+    },
+  ];
+
   return (
     <div className="min-h-screen pt-32 pb-20 px-6" style={{ backgroundColor: 'var(--gray-light)' }}>
-      <div className="max-w-7xl mx-auto">
-        <h1 className="text-4xl font-bold mb-6" style={{ color: 'var(--navy-primary)' }}>
+      <div className="max-w-4xl mx-auto">
+        <h1 className="text-5xl font-bold mb-6 text-center" style={{ color: 'var(--navy-primary)' }}>
           Frequently Asked Questions
         </h1>
-        <p className="text-lg" style={{ color: 'var(--gray-dark)' }}>
-          FAQ page - content coming soon
+        <p className="text-xl text-center mb-12" style={{ color: 'var(--gray-dark)' }}>
+          Everything you need to know about working with CoreReceptionAI.
         </p>
+
+        <div className="space-y-12">
+          {faqs.map((section, sIndex) => (
+            <div key={sIndex}>
+              <h2 className="text-2xl font-bold mb-6" style={{ color: 'var(--navy-primary)' }}>
+                {section.category}
+              </h2>
+              <div className="space-y-6">
+                {section.questions.map((faq, qIndex) => (
+                  <Card key={qIndex} variant="bordered">
+                    <h3 className="text-lg font-bold mb-3" style={{ color: 'var(--navy-primary)' }}>
+                      {faq.q}
+                    </h3>
+                    <p style={{ color: 'var(--gray-dark)' }}>{faq.a}</p>
+                  </Card>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div className="mt-16 text-center p-12 rounded-xl" style={{ backgroundColor: 'white' }}>
+          <h2 className="text-3xl font-bold mb-4" style={{ color: 'var(--navy-primary)' }}>
+            Still have questions?
+          </h2>
+          <p className="text-lg mb-6" style={{ color: 'var(--gray-dark)' }}>
+            Book a free 30-minute call and I will answer all your questions.
+          </p>
+          <Button href="/contact" size="lg">
+            Book Free Strategy Call
+          </Button>
+        </div>
       </div>
     </div>
   );
