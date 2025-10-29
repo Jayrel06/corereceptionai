@@ -138,3 +138,29 @@ Problems to fix:
 - Main page services section is the GOOD example to follow
 - Keep code clean and maintainable
 - Update this file when making significant changes
+
+---
+
+## FIX GUIDE CREATED (2025-01-29)
+
+Created comprehensive `.claude/FIX_GUIDE.md` with:
+- Exact line numbers to change
+- Before/after text for each fix
+- Step-by-step instructions
+- Code examples
+- Reference to good examples in codebase
+
+### Files That Need Fixing:
+1. **app/services/page.tsx** - Replace with main page services
+2. **app/faq/page.tsx** - Add accordion dropdowns
+3. **app/about/page.tsx** - Remove amateur lines (lines 25, 34, 58)
+4. **All pages** - Add colorful gradient backgrounds
+
+### Reference Files (GOOD examples):
+- **app/page.tsx** - Main page with correct services (lines 198-350)
+- **components/FAQ.tsx** - Working accordion code
+- Use these as templates for fixing
+
+User feedback: "all of the backgrounds are white or grayish which is garbage"
+Action: Add Navy/Teal/Emerald gradients throughout
+

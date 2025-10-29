@@ -337,3 +337,35 @@ The website is fully functional and ready to use! Just configure the items above
 
 See `.claude/project_memory.md` and `.claude/CHANGES_2025-01-29.md` for details.
 
+
+## PRIORITY FIXES NEEDED (See .claude/FIX_GUIDE.md for details)
+
+### 1. Services Page (app/services/page.tsx) - HIGH PRIORITY
+**Problem:** Wrong services and pricing
+**Fix:** Copy services from main page (app/page.tsx lines 198-350)
+- Should have: Website Development ($1,000-$3,000), AI Receptionist ($200/mo + $1K setup), Custom Workflow ($5K-$10K), Ongoing Retainer ($1.5K-$3K/mo)
+- Add gradient backgrounds
+
+### 2. FAQ Page (app/faq/page.tsx) - HIGH PRIORITY  
+**Problem:** Static page, no dropdowns, boring backgrounds
+**Fix:** Add accordion functionality like components/FAQ.tsx
+- Add useState for open/closed questions
+- Add ChevronDown icons
+- Add gradient hero and CTA sections
+
+### 3. About Page (app/about/page.tsx) - MEDIUM PRIORITY
+**Problems:**
+- Line 25: Remove "November 2024" (not accurate)
+- Line 34: Replace amateur "hundredth time" line with professional version
+- Line 58: Remove "Launched November 2024"
+**Fix:** See FIX_GUIDE.md for exact replacement text
+
+### 4. Add Colorful Backgrounds - ALL PAGES
+**Problem:** Too much white/gray
+**Fix:** Add gradients like main page
+- Navy/Teal/Emerald gradient heroes
+- Gradient CTA sections
+- Gradient card accents
+
+**COMPLETE FIX INSTRUCTIONS:** See `.claude/FIX_GUIDE.md`
+
