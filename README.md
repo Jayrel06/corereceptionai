@@ -1,5 +1,7 @@
 # CoreReceptionAI Website
 
+**IMPORTANT: This project follows a strict NO EMOJI policy. All design elements use icons from lucide-react or plain text only.**
+
 A high-converting, production-ready website for CoreReceptionAI - an AI operations consulting firm targeting small service businesses.
 
 ##  Built With
@@ -43,21 +45,21 @@ corereceptionai/
 
 ##  Design System
 
-### Colors
+##  Colors
 - **Navy**: `#0f172a` (primary brand color)
 - **Teal**: `#06b6d4` / `#14b8a6` (accent, CTAs)
 - **Slate**: `#f8fafc` to `#475569` (backgrounds, text)
 - **Emerald**: `#10b981` (success, positive metrics)
 - **Amber**: `#f59e0b` (urgency, scarcity badges)
 
-### Typography
+##  Typography
 - **Font**: Inter (all weights 400-800)
 - **Headings**: Bold, tight tracking
 - **Body**: 1.6 line-height for readability
 
 ##  Getting Started
 
-### Development Server
+##  Development Server
 
 The development server is already running! Access it at:
 - **Local**: http://localhost:3000
@@ -77,7 +79,7 @@ cd /c/Users/JRiel/Desktop/corereceptionai
 npm run dev
 ```
 
-### Building for Production
+##  Building for Production
 
 ```bash
 npm run build
@@ -86,13 +88,13 @@ npm run start
 
 ##  Features Implemented
 
-### Navigation
+##  Navigation
 -  Sticky navigation with backdrop blur
 -  Mobile hamburger menu
 -  Smooth scroll to sections
 -  "Taking 3 New Clients" badge with pulse animation
 
-### Hero Section
+##  Hero Section
 -  Two-column layout (60/40 split)
 -  Compelling headline and subheading
 -  3 credibility bullets with icons
@@ -100,27 +102,27 @@ npm run start
 -  Calendar placeholder on right side
 -  Meta-proof badge: "Built in 48 Hours"
 
-### Social Proof
+##  Social Proof
 -  3-card grid (Founder, Technology, Speed)
 -  Honest positioning (no fake credentials)
 
-### Problem Section
+##  Problem Section
 -  4-column grid with statistics
 -  Quantified loss ($15K-$35K/year)
 -  Emotional hooks
 
-### Solution / How It Works
+##  Solution / How It Works
 -  4-step timeline with icons
 -  Investment amounts shown
 -  Navy gradient background
 
-### Services
+##  Services
 -  4 service cards with detailed info
 -  "Most Popular" badge on Website + AI Chat
 -  Expandable cards
 -  Clear pricing and ROI
 
-### ROI Calculator
+##  ROI Calculator
 -  Industry selector (HVAC, Roofing, Plumbing, etc.)
 -  7 input fields
 -  Real-time calculations
@@ -128,21 +130,21 @@ npm run start
 -  Bar chart visualization (Recharts)
 -  Two CTAs (Book Call + Email Report)
 
-### Before/After Comparison
+##  Before/After Comparison
 -  Side-by-side grid
 -  Without AI vs With AI lists
 -  Quantified results
 
-### FAQ
+##  FAQ
 -  7-question accordion
 -  Honest answers addressing objections
 
-### Technical Credibility
+##  Technical Credibility
 -  3-column capability grid
 -  Navy gradient background
 -  Meta-proof footer
 
-### Final CTA
+##  Final CTA
 -  3 CTA options (Email, Book Call, Form)
 -  Multi-step form (3 steps)
 -  Progress bar
@@ -150,13 +152,13 @@ npm run start
 -  API integration for submissions
 -  LocalStorage backup (auto-save)
 
-### Footer
+##  Footer
 -  3-column layout
 -  Quick links with smooth scroll
 -  Contact info
 -  Capacity badge
 
-### Technical Implementation
+##  Technical Implementation
 -  SEO optimized (meta tags, schema markup)
 -  Fully responsive (mobile, tablet, desktop)
 -  Accessibility (WCAG 2.1 AA compliant)
@@ -167,7 +169,7 @@ npm run start
 
 ##  Next Steps / Configuration
 
-### 1. Calendly Integration
+##  1. Calendly Integration
 To activate the calendar booking:
 
 1. Sign up for Calendly (free): https://calendly.com
@@ -186,7 +188,7 @@ Example:
 <script src="https://assets.calendly.com/assets/external/widget.js"></script>
 ```
 
-### 2. Email Service Setup
+##  2. Email Service Setup
 To receive form submissions via email:
 
 1. Choose an email service:
@@ -214,7 +216,7 @@ RESEND_API_KEY=your_key_here
 5. Update `app/api/leads/route.ts`:
 Uncomment the SendGrid code and add your credentials.
 
-### 3. Google Analytics Setup
+##  3. Google Analytics Setup
 1. Get your GA4 Measurement ID from Google Analytics
 2. Add to `app/layout.tsx` in the `<head>` section:
 
@@ -235,14 +237,14 @@ Uncomment the SendGrid code and add your credentials.
 />
 ```
 
-### 4. Domain Setup
+##  4. Domain Setup
 When you're ready to deploy:
 
 1. Update `app/layout.tsx` metadata with your actual domain
 2. Change all instances of `https://corereceptionai.com` to your domain
 3. Update the email address from `jason@corereceptionai.com` to your actual email
 
-### 5. Deployment
+##  5. Deployment
 Deploy to Vercel (recommended for Next.js):
 
 ```bash
@@ -303,7 +305,7 @@ The following events are ready to track (just need GA4 setup):
 - All icons are from Lucide React
 - Color palette is cohesive (Navy + Teal)
 
-## ‍️ Need Help?
+## ️ Need Help?
 
 The website is fully functional and ready to use! Just configure the items above (Calendly, email service, GA4) and you're ready to launch.
 
