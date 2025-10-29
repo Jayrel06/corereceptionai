@@ -312,3 +312,28 @@ The website is fully functional and ready to use! Just configure the items above
 ---
 
 **Built with ️ following the CoreReceptionAI specification**
+
+## Known Issues to Fix (2025-01-29)
+
+### Services Page (app/services/page.tsx)
+- Current version does not match main page services
+- Needs to be updated with correct pricing and offerings
+- Should match the services section on main page exactly
+
+### FAQ Page (app/faq/page.tsx)  
+- Lacks accordion/dropdown functionality
+- All questions visible at once (should collapse)
+- Needs colorful gradient backgrounds
+
+### About Page (app/about/page.tsx)
+- Contains inaccurate timeline information
+- Needs more professional origin story
+- Should remove specific date references
+
+### Design Improvements Needed
+- More colorful gradient backgrounds throughout
+- Less white/gray, more Navy/Teal/Emerald gradients
+- Follow main page styling as reference
+
+See `.claude/project_memory.md` and `.claude/CHANGES_2025-01-29.md` for details.
+
