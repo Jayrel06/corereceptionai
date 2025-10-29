@@ -590,10 +590,19 @@ svg[class*="lucide"] {
   display: none !important;
 }
 
-/* Prevent tofu boxes from showing */
+/* Prevent tofu boxes from showing - NUCLEAR OPTION */
 *::before,
 *::after {
+  content: none !important;
+  display: none !important;
   font-variant-ligatures: none;
+}
+
+/* Re-enable only intentional pseudo-elements */
+.hover-border-glow::before,
+.gradient-overlay-navy::before {
+  content: '' !important;
+  display: block !important;
 }
 
 /* Hide problematic left-side elements causing NO GLYPH */
