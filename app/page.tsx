@@ -6,26 +6,26 @@ import SimpleROICalculator from '@/components/SimpleROICalculator';
 export default function HomePage() {
   return (
     <div className="min-h-screen">
-      {/* Hero Section - Clean, Professional, Stripe-Inspired */}
+      {/* Hero Section - Clean, Professional, Premium Polish */}
       <section id="home" className="relative bg-white px-4 py-24 sm:px-6 lg:px-8 lg:py-32 overflow-hidden border-b border-slate-200">
         {/* Subtle background gradient */}
-        <div className="absolute inset-0 bg-gradient-to-b from-slate-50/50 via-transparent to-transparent"></div>
+        <div className="absolute inset-0 bg-gradient-to-b from-bg-secondary via-transparent to-transparent"></div>
 
         <div className="relative mx-auto max-w-5xl">
           <div className="text-center">
-            {/* Badge */}
-            <div className="inline-flex items-center gap-2 px-4 py-2 bg-blue-50 border border-blue-200 rounded-full text-sm font-medium text-blue-700 mb-8">
+            {/* Badge with glass effect */}
+            <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary-50 border border-primary-200 rounded-full text-sm font-medium text-primary shadow-button mb-8 animate-fade-in">
               <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
               </span>
               Taking 10 New Clients This Month
             </div>
 
             {/* Headline - 60px desktop, 40px mobile */}
-            <h1 className="text-5xl md:text-7xl font-bold text-slate-900 text-balance leading-tight tracking-tight">
-              Scale Your Business With AI<span className="text-blue-600">—</span>
-              <span className="block mt-2 bg-gradient-to-r from-blue-600 via-blue-500 to-blue-600 bg-clip-text text-transparent">Without Hiring</span>
+            <h1 className="text-5xl md:text-7xl font-bold text-text-primary text-balance leading-tight tracking-tight animate-slide-up">
+              Scale Your Business With AI<span className="text-primary">—</span>
+              <span className="block mt-2 gradient-text">Without Hiring</span>
             </h1>
 
             {/* Subheadline - 20px, max 48ch */}
@@ -55,13 +55,13 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* CTA Buttons - Enhanced */}
+            {/* CTA Buttons - Premium Polish */}
             <div className="mt-12 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <a
                 href="https://calendly.com/jasonriello-corereceptionai/30min"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group inline-flex items-center justify-center px-8 py-4 bg-blue-600 text-white text-lg font-semibold rounded-xl hover:bg-blue-700 transition-all hover:-translate-y-1 shadow-lg shadow-blue-600/30 hover:shadow-xl hover:shadow-blue-600/40"
+                className="group inline-flex items-center justify-center px-8 py-4 bg-primary text-white text-lg font-semibold rounded-xl hover:bg-primary-dark transition-all duration-200 hover:-translate-y-1 shadow-glow-sm hover:shadow-glow"
               >
                 Book Free Strategy Call
                 <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
@@ -69,7 +69,7 @@ export default function HomePage() {
 
               <Link
                 href="/services"
-                className="inline-flex items-center justify-center px-8 py-4 bg-white text-slate-700 text-lg font-semibold rounded-xl border border-slate-300 hover:border-slate-400 hover:bg-slate-50 transition-all shadow-sm"
+                className="inline-flex items-center justify-center px-8 py-4 bg-white text-text-secondary text-lg font-semibold rounded-xl border-2 border-slate-300 hover:border-primary hover:bg-bg-tertiary transition-all duration-200 shadow-card hover:shadow-card-hover"
               >
                 View Our Services
               </Link>
@@ -541,32 +541,32 @@ export default function HomePage() {
       </section>
 
       {/* Why CoreReceptionAI - Founder Section */}
-      <section id="about" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-slate-50 border-b border-slate-200">
+      <section id="about" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-bg-secondary border-b border-slate-200">
         <div className="relative mx-auto max-w-4xl">
           <div className="text-center mb-12">
-            <div className="inline-block px-4 py-1.5 bg-blue-50 border border-blue-200 rounded-full text-sm font-medium text-blue-700 mb-6">
+            <div className="badge badge-outline mb-6">
               About Jason
             </div>
-            <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-6">
-              Obsessed with AI. <span className="text-blue-600">Passionate About Local Business.</span>
+            <h2 className="text-h1 text-text-primary mb-6">
+              Obsessed with AI. <span className="gradient-text">Passionate About Local Business.</span>
             </h2>
           </div>
 
-          <div className="bg-white rounded-2xl p-10 md:p-12 border border-slate-200 shadow-xl">
+          <div className="card hover:shadow-glass transition-all duration-300">
             <div className="prose prose-lg max-w-none">
-              <p className="text-xl text-slate-700 leading-relaxed mb-6">
+              <p className="text-body-lg text-text-secondary leading-relaxed mb-6">
                 I'm Jason, and I've spent the last two years diving deep into everything AI—from large language models to automation frameworks to voice technology. What started as curiosity turned into an obsession.
               </p>
 
-              <p className="text-lg text-slate-600 leading-relaxed mb-6">
+              <p className="text-body text-text-tertiary leading-relaxed mb-6">
                 But here's what really drives me: watching local businesses struggle with the same problems I used to face. Missed calls. Administrative overwhelm. Not enough hours in the day. I knew AI could solve these problems, but most solutions were built for enterprises with massive budgets.
               </p>
 
-              <p className="text-lg text-slate-600 leading-relaxed mb-6">
+              <p className="text-body text-text-tertiary leading-relaxed mb-6">
                 So I started building custom AI solutions for service businesses—HVAC companies, roofers, contractors, professional services. Real businesses that needed real help, not generic software or cookie-cutter chatbots.
               </p>
 
-              <p className="text-lg text-slate-700 font-semibold leading-relaxed">
+              <p className="text-body-lg text-text-secondary font-semibold leading-relaxed">
                 Every system I build is custom to your business. No templates. No outsourcing. Just me, my obsession with AI, and a genuine desire to help local businesses grow.
               </p>
             </div>
@@ -574,22 +574,22 @@ export default function HomePage() {
             <div className="mt-10 pt-8 border-t border-slate-200">
               <div className="grid md:grid-cols-3 gap-6 text-center">
                 <div>
-                  <div className="text-2xl font-bold text-blue-600 mb-1">2+ Years</div>
-                  <div className="text-sm text-slate-600">Deep AI Learning</div>
+                  <div className="text-h3 text-primary mb-1">2+ Years</div>
+                  <div className="text-body-sm text-text-tertiary">Deep AI Learning</div>
                 </div>
                 <div>
-                  <div className="text-2xl font-bold text-blue-600 mb-1">100% Custom</div>
-                  <div className="text-sm text-slate-600">No Templates Used</div>
+                  <div className="text-h3 text-primary mb-1">100% Custom</div>
+                  <div className="text-body-sm text-text-tertiary">No Templates Used</div>
                 </div>
                 <div>
-                  <div className="text-2xl font-bold text-blue-600 mb-1">Local Focus</div>
-                  <div className="text-sm text-slate-600">Service Businesses</div>
+                  <div className="text-h3 text-primary mb-1">Local Focus</div>
+                  <div className="text-body-sm text-text-tertiary">Service Businesses</div>
                 </div>
               </div>
             </div>
 
             <div className="mt-8 text-center">
-              <Link href="/about" className="inline-flex items-center justify-center px-8 py-3 bg-blue-600 text-white text-base font-semibold rounded-lg hover:bg-blue-700 transition-all shadow-sm group">
+              <Link href="/about" className="inline-flex items-center justify-center px-8 py-3 bg-primary text-white text-base font-semibold rounded-lg hover:bg-primary-dark hover:-translate-y-0.5 transition-all duration-200 shadow-button hover:shadow-glow-sm group">
                 Read My Full Story
                 <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
               </Link>
