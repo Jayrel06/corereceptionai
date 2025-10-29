@@ -71,21 +71,30 @@ export default function FAQPage() {
                     const isOpen = openIndex === index;
                     
                     return (
-                      <div key={qIndex} className="bg-white border border-slate-200 rounded-lg overflow-hidden hover:border-primary-200 transition-all duration-200 hover-scale">
+                      <div key={qIndex} className="group">
                         <button
                           onClick={() => setOpenIndex(isOpen ? null : index)}
-                          className="w-full px-6 py-5 flex items-center justify-between text-left hover:bg-slate-50 transition-colors gpu-accelerated"
+                          className="w-full flex items-center justify-between p-6 bg-white rounded-xl border border-slate-200 hover:border-[#D4AF37] hover:shadow-lg transition-all duration-300 text-left"
                         >
-                          <span className="text-lg font-bold text-slate-900 pr-8">{faq.q}</span>
+                          <span className="text-lg font-semibold text-slate-900 pr-8">
+                            {faq.q}
+                          </span>
                           <ChevronDown 
-                            className={`flex-shrink-0 h-5 w-5 text-primary transition-transform duration-200 ${isOpen ? 'rotate-180' : ''}`}
+                            className={`w-5 h-5 flex-shrink-0 transition-transform duration-300 ${
+                              isOpen ? 'rotate-180 text-[#D4AF37]' : 'text-slate-400'
+                            }`}
                           />
                         </button>
-                        {isOpen && (
-                          <div className="px-6 pb-5 pt-2">
+                        
+                        <div 
+                          className={`overflow-hidden transition-all duration-300 ${
+                            isOpen ? 'max-h-96 opacity-100 mt-2' : 'max-h-0 opacity-0'
+                          }`}
+                        >
+                          <div className="p-6 bg-slate-50 rounded-xl border border-slate-200">
                             <p className="text-slate-700 leading-relaxed">{faq.a}</p>
                           </div>
-                        )}
+                        </div>
                       </div>
                     );
                   })}
