@@ -18,7 +18,7 @@ export default function ServicesPage() {
       {/* Services Grid */}
       <section className="px-4 py-20 sm:px-6 lg:px-8 bg-gradient-to-b from-slate-50 to-white">
         <div className="max-w-7xl mx-auto">
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
 
             {/* Service 1 - Website Development */}
             <div className="group bg-white border border-slate-200 rounded-2xl p-8 hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 hover:border-primary-200">
