@@ -42,8 +42,7 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps = {}) {
   const [voicemailPercent, setVoicemailPercent] = useState<number>(50);
   const [websiteVisitors, setWebsiteVisitors] = useState<number>(500);
   const [currentConversion, setCurrentConversion] = useState<number>(2);
-  const [adminHours, setAdminHours] = useState<number>(15);
-  const [hourlyValue, setHourlyValue] = useState<number>(75);
+
   const [calculatorStarted, setCalculatorStarted] = useState<boolean>(false);
 
   const handleIndustryChange = (newIndustry: string) => {
@@ -76,19 +75,13 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps = {}) {
   const monthlyAdditionalRevenue = additionalCustomersPerMonth * avgJobValue;
   const annualWebsiteOpportunity = monthlyAdditionalRevenue * 12;
 
-  // Time Saved Value
-  const weeklySavedHours = adminHours * 0.7; // conservative
-  const monthlySavedValue = weeklySavedHours * 4.3 * hourlyValue;
-  const annualTimeSavedValue = monthlySavedValue * 12;
-
   // Total Opportunity
-  const totalOpportunity = annualLostRevenue + annualWebsiteOpportunity + annualTimeSavedValue;
+  const totalOpportunity = annualLostRevenue + annualWebsiteOpportunity;
 
   // Investment
   const websiteInvestment = 2000;
   const aiReceptionistInvestment = 3400; // $1K setup + $200 * 12
-  const customBuildInvestment = 7500;
-  const totalInvestment = websiteInvestment + aiReceptionistInvestment + customBuildInvestment;
+  const totalInvestment = websiteInvestment + aiReceptionistInvestment;
 
   // ROI
   const netROI = totalOpportunity - totalInvestment;
@@ -240,41 +233,6 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps = {}) {
                 <p className="text-xs text-slate-500 mt-1">Most service sites: 1-3%</p>
               </div>
             </div>
-
-            <div className="space-y-3">
-              <h3 className="font-bold text-slate-900 text-base">Your Time & Costs:</h3>
-
-              {/* Admin Hours */}
-              <div>
-                <label htmlFor="admin" className="block text-sm font-semibold text-slate-900 mb-1">
-                  Hours/week on admin tasks
-                </label>
-                <input
-                  id="admin"
-                  type="number"
-                  value={adminHours}
-                  onChange={(e) => setAdminHours(Number(e.target.value))}
-                  placeholder="e.g., 15"
-                  className="w-full px-4 py-2 border-2 border-slate-300 rounded-lg focus:border-teal-500 focus:outline-none"
-                />
-              </div>
-
-              {/* Hourly Value */}
-              <div>
-                <label htmlFor="hourly" className="block text-sm font-semibold text-slate-900 mb-1">
-                  Hourly value of your time
-                </label>
-                <div className="relative">
-                  <span className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-500">$</span>
-                  <input
-                    id="hourly"
-                    type="number"
-                    value={hourlyValue}
-                    onChange={(e) => setHourlyValue(Number(e.target.value))}
-                    placeholder="e.g., 75"
-                    className="w-full pl-8 pr-4 py-2 border-2 border-slate-300 rounded-lg focus:border-teal-500 focus:outline-none"
-                  />
-                </div>
               </div>
             </div>
           </div>
@@ -321,20 +279,6 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps = {}) {
                   </p>
                 </div>
               </details>
-
-              <details className="group">
-                <summary className="cursor-pointer font-semibold text-slate-900 hover:text-teal-600 transition-colors list-none flex items-center justify-between">
-                  <span>Time Saved Value</span>
-                  <ChevronDown className="w-5 h-5 group-open:rotate-180 transition-transform" />
-                </summary>
-                <div className="mt-3 pl-4 space-y-1 text-sm text-slate-600">
-                  <p>Weekly hours saved: {weeklySavedHours.toFixed(1)}</p>
-                  <p>Monthly value: ${Math.round(monthlySavedValue).toLocaleString()}</p>
-                  <p className="font-bold text-emerald-600 text-base pt-2">
-                    Annual Time Saved Value: ${Math.round(annualTimeSavedValue).toLocaleString()}
-                  </p>
-                </div>
-              </details>
             </div>
 
             {/* Investment Analysis */}
@@ -343,7 +287,6 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps = {}) {
               <div className="text-sm text-slate-600 space-y-1">
                 <p>Website + AI Chat: ${websiteInvestment.toLocaleString()}</p>
                 <p>AI Receptionist: ${aiReceptionistInvestment.toLocaleString()}</p>
-                <p>Optional Custom Build: ${customBuildInvestment.toLocaleString()}</p>
                 <p className="font-bold text-slate-900 pt-2">
                   Total Investment: ${totalInvestment.toLocaleString()}
                 </p>
