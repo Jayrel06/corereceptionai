@@ -10,7 +10,7 @@ export default function FreeAuditBanner() {
   };
 
   return (
-    <div className="fixed top-0 left-0 right-0 z-50 bg-gradient-to-r from-blue-600 to-blue-500 text-white py-2.5 px-4 shadow-lg">
+    <div className="fixed top-0 left-0 right-0 z-[60] bg-gradient-to-r from-blue-600 to-blue-500 text-white py-2.5 px-4 shadow-lg">
       <div className="max-w-7xl mx-auto flex items-center justify-center gap-3 flex-wrap text-center">
         <span className="inline-flex items-center gap-2">
           <span className="relative flex h-2 w-2">
