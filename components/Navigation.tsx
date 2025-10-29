@@ -33,7 +33,7 @@ export default function Navigation() {
 
   const navLinks = [
     { label: 'Home', href: '/', isPage: true },
-    { label: 'Services', href: '/services', isPage: true },
+    { label: 'Services', href: '/#services', isPage: false },
     { label: 'How It Works', href: '/#process', isPage: false },
     { label: 'ROI Calculator', href: '/#calculator', isPage: false },
     { label: 'FAQ', href: '/faq', isPage: true },

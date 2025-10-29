@@ -40,13 +40,13 @@ export default function AboutPage() {
       {/* Early Access */}
       <section className="py-20 px-6" style={{ backgroundColor: 'var(--gray-light)' }}>
         <div className="max-w-4xl mx-auto">
-          <Card variant="bordered" className="p-8">
+          <Card variant="bordered" className="p-8 border-2 border-[#D4AF37]">
             <div
               className="inline-block px-4 py-2 rounded-full text-sm font-semibold mb-6"
               style={{
-                backgroundColor: 'rgba(217, 119, 6, 0.2)',
-                color: '#d97706',
-                border: '1px solid rgba(217, 119, 6, 0.3)',
+                backgroundColor: '#FFF8E7',
+                color: '#D4AF37',
+                border: '1px solid #D4AF37',
               }}
             >
               Limited Capacity
@@ -107,16 +107,19 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="py-20 px-6" style={{ backgroundColor: 'var(--navy-primary)', color: 'white' }}>
+      {/* CTA - Navy Gradient */}
+      <section className="bg-gradient-to-r from-[#0A1628] to-[#1a2942] py-20 px-6">
         <div className="max-w-3xl mx-auto text-center">
-          <h2 className="text-4xl font-bold mb-6">Ready to Automate Your Operations?</h2>
-          <p className="text-xl mb-8" style={{ color: 'var(--gray-light)' }}>
+          <h2 className="text-4xl font-bold text-white mb-6">Ready to Automate Your Operations?</h2>
+          <p className="text-white/80 text-xl mb-8 max-w-2xl mx-auto">
             Book a free 30-minute strategy call. I'll help you identify the highest-impact automation for your business.
           </p>
-          <Button href="/contact" size="lg">
-            Book Free Strategy Call
-          </Button>
+          <a
+            href="/contact"
+            className="inline-block px-8 py-4 bg-white text-[#0A1628] rounded-lg font-semibold hover:shadow-glow transition-all"
+          >
+            Book Free Strategy Call →
+          </a>
         </div>
       </section>
     </div>

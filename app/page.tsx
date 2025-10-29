@@ -409,59 +409,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* FAQ Section - Enhanced with card layout */}
-      <section id="faq" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white border-b border-slate-200">
-
-        <div className="relative max-w-4xl mx-auto">
-          <div className="text-center mb-12">
-            <div className="inline-block px-4 py-1.5 bg-slate-100 border border-slate-200 rounded-full text-sm font-medium text-slate-700 mb-6">
-              Common Questions
-            </div>
-            <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
-              Frequently Asked Questions
-            </h2>
-          </div>
-
-          <div className="space-y-4">
-            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg hover:border-gold transition-all">
-              <h3 className="text-xl font-semibold text-slate-900 mb-3">
-                How quickly can you get our AI receptionist live?
-              </h3>
-              <p className="text-slate-600 leading-relaxed">
-                Most AI receptionist implementations are live within 1-2 weeks. We start with a discovery call to understand your business, then build and test the system before going live.
-              </p>
-            </div>
-
-            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg hover:border-gold transition-all">
-              <h3 className="text-xl font-semibold text-slate-900 mb-3">
-                Do you work with businesses outside of HVAC, roofing, and plumbing?
-              </h3>
-              <p className="text-slate-600 leading-relaxed">
-                Yes. While we specialize in service businesses, our automation solutions work for any business that handles customer calls, appointments, and follow-ups.
-              </p>
-            </div>
-
-            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg hover:border-gold transition-all">
-              <h3 className="text-xl font-semibold text-slate-900 mb-3">
-                What if the AI can't handle a complex question?
-              </h3>
-              <p className="text-slate-600 leading-relaxed">
-                The AI is trained to recognize when it needs human help. It will politely transfer urgent or complex calls to your team, while handling routine questions and bookings automatically.
-              </p>
-            </div>
-
-            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg hover:border-gold transition-all">
-              <h3 className="text-xl font-semibold text-slate-900 mb-3">
-                How does pricing work?
-              </h3>
-              <p className="text-slate-600 leading-relaxed">
-                AI Receptionist starts at $1,000 setup + $200/month. Websites range from $1,000-$3,000. Custom automation is $5,000-$10,000 depending on scope. Every project starts with a free consultation.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Why CoreReceptionAI - Founder Section */}
       <section id="about" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-bg-secondary border-b border-slate-200">
         <div className="relative mx-auto max-w-4xl">

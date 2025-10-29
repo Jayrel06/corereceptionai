@@ -43,16 +43,18 @@ export default function FAQPage() {
 
   return (
     <div className="min-h-screen">
-      {/* Hero Section with Gradient */}
-      <section className="relative bg-gradient-to-br from-navy-900 via-slate-900 to-navy-900 px-4 py-24 sm:px-6 lg:px-8 lg:py-32 overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(6,182,212,0.1)_0%,transparent_65%)]"></div>
-        <div className="relative mx-auto max-w-5xl">
-          <div className="text-center">
-            <h1 className="text-5xl sm:text-6xl font-bold text-white mb-6">Frequently Asked Questions</h1>
-            <p className="text-xl text-slate-300 max-w-3xl mx-auto">Everything you need to know about working with CoreReceptionAI.</p>
-          </div>
+      {/* Hero Section - Thin Navy Stripe */}
+      <section className="bg-gradient-to-r from-[#0A1628] to-[#1a2942] py-8">
+        <div className="container mx-auto px-4">
+          <h1 className="text-3xl font-bold text-white text-center">
+            Frequently Asked Questions
+          </h1>
+          <p className="text-white/80 text-center mt-2 max-w-2xl mx-auto">
+            Everything you need to know about working with CoreReceptionAI
+          </p>
         </div>
       </section>
+
 
       {/* FAQ Accordion */}
       <section className="px-4 py-20 sm:px-6 lg:px-8 bg-gradient-to-b from-slate-50 to-white">
@@ -94,14 +96,20 @@ export default function FAQPage() {
         </div>
       </section>
 
-      {/* CTA Section with Gradient */}
-      <section className="relative bg-gradient-to-br from-teal-600 via-emerald-600 to-teal-700 px-4 py-20 sm:px-6 lg:px-8 overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.1)_0%,transparent_60%)]"></div>
-        <div className="relative max-w-4xl mx-auto text-center">
-          <h2 className="text-4xl font-bold text-white mb-6">Still have questions?</h2>
-          <p className="text-xl text-teal-50 mb-8 max-w-2xl mx-auto">Book a free 30-minute call and I will answer all your questions.</p>
-          <Link href="/contact" className="inline-flex items-center justify-center px-8 py-4 bg-white text-teal-700 text-lg font-semibold rounded-lg hover:bg-slate-50 hover:-translate-y-1 transition-all duration-200 shadow-glow">
-            Book Free Strategy Call
+      {/* CTA Section - Navy Gradient */}
+      <section className="bg-gradient-to-r from-[#0A1628] to-[#1a2942] py-16">
+        <div className="container mx-auto px-4 text-center">
+          <h2 className="text-3xl font-bold text-white mb-4">
+            Still have questions?
+          </h2>
+          <p className="text-white/80 mb-8 max-w-2xl mx-auto">
+            Book a free 30-minute call and I will answer all your questions.
+          </p>
+          <Link 
+            href="/contact"
+            className="inline-block px-8 py-4 bg-white text-[#0A1628] rounded-lg font-semibold hover:shadow-glow transition-all"
+          >
+            Book Free Strategy Call →
           </Link>
         </div>
       </section>
