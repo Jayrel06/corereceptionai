@@ -439,7 +439,7 @@ export default function AnalyticsDashboard() {
                 <span>Clear All Data</span>
               </button>
               <p className="text-xs text-red-600 text-center">
-                ⚠️ This action is permanent and cannot be undone
+                WARNING: This action is permanent and cannot be undone
               </p>
             </div>
           </div>

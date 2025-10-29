@@ -1,183 +1,125 @@
-'use client';
+'use client'
 
-import { useState } from 'react';
-import Link from 'next/link';
-import { Menu, X, ChevronDown } from 'lucide-react';
+import { useState, useEffect } from 'react'
+import Link from 'next/link'
 
 export default function Navigation() {
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [servicesDropdownOpen, setServicesDropdownOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false)
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
 
-  const serviceLinks = [
-    { href: '/services/website-ai', label: 'Website + AI Assistant' },
-    { href: '/services/ai-receptionist', label: 'AI Receptionist' },
-    { href: '/services/lead-scoring', label: 'Lead Scoring & Routing' },
-    { href: '/services/custom-automation', label: 'Custom Automation' },
-  ];
+  useEffect(() => {
+    const handleScroll = () => setIsScrolled(window.scrollY > 10)
+    window.addEventListener('scroll', handleScroll)
+    return () => window.removeEventListener('scroll', handleScroll)
+  }, [])
+
+  const scrollToSection = (e: React.MouseEvent, href: string) => {
+    if (href.startsWith('#')) {
+      e.preventDefault()
+      const element = document.querySelector(href)
+      if (element) {
+        const offset = 64
+        const elementPosition = element.getBoundingClientRect().top
+        const offsetPosition = elementPosition + window.pageYOffset - offset
+
+        window.scrollTo({
+          top: offsetPosition,
+          behavior: 'smooth'
+        })
+        setIsMobileMenuOpen(false)
+      }
+    }
+  }
+
+  const navItems = [
+    { label: 'Home', href: '#home' },
+    { label: 'Services', href: '#services' },
+    { label: 'How It Works', href: '#process' },
+    { label: 'ROI Calculator', href: '#calculator' },
+    { label: 'FAQ', href: '#faq' },
+    { label: 'Contact', href: 'mailto:jason@corereceptionai.com' }
+  ]
 
   return (
-    <nav className="fixed top-0 left-0 right-0 bg-white border-b border-gray-200 z-50 shadow-sm">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="flex items-center justify-between h-20">
-          {/* Logo */}
-          <Link href="/" className="text-2xl font-bold" style={{ color: 'var(--navy-primary)' }}>
+    <nav
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+        isScrolled ? 'shadow-lg' : ''
+      }`}
+      style={{
+        background: 'linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(30, 41, 59, 0.95))',
+        backdropFilter: 'blur(12px)',
+        borderBottom: '1px solid rgba(148, 163, 184, 0.1)'
+      }}
+    >
+      <div className="container mx-auto px-4">
+        <div className="flex items-center justify-between h-16">
+          <Link href="/" className="text-xl font-bold text-white">
             CoreReceptionAI
           </Link>
 
-          {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-8">
-            <Link
-              href="/"
-              className="text-base font-medium transition-colors hover:text-blue-600"
-              style={{ color: 'var(--gray-dark)' }}
-            >
-              Home
-            </Link>
-
-            {/* Services Dropdown */}
-            <div
-              className="relative"
-              onMouseEnter={() => setServicesDropdownOpen(true)}
-              onMouseLeave={() => setServicesDropdownOpen(false)}
-            >
-              <button
-                className="flex items-center gap-1 text-base font-medium transition-colors hover:text-blue-600"
-                style={{ color: 'var(--gray-dark)' }}
+          <div className="hidden md:flex items-center space-x-8">
+            {navItems.map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                onClick={(e) => scrollToSection(e, item.href)}
+                className="text-gray-300 hover:text-white transition-colors"
               >
-                Services
-                <ChevronDown className="w-4 h-4" />
-              </button>
-
-              {/* Dropdown Menu */}
-              {servicesDropdownOpen && (
-                <div className="absolute top-full left-0 mt-2 w-64 bg-white rounded-lg shadow-xl border border-gray-200 py-2">
-                  <Link
-                    href="/services"
-                    className="block px-4 py-2 text-sm font-medium transition-colors hover:bg-gray-50"
-                    style={{ color: 'var(--navy-primary)' }}
-                  >
-                    All Services
-                  </Link>
-                  <div className="border-t border-gray-200 my-2"></div>
-                  {serviceLinks.map((service) => (
-                    <Link
-                      key={service.href}
-                      href={service.href}
-                      className="block px-4 py-2 text-sm transition-colors hover:bg-gray-50"
-                      style={{ color: 'var(--gray-dark)' }}
-                    >
-                      {service.label}
-                    </Link>
-                  ))}
-                </div>
-              )}
-            </div>
-
-            <Link
-              href="/about"
-              className="text-base font-medium transition-colors hover:text-blue-600"
-              style={{ color: 'var(--gray-dark)' }}
+                {item.label}
+              </a>
+            ))}
+            <a
+              href="https://calendly.com/jasonriello-corereceptionai/30min"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-6 py-2 rounded-lg font-semibold text-white transition-all hover:scale-105"
+              style={{ background: 'linear-gradient(135deg, #3b82f6, #8b5cf6)' }}
             >
-              About
-            </Link>
-
-            <Link
-              href="/faq"
-              className="text-base font-medium transition-colors hover:text-blue-600"
-              style={{ color: 'var(--gray-dark)' }}
-            >
-              FAQ
-            </Link>
-
-            {/* Contact Button */}
-            <Link
-              href="/contact"
-              className="px-6 py-3 text-white font-semibold rounded-lg transition-all hover:shadow-lg"
-              style={{
-                backgroundColor: 'var(--blue-accent)',
-                boxShadow: '0 2px 8px rgba(49, 130, 206, 0.25)'
-              }}
-            >
-              Contact
-            </Link>
+              Book Strategy Call
+            </a>
           </div>
 
-          {/* Mobile Menu Button */}
           <button
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="md:hidden p-2"
-            style={{ color: 'var(--navy-primary)' }}
+            className="md:hidden text-white"
+            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+            aria-label="Toggle menu"
           >
-            {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              {isMobileMenuOpen ? (
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+              ) : (
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+              )}
+            </svg>
           </button>
         </div>
-
-        {/* Mobile Menu */}
-        {mobileMenuOpen && (
-          <div className="md:hidden py-4 border-t border-gray-200">
-            <Link
-              href="/"
-              className="block py-2 text-base font-medium"
-              style={{ color: 'var(--gray-dark)' }}
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              Home
-            </Link>
-
-            {/* Mobile Services Section */}
-            <div className="py-2">
-              <Link
-                href="/services"
-                className="block text-base font-medium mb-2"
-                style={{ color: 'var(--navy-primary)' }}
-                onClick={() => setMobileMenuOpen(false)}
-              >
-                All Services
-              </Link>
-              <div className="pl-4 space-y-2">
-                {serviceLinks.map((service) => (
-                  <Link
-                    key={service.href}
-                    href={service.href}
-                    className="block text-sm"
-                    style={{ color: 'var(--gray-dark)' }}
-                    onClick={() => setMobileMenuOpen(false)}
-                  >
-                    {service.label}
-                  </Link>
-                ))}
-              </div>
-            </div>
-
-            <Link
-              href="/about"
-              className="block py-2 text-base font-medium"
-              style={{ color: 'var(--gray-dark)' }}
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              About
-            </Link>
-
-            <Link
-              href="/faq"
-              className="block py-2 text-base font-medium"
-              style={{ color: 'var(--gray-dark)' }}
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              FAQ
-            </Link>
-
-            <Link
-              href="/contact"
-              className="block mt-4 px-6 py-3 text-white font-semibold rounded-lg text-center"
-              style={{ backgroundColor: 'var(--blue-accent)' }}
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              Contact
-            </Link>
-          </div>
-        )}
       </div>
+
+      {isMobileMenuOpen && (
+        <div className="md:hidden bg-slate-900 border-t border-slate-800">
+          <div className="px-4 py-4 space-y-3">
+            {navItems.map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                onClick={(e) => scrollToSection(e, item.href)}
+                className="block py-2 text-gray-300 hover:text-white"
+              >
+                {item.label}
+              </a>
+            ))}
+            <a
+              href="https://calendly.com/jasonriello-corereceptionai/30min"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block w-full px-6 py-3 text-center rounded-lg font-semibold text-white"
+              style={{ background: 'linear-gradient(135deg, #3b82f6, #8b5cf6)' }}
+            >
+              Book Strategy Call
+            </a>
+          </div>
+        </div>
+      )}
     </nav>
-  );
+  )
 }

@@ -333,7 +333,7 @@ function TestResultCard({
               {summary.confidence >= 95
                 ? '✓ High confidence'
                 : summary.confidence >= 80
-                  ? '⚠ Moderate confidence'
+                  ? 'WARNING: Moderate confidence'
                   : '○ Low confidence'}
             </p>
           </div>

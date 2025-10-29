@@ -1,13 +1,10 @@
 import Button from '@/components/ui/Button';
 import Link from 'next/link';
 import { Phone, Clock, Users, ArrowRight, Check, Zap, TrendingUp, Shield } from 'lucide-react';
-import Navigation from './components/Navigation';
 
 export default function HomePage() {
   return (
-    <>
-      <Navigation />
-    <div className="min-h-screen pt-16">
+    <div className="min-h-screen">
       {/* Hero Section - Premium Dark Gradient with Floating Elements */}
       <section className="relative overflow-hidden bg-gradient-to-br from-[#0A1628] via-[#0F1F3D] to-[#0A1628] px-4 py-24 sm:px-6 lg:px-8 lg:py-32">
         {/* Animated Background Pattern */}
@@ -421,13 +418,13 @@ export default function HomePage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-6 justify-center items-center text-gray-600">
               <span className="flex items-center gap-2">
-                <span className="text-2xl">📧</span>
+                
                 <a href="mailto:jason@corereceptionai.com" className="hover:text-teal-600 transition-colors">
                   jason@corereceptionai.com
                 </a>
               </span>
               <span className="flex items-center gap-2">
-                <span className="text-2xl">⏱️</span>
+                
                 <span>Usually responds within 24 hours</span>
               </span>
             </div>
@@ -441,22 +438,22 @@ export default function HomePage() {
           <h3 className="text-3xl font-bold mb-12 text-center">Built On Enterprise Technology</h3>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-5xl mx-auto">
             <div className="text-center">
-              <div className="text-5xl mb-3">🤖</div>
+              
               <p className="font-semibold text-lg mb-1">Voice AI</p>
               <p className="text-sm text-gray-400">Vapi, Retell AI</p>
             </div>
             <div className="text-center">
-              <div className="text-5xl mb-3">⚙️</div>
+              
               <p className="font-semibold text-lg mb-1">Automation</p>
               <p className="text-sm text-gray-400">n8n, Make.com</p>
             </div>
             <div className="text-center">
-              <div className="text-5xl mb-3">🔗</div>
+              
               <p className="font-semibold text-lg mb-1">Integration</p>
               <p className="text-sm text-gray-400">Calendar, CRM</p>
             </div>
             <div className="text-center">
-              <div className="text-5xl mb-3">☁️</div>
+              
               <p className="font-semibold text-lg mb-1">Infrastructure</p>
               <p className="text-sm text-gray-400">Enterprise cloud</p>
             </div>
@@ -523,6 +520,5 @@ export default function HomePage() {
         </div>
       </section>
     </div>
-    </>
   );
 }
