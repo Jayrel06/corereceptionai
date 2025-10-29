@@ -119,22 +119,18 @@ export default function Hero({ onBookCall, onCalculate }: HeroProps) {
 
         {/* Bottom Trust Bar */}
         <div className="mt-20 pt-8 border-t border-white/10">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-            <div>
-              <div className="text-2xl font-bold text-white">6</div>
-              <div className="text-sm text-slate-400">Current Clients</div>
-            </div>
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-8 text-center">
             <div>
               <div className="text-2xl font-bold text-white">1-2 weeks</div>
-              <div className="text-sm text-slate-400">Average Setup Time</div>
+              <div className="text-sm text-slate-400">Website Delivery</div>
             </div>
             <div>
               <div className="text-2xl font-bold text-white">100%</div>
-              <div className="text-sm text-slate-400">Direct Founder Access</div>
+              <div className="text-sm text-slate-400">Built by Founder</div>
             </div>
             <div>
               <div className="text-2xl font-bold text-white">3</div>
-              <div className="text-sm text-slate-400">Spots Left This Month</div>
+              <div className="text-sm text-slate-400">Founding Client Spots</div>
             </div>
           </div>
         </div>
