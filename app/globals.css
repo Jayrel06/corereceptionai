@@ -595,3 +595,20 @@ svg[class*="lucide"] {
 *::after {
   font-variant-ligatures: none;
 }
+
+/* Hide problematic left-side elements causing NO GLYPH */
+[style*="left: 0"][style*="position: fixed"],
+[style*="position: fixed"][style*="left: 0"] {
+  display: none !important;
+}
+
+/* Hide vertical NO GLYPH text */
+[style*="writing-mode"],
+[style*="transform: rotate"] {
+  display: none !important;
+}
+
+/* Hide elements with display issues on left edge */
+body > div:first-of-type:not([class]):not([id]) {
+  display: none !important;
+}
