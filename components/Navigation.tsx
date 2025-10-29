@@ -14,6 +14,9 @@ export default function Navigation() {
   }, [])
 
   const smoothScroll = (e: React.MouseEvent<HTMLAnchorElement>, target: string) => {
+    // Only smooth scroll if it's a hash link on the current page
+    if (!target.startsWith('#')) return
+
     e.preventDefault()
     const element = document.querySelector(target)
     if (!element) return
@@ -29,13 +32,13 @@ export default function Navigation() {
   }
 
   const navLinks = [
-    { label: 'Home', href: '#home' },
-    { label: 'Services', href: '#services' },
-    { label: 'How It Works', href: '#process' },
-    { label: 'ROI Calculator', href: '#calculator' },
-    { label: 'FAQ', href: '#faq' },
-    { label: 'About', href: '#about' },
-    { label: 'Contact', href: '#contact' },
+    { label: 'Home', href: '/', isPage: true },
+    { label: 'Services', href: '/services', isPage: true },
+    { label: 'How It Works', href: '/#process', isPage: false },
+    { label: 'ROI Calculator', href: '/#calculator', isPage: false },
+    { label: 'FAQ', href: '/faq', isPage: true },
+    { label: 'About', href: '/about', isPage: true },
+    { label: 'Contact', href: '/contact', isPage: true },
   ]
 
   return (
@@ -51,7 +54,6 @@ export default function Navigation() {
           {/* Logo */}
           <Link
             href="/"
-            onClick={(e) => smoothScroll(e, '#home')}
             className="text-xl font-semibold tracking-tight text-slate-900 hover:text-blue-600 transition-colors cursor-pointer"
           >
             CoreReceptionAI
@@ -59,16 +61,26 @@ export default function Navigation() {
 
           {/* Desktop Full Navigation Menu */}
           <div className="hidden lg:flex items-center gap-1">
-            {navLinks.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                onClick={(e) => smoothScroll(e, link.href)}
-                className="px-4 py-2 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-all"
-              >
-                {link.label}
-              </a>
-            ))}
+            {navLinks.map((link) =>
+              link.isPage ? (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className="px-4 py-2 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-all"
+                >
+                  {link.label}
+                </Link>
+              ) : (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  onClick={(e) => smoothScroll(e, link.href)}
+                  className="px-4 py-2 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-all"
+                >
+                  {link.label}
+                </a>
+              )
+            )}
           </div>
 
           {/* CTA Button */}
@@ -112,16 +124,27 @@ export default function Navigation() {
       {mobileOpen && (
         <div className="lg:hidden border-t border-slate-200 bg-white/98 backdrop-blur-xl">
           <div className="px-6 py-6 space-y-1 max-w-7xl mx-auto">
-            {navLinks.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                onClick={(e) => smoothScroll(e, link.href)}
-                className="block px-4 py-3 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-all"
-              >
-                {link.label}
-              </a>
-            ))}
+            {navLinks.map((link) =>
+              link.isPage ? (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  onClick={() => setMobileOpen(false)}
+                  className="block px-4 py-3 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-all"
+                >
+                  {link.label}
+                </Link>
+              ) : (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  onClick={(e) => smoothScroll(e, link.href)}
+                  className="block px-4 py-3 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-all"
+                >
+                  {link.label}
+                </a>
+              )
+            )}
             <div className="pt-4">
               <a
                 href="https://calendly.com/jasonriello-corereceptionai/30min"
