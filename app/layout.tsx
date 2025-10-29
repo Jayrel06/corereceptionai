@@ -3,7 +3,6 @@ import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
-import FreeAuditBanner from "@/components/FreeAuditBanner";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -135,8 +134,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body suppressHydrationWarning className="pt-[106px]">
-        <FreeAuditBanner />
+      <body suppressHydrationWarning className="pt-16">
         <Navigation />
         {children}
         <Footer />
