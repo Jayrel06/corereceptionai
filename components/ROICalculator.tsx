@@ -115,25 +115,25 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps = {}) {
   ];
 
   return (
-    <section id="calculator" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-slate-50 border-b border-slate-200">
-      <div className="max-w-container mx-auto px-6">
+    <section id="calculator" className="py-12 px-4 sm:px-6 lg:px-8 bg-slate-50 border-b border-slate-200">
+      <div className="max-w-3xl mx-auto px-6">
         {/* Headline */}
-        <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 mb-4">
+        <div className="text-center mb-8">
+          <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-slate-900 mb-3">
             Calculate Your Automation ROI
           </h2>
-          <p className="text-lg md:text-xl text-slate-600">
+          <p className="text-base md:text-lg text-slate-600">
             See exactly how much revenue you're leaving on the table—and what AI could recover.
           </p>
         </div>
 
         {/* Calculator */}
-        <div className="grid lg:grid-cols-2 gap-12">
+        <div className="grid lg:grid-cols-2 gap-8">
           {/* Left Side - Inputs */}
-          <div className="space-y-6">
+          <div className="space-y-4">
             {/* Industry Selector */}
             <div>
-              <label htmlFor="industry" className="block text-sm font-semibold text-slate-900 mb-2">
+              <label htmlFor="industry" className="block text-sm font-semibold text-slate-900 mb-1">
                 Industry
               </label>
               <div className="relative">
@@ -141,7 +141,7 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps = {}) {
                   id="industry"
                   value={industry}
                   onChange={(e) => handleIndustryChange(e.target.value)}
-                  className="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:border-teal-500 focus:outline-none appearance-none bg-white text-slate-900 font-medium"
+                  className="w-full px-4 py-2 border-2 border-slate-300 rounded-lg focus:border-teal-500 focus:outline-none appearance-none bg-white text-slate-900 font-medium"
                 >
                   {Object.keys(industries).map((key) => (
                     <option key={key} value={key}>
@@ -156,12 +156,12 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps = {}) {
               </div>
             </div>
 
-            <div className="space-y-4">
-              <h3 className="font-bold text-slate-900 text-lg">Your Current Situation:</h3>
+            <div className="space-y-3">
+              <h3 className="font-bold text-slate-900 text-base">Your Current Situation:</h3>
 
               {/* Average Job Value */}
               <div>
-                <label htmlFor="avgJob" className="block text-sm font-semibold text-slate-900 mb-2">
+                <label htmlFor="avgJob" className="block text-sm font-semibold text-slate-900 mb-1">
                   Average job value
                 </label>
                 <div className="relative">
@@ -171,14 +171,14 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps = {}) {
                     type="number"
                     value={avgJobValue}
                     onChange={(e) => setAvgJobValue(Number(e.target.value))}
-                    className="w-full pl-8 pr-4 py-3 border-2 border-slate-300 rounded-lg focus:border-teal-500 focus:outline-none"
+                    className="w-full pl-8 pr-4 py-2 border-2 border-slate-300 rounded-lg focus:border-teal-500 focus:outline-none"
                   />
                 </div>
               </div>
 
               {/* Monthly Inbound Calls */}
               <div>
-                <label htmlFor="calls" className="block text-sm font-semibold text-slate-900 mb-2">
+                <label htmlFor="calls" className="block text-sm font-semibold text-slate-900 mb-1">
                   Monthly inbound calls
                 </label>
                 <input
@@ -187,13 +187,13 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps = {}) {
                   value={monthlyCall}
                   onChange={(e) => setMonthlyCalls(Number(e.target.value))}
                   placeholder="e.g., 150"
-                  className="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:border-teal-500 focus:outline-none"
+                  className="w-full px-4 py-2 border-2 border-slate-300 rounded-lg focus:border-teal-500 focus:outline-none"
                 />
               </div>
 
               {/* Voicemail Percentage */}
               <div>
-                <label htmlFor="voicemail" className="block text-sm font-semibold text-slate-900 mb-2">
+                <label htmlFor="voicemail" className="block text-sm font-semibold text-slate-900 mb-1">
                   Calls that go to voicemail: {voicemailPercent}%
                 </label>
                 <input
@@ -209,7 +209,7 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps = {}) {
 
               {/* Website Visitors */}
               <div>
-                <label htmlFor="visitors" className="block text-sm font-semibold text-slate-900 mb-2">
+                <label htmlFor="visitors" className="block text-sm font-semibold text-slate-900 mb-1">
                   Website visitors per month
                 </label>
                 <input
@@ -218,13 +218,13 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps = {}) {
                   value={websiteVisitors}
                   onChange={(e) => setWebsiteVisitors(Number(e.target.value))}
                   placeholder="e.g., 500"
-                  className="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:border-teal-500 focus:outline-none"
+                  className="w-full px-4 py-2 border-2 border-slate-300 rounded-lg focus:border-teal-500 focus:outline-none"
                 />
               </div>
 
               {/* Current Conversion Rate */}
               <div>
-                <label htmlFor="conversion" className="block text-sm font-semibold text-slate-900 mb-2">
+                <label htmlFor="conversion" className="block text-sm font-semibold text-slate-900 mb-1">
                   Current website conversion rate: {currentConversion}%
                 </label>
                 <input
@@ -241,12 +241,12 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps = {}) {
               </div>
             </div>
 
-            <div className="space-y-4">
-              <h3 className="font-bold text-slate-900 text-lg">Your Time & Costs:</h3>
+            <div className="space-y-3">
+              <h3 className="font-bold text-slate-900 text-base">Your Time & Costs:</h3>
 
               {/* Admin Hours */}
               <div>
-                <label htmlFor="admin" className="block text-sm font-semibold text-slate-900 mb-2">
+                <label htmlFor="admin" className="block text-sm font-semibold text-slate-900 mb-1">
                   Hours/week on admin tasks
                 </label>
                 <input
@@ -255,13 +255,13 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps = {}) {
                   value={adminHours}
                   onChange={(e) => setAdminHours(Number(e.target.value))}
                   placeholder="e.g., 15"
-                  className="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:border-teal-500 focus:outline-none"
+                  className="w-full px-4 py-2 border-2 border-slate-300 rounded-lg focus:border-teal-500 focus:outline-none"
                 />
               </div>
 
               {/* Hourly Value */}
               <div>
-                <label htmlFor="hourly" className="block text-sm font-semibold text-slate-900 mb-2">
+                <label htmlFor="hourly" className="block text-sm font-semibold text-slate-900 mb-1">
                   Hourly value of your time
                 </label>
                 <div className="relative">
@@ -272,7 +272,7 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps = {}) {
                     value={hourlyValue}
                     onChange={(e) => setHourlyValue(Number(e.target.value))}
                     placeholder="e.g., 75"
-                    className="w-full pl-8 pr-4 py-3 border-2 border-slate-300 rounded-lg focus:border-teal-500 focus:outline-none"
+                    className="w-full pl-8 pr-4 py-2 border-2 border-slate-300 rounded-lg focus:border-teal-500 focus:outline-none"
                   />
                 </div>
               </div>
@@ -280,7 +280,7 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps = {}) {
           </div>
 
           {/* Right Side - Results */}
-          <div className="bg-white border-2 border-teal-500 rounded-xl p-8 shadow-lg space-y-6">
+          <div className="bg-white border-2 border-teal-500 rounded-xl p-6 shadow-lg space-y-4">
             {/* Big Number */}
             <div className="text-center pb-6 border-b border-slate-200">
               <p className="text-4xl md:text-5xl font-bold text-teal-600 mb-2">
@@ -291,7 +291,7 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps = {}) {
             </div>
 
             {/* Breakdown */}
-            <div className="space-y-4">
+            <div className="space-y-3">
               <details className="group">
                 <summary className="cursor-pointer font-semibold text-slate-900 hover:text-teal-600 transition-colors list-none flex items-center justify-between">
                   <span>Lost Revenue from Missed Calls</span>
@@ -338,7 +338,7 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps = {}) {
             </div>
 
             {/* Investment Analysis */}
-            <div className="pt-6 border-t border-slate-200 space-y-3">
+            <div className="pt-4 border-t border-slate-200 space-y-2">
               <h4 className="font-bold text-slate-900">Investment Analysis:</h4>
               <div className="text-sm text-slate-600 space-y-1">
                 <p>Website + AI Chat: ${websiteInvestment.toLocaleString()}</p>
@@ -376,7 +376,7 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps = {}) {
             </div>
 
             {/* CTAs */}
-            <div className="space-y-3 pt-6">
+            <div className="space-y-3 pt-4">
               <a
                 href="/contact"
                 className="w-full flex items-center justify-center gap-2 px-6 py-4 bg-teal-600 text-white rounded-lg font-bold hover:bg-teal-700 transition-all shadow-md hover:shadow-lg"
@@ -432,7 +432,7 @@ Generated from: https://corereceptionai.com
         </div>
 
         {/* Credibility Disclaimer */}
-        <div className="mt-8 text-center max-w-3xl mx-auto">
+        <div className="mt-6 text-center max-w-3xl mx-auto">
           <p className="text-sm text-slate-600">
             Calculations based on industry averages for service businesses. Your actual results will vary based on current processes, market conditions, and implementation quality.
           </p>

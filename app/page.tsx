@@ -429,64 +429,60 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Final CTA - Enhanced with dramatic visual impact */}
-      <section id="contact" className="relative py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-primary via-primary-light to-primary overflow-hidden">
-        {/* Animated gradient orbs */}
-        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-gold/20 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-teal/20 rounded-full blur-3xl"></div>
+      {/* Final CTA - Footer Style */}
+      <section className="relative py-20 bg-slate-900 overflow-hidden">
+        {/* Background gradient */}
+        <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-800 to-teal-900 opacity-50" />
 
-        {/* Grid pattern overlay */}
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff08_1px,transparent_1px),linear-gradient(to_bottom,#ffffff08_1px,transparent_1px)] bg-[size:64px_64px]"></div>
-
-        <div className="relative mx-auto max-w-4xl text-center">
-          <div className="inline-flex items-center gap-2 px-4 py-2 bg-gold/10 border border-gold/30 rounded-full text-sm font-medium text-gold-light mb-8">
-            <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-gold opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-gold"></span>
-            </span>
-            Limited Availability
+        {/* Content */}
+        <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
+          {/* Limited Availability Badge */}
+          <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-sm rounded-full mb-6 animate-fade-in">
+            <div className="w-2 h-2 bg-red-500 rounded-full animate-pulse" />
+            <span className="text-sm font-medium text-white">Limited Availability</span>
           </div>
 
-          <h2 className="text-5xl md:text-6xl font-bold text-white mb-6 leading-tight">
-            Ready to Scale <span className="bg-gradient-to-r from-gold-light via-gold to-gold-light bg-clip-text text-transparent">Without Hiring?</span>
+          {/* Heading */}
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 animate-fade-in-delay-1">
+            Ready to Scale <span className="text-gold-400">Without Hiring?</span>
           </h2>
 
-          <p className="text-xl text-slate-300 mb-10 max-w-2xl mx-auto leading-relaxed">
+          {/* Subheading */}
+          <p className="text-xl text-gray-300 mb-8 animate-fade-in-delay-2">
             Book a 30-minute strategy call to see exactly how AI can transform your operations
           </p>
 
-          <a
-            href="https://calendly.com/jasonriello-corereceptionai/30min"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center justify-center px-10 py-5 bg-gradient-to-r from-gold to-gold-dark text-primary text-lg font-semibold rounded-xl hover:from-gold-light hover:to-gold transition-all hover:-translate-y-1 shadow-2xl shadow-glow hover:shadow-glow group"
-          >
-            Book Your Free Call
-            <ArrowRight className="ml-3 h-6 w-6 group-hover:translate-x-1 transition-transform" />
-          </a>
+          {/* CTA Button */}
+          <div className="mb-8 animate-fade-in-delay-2">
+            <a
+              href="https://calendly.com/jasonriello-corereceptionai/30min"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 hover:shadow-2xl hover:scale-105"
+              style={{ backgroundColor: '#D4AF37', color: '#0f172a' }}
+            >
+              Book Your Free Call
+              <ArrowRight className="w-5 h-5" />
+            </a>
+          </div>
 
-          <p className="mt-8 text-sm text-slate-400">
+          {/* Reassurance Text */}
+          <p className="text-sm text-gray-400 mb-6 animate-fade-in-delay-3">
             No sales pitch. Just a real conversation about your business.
           </p>
 
-          {/* Trust indicators */}
-          <div className="flex flex-wrap items-center justify-center gap-6 mt-12 text-xs text-slate-400">
-            <div className="flex items-center gap-1.5">
-              <div className="w-4 h-4 bg-slate-700 rounded-full flex items-center justify-center">
-                <Check className="h-2.5 w-2.5 text-slate-300" />
-              </div>
+          {/* Three Checkmarks */}
+          <div className="flex flex-wrap justify-center gap-6 text-sm animate-fade-in-delay-3">
+            <div className="flex items-center gap-2 text-gray-300">
+              <Check className="w-4 h-4 text-green-400" />
               <span>30-minute free consultation</span>
             </div>
-            <div className="flex items-center gap-1.5">
-              <div className="w-4 h-4 bg-slate-700 rounded-full flex items-center justify-center">
-                <Check className="h-2.5 w-2.5 text-slate-300" />
-              </div>
+            <div className="flex items-center gap-2 text-gray-300">
+              <Check className="w-4 h-4 text-green-400" />
               <span>Custom ROI analysis included</span>
             </div>
-            <div className="flex items-center gap-1.5">
-              <div className="w-4 h-4 bg-slate-700 rounded-full flex items-center justify-center">
-                <Check className="h-2.5 w-2.5 text-slate-300" />
-              </div>
+            <div className="flex items-center gap-2 text-gray-300">
+              <Check className="w-4 h-4 text-green-400" />
               <span>No commitment required</span>
             </div>
           </div>
