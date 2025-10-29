@@ -285,11 +285,11 @@ export default function HomePage() {
       <section id="services" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-slate-50 border-b border-slate-200">
         <div className="relative mx-auto max-w-7xl">
           <div className="text-center mb-16">
-            <div className="inline-block px-4 py-1.5 bg-blue-50 border border-blue-200 rounded-full text-sm font-medium text-blue-700 mb-6">
+            <div className="inline-block px-4 py-1.5 bg-primary-50 border border-primary-200 rounded-full text-sm font-medium text-primary mb-6">
               Our Services
             </div>
             <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
-              Complete AI Solutions <span className="text-blue-600">For Your Business</span>
+              Complete AI Solutions <span className="gradient-text">For Your Business</span>
             </h2>
             <p className="text-xl text-slate-600 max-w-2xl mx-auto">
               From website to automation, everything you need to grow with AI
@@ -497,11 +497,11 @@ export default function HomePage() {
       <section id="calculator" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-slate-50 border-b border-slate-200">
         <div className="relative max-w-6xl mx-auto">
           <div className="text-center mb-12">
-            <div className="inline-block px-4 py-1.5 bg-green-50 border border-green-200 rounded-full text-sm font-medium text-green-700 mb-6">
+            <div className="inline-block px-4 py-1.5 bg-success-light border border-success rounded-full text-sm font-medium text-success-dark mb-6">
               Interactive ROI Calculator
             </div>
             <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-6">
-              Calculate Your <span className="text-blue-600">Exact ROI</span>
+              Calculate Your <span className="gradient-text">Exact ROI</span>
             </h2>
             <p className="text-xl text-slate-600 max-w-2xl mx-auto">
               See exactly how much revenue you're losing to missed calls and manual processes
@@ -526,7 +526,7 @@ export default function HomePage() {
           </div>
 
           <div className="space-y-4">
-            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg hover:border-blue-200 transition-all">
+            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg hover:border-gold transition-all">
               <h3 className="text-xl font-semibold text-slate-900 mb-3">
                 How quickly can you get our AI receptionist live?
               </h3>
@@ -535,7 +535,7 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg hover:border-blue-200 transition-all">
+            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg hover:border-gold transition-all">
               <h3 className="text-xl font-semibold text-slate-900 mb-3">
                 Do you work with businesses outside of HVAC, roofing, and plumbing?
               </h3>
@@ -544,7 +544,7 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg hover:border-blue-200 transition-all">
+            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg hover:border-gold transition-all">
               <h3 className="text-xl font-semibold text-slate-900 mb-3">
                 What if the AI can't handle a complex question?
               </h3>
@@ -553,7 +553,7 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg hover:border-blue-200 transition-all">
+            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg hover:border-gold transition-all">
               <h3 className="text-xl font-semibold text-slate-900 mb-3">
                 How does pricing work?
               </h3>
@@ -628,33 +628,33 @@ export default function HomePage() {
 
         <div className="relative mx-auto max-w-7xl">
           <div className="text-center mb-12">
-            <div className="inline-block px-4 py-1.5 bg-blue-50 border border-blue-200 rounded-full text-sm font-medium text-blue-700 mb-6">
+            <div className="inline-block px-4 py-1.5 bg-primary-50 border border-primary-200 rounded-full text-sm font-medium text-primary mb-6">
               Why Choose Us
             </div>
             <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
-              The CoreReceptionAI <span className="text-blue-600">Advantage</span>
+              The CoreReceptionAI <span className="gradient-text">Advantage</span>
             </h2>
           </div>
 
           <div className="grid gap-6 md:grid-cols-3">
-            <div className="group bg-white border-2 border-blue-600 rounded-2xl p-8 hover:shadow-2xl hover:shadow-blue-600/20 hover:-translate-y-1 transition-all text-center">
-              <div className="text-6xl font-bold bg-gradient-to-r from-blue-600 to-blue-500 bg-clip-text text-transparent mb-4">
+            <div className="group bg-white border-2 border-gold rounded-2xl p-8 hover:shadow-2xl hover:shadow-glow hover:-translate-y-1 transition-all text-center">
+              <div className="text-6xl font-bold gradient-text mb-4">
                 1-2 weeks
               </div>
               <p className="text-xl font-semibold text-slate-900 mb-2">Fast Implementation</p>
               <p className="text-sm text-slate-600">Most projects delivered quickly</p>
             </div>
 
-            <div className="group bg-white border-2 border-blue-600 rounded-2xl p-8 hover:shadow-2xl hover:shadow-blue-600/20 hover:-translate-y-1 transition-all text-center">
-              <div className="text-6xl font-bold bg-gradient-to-r from-blue-600 to-blue-500 bg-clip-text text-transparent mb-4">
+            <div className="group bg-white border-2 border-gold rounded-2xl p-8 hover:shadow-2xl hover:shadow-glow hover:-translate-y-1 transition-all text-center">
+              <div className="text-6xl font-bold gradient-text mb-4">
                 Direct
               </div>
               <p className="text-xl font-semibold text-slate-900 mb-2">Founder Access</p>
               <p className="text-sm text-slate-600">Work directly with Jason</p>
             </div>
 
-            <div className="group bg-white border-2 border-blue-600 rounded-2xl p-8 hover:shadow-2xl hover:shadow-blue-600/20 hover:-translate-y-1 transition-all text-center">
-              <div className="text-6xl font-bold bg-gradient-to-r from-blue-600 to-blue-500 bg-clip-text text-transparent mb-4">
+            <div className="group bg-white border-2 border-gold rounded-2xl p-8 hover:shadow-2xl hover:shadow-glow hover:-translate-y-1 transition-all text-center">
+              <div className="text-6xl font-bold gradient-text mb-4">
                 Industry
               </div>
               <p className="text-xl font-semibold text-slate-900 mb-2">Specific Solutions</p>
@@ -665,25 +665,25 @@ export default function HomePage() {
       </section>
 
       {/* Final CTA - Enhanced with dramatic visual impact */}
-      <section id="contact" className="relative py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 overflow-hidden">
+      <section id="contact" className="relative py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-primary via-primary-light to-primary overflow-hidden">
         {/* Animated gradient orbs */}
-        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-purple-600/20 rounded-full blur-3xl"></div>
+        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-gold/20 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-teal/20 rounded-full blur-3xl"></div>
 
         {/* Grid pattern overlay */}
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff08_1px,transparent_1px),linear-gradient(to_bottom,#ffffff08_1px,transparent_1px)] bg-[size:64px_64px]"></div>
 
         <div className="relative mx-auto max-w-4xl text-center">
-          <div className="inline-flex items-center gap-2 px-4 py-2 bg-blue-500/10 border border-blue-500/30 rounded-full text-sm font-medium text-blue-400 mb-8">
+          <div className="inline-flex items-center gap-2 px-4 py-2 bg-gold/10 border border-gold/30 rounded-full text-sm font-medium text-gold-light mb-8">
             <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-gold opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-gold"></span>
             </span>
             Limited Availability
           </div>
 
           <h2 className="text-5xl md:text-6xl font-bold text-white mb-6 leading-tight">
-            Ready to Scale <span className="bg-gradient-to-r from-blue-400 via-blue-300 to-blue-400 bg-clip-text text-transparent">Without Hiring?</span>
+            Ready to Scale <span className="bg-gradient-to-r from-gold-light via-gold to-gold-light bg-clip-text text-transparent">Without Hiring?</span>
           </h2>
 
           <p className="text-xl text-slate-300 mb-10 max-w-2xl mx-auto leading-relaxed">
@@ -694,7 +694,7 @@ export default function HomePage() {
             href="https://calendly.com/jasonriello-corereceptionai/30min"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center px-10 py-5 bg-gradient-to-r from-blue-600 to-blue-500 text-white text-lg font-semibold rounded-xl hover:from-blue-500 hover:to-blue-400 transition-all hover:-translate-y-1 shadow-2xl shadow-blue-600/50 hover:shadow-blue-500/60 group"
+            className="inline-flex items-center justify-center px-10 py-5 bg-gradient-to-r from-gold to-gold-dark text-primary text-lg font-semibold rounded-xl hover:from-gold-light hover:to-gold transition-all hover:-translate-y-1 shadow-2xl shadow-glow hover:shadow-glow group"
           >
             Book Your Free Call
             <ArrowRight className="ml-3 h-6 w-6 group-hover:translate-x-1 transition-transform" />
