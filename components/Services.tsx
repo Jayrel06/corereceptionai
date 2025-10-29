@@ -102,14 +102,14 @@ export default function Services({ onBookCall }: ServicesProps) {
             return (
               <div
                 key={index}
-                className={`relative bg-white rounded-2xl p-6 transition-all ${
+                className={`group relative bg-white rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 ${
                   service.popular
-                    ? 'ring-2 ring-teal-500 shadow-2xl scale-105 lg:scale-110'
-                    : 'border border-slate-200 hover:shadow-xl hover:border-slate-300'
+                    ? 'ring-2 ring-teal-500 shadow-card-hover hover:shadow-glow scale-105 lg:scale-110'
+                    : 'border border-slate-200 shadow-card hover:shadow-card-hover hover:border-teal-200 hover:shadow-glow'
                 }`}
               >
                 {service.popular && (
-                  <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 px-4 py-1.5 bg-gradient-to-r from-teal-500 to-emerald-500 text-white text-xs font-bold rounded-full shadow-lg flex items-center gap-1">
+                  <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 px-4 py-1.5 bg-gradient-to-r from-teal-500 to-emerald-500 text-white text-xs font-bold rounded-full shadow-glow flex items-center gap-1">
                     <span className="text-lg"></span> MOST POPULAR
                   </div>
                 )}
@@ -150,8 +150,8 @@ export default function Services({ onBookCall }: ServicesProps) {
                     onClick={onBookCall}
                     className={`w-full py-3 rounded-lg font-semibold flex items-center justify-center gap-2 transition-all ${
                       service.popular
-                        ? `bg-gradient-to-r ${service.gradient} text-white hover:shadow-lg hover:scale-105`
-                        : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                        ? `bg-gradient-to-r ${service.gradient} text-white shadow-soft hover:shadow-medium hover:scale-105`
+                        : 'bg-slate-100 text-slate-700 hover:bg-slate-200 shadow-soft hover:shadow-medium'
                     }`}
                   >
                     Get Started

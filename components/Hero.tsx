@@ -49,15 +49,15 @@ export default function Hero({ onBookCall, onCalculate }: HeroProps) {
 
             {/* Key Metrics */}
             <div className="grid grid-cols-3 gap-4 mb-8">
-              <div className="text-center p-3 bg-white/5 rounded-lg backdrop-blur-sm border border-white/10">
+              <div className="text-center p-3 bg-glass-light backdrop-blur-glass rounded-lg border border-white/20 shadow-depth-1 hover:shadow-depth-2 transition-all">
                 <div className="text-2xl font-bold text-teal-400">ROI in 30 Days</div>
                 <div className="text-xs text-slate-400">Avg ROI</div>
               </div>
-              <div className="text-center p-3 bg-white/5 rounded-lg backdrop-blur-sm border border-white/10">
+              <div className="text-center p-3 bg-glass-light backdrop-blur-glass rounded-lg border border-white/20 shadow-depth-1 hover:shadow-depth-2 transition-all">
                 <div className="text-2xl font-bold text-teal-400">48hr</div>
                 <div className="text-xs text-slate-400">Setup</div>
               </div>
-              <div className="text-center p-3 bg-white/5 rounded-lg backdrop-blur-sm border border-white/10">
+              <div className="text-center p-3 bg-glass-light backdrop-blur-glass rounded-lg border border-white/20 shadow-depth-1 hover:shadow-depth-2 transition-all">
                 <div className="text-2xl font-bold text-teal-400">$15K</div>
                 <div className="text-xs text-slate-400">Monthly Recovery</div>
               </div>
@@ -67,7 +67,7 @@ export default function Hero({ onBookCall, onCalculate }: HeroProps) {
             <div className="flex flex-col gap-4 mb-8">
               <button
                 onClick={onBookCall}
-                className="group px-8 py-4 bg-gradient-to-r from-teal-500 to-teal-600 text-white rounded-xl font-semibold text-lg hover:from-teal-600 hover:to-teal-700 transition-all flex items-center justify-center gap-2 shadow-xl shadow-teal-500/25"
+                className="group px-8 py-4 bg-gradient-to-r from-teal-500 to-teal-600 text-white rounded-xl font-semibold text-lg hover:from-teal-600 hover:to-teal-700 transition-all flex items-center justify-center gap-2 shadow-glow hover:shadow-strong hover:scale-[1.02]"
               >
                 <Calendar className="w-5 h-5" />
                 Book Free Strategy Call

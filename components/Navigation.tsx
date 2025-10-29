@@ -66,7 +66,7 @@ export default function Navigation() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="px-4 py-2 text-sm font-medium text-text-tertiary hover:text-text-primary hover:bg-bg-tertiary rounded-lg transition-all duration-200"
+                  className="px-4 py-2 text-sm font-medium text-text-tertiary hover:text-text-primary hover:bg-bg-tertiary rounded-lg transition-all duration-200 hover:drop-shadow-sm"
                 >
                   {link.label}
                 </Link>
@@ -75,7 +75,7 @@ export default function Navigation() {
                   key={link.href}
                   href={link.href}
                   onClick={(e) => smoothScroll(e, link.href)}
-                  className="px-4 py-2 text-sm font-medium text-text-tertiary hover:text-text-primary hover:bg-bg-tertiary rounded-lg transition-all duration-200"
+                  className="px-4 py-2 text-sm font-medium text-text-tertiary hover:text-text-primary hover:bg-bg-tertiary rounded-lg transition-all duration-200 hover:drop-shadow-sm"
                 >
                   {link.label}
                 </a>
@@ -130,7 +130,7 @@ export default function Navigation() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setMobileOpen(false)}
-                  className="block px-4 py-3 text-sm font-medium text-text-tertiary hover:text-text-primary hover:bg-bg-tertiary rounded-lg transition-all duration-200"
+                  className="block px-4 py-3 text-sm font-medium text-text-tertiary hover:text-text-primary hover:bg-bg-tertiary rounded-lg transition-all duration-200 hover:drop-shadow-sm"
                 >
                   {link.label}
                 </Link>
@@ -139,7 +139,7 @@ export default function Navigation() {
                   key={link.href}
                   href={link.href}
                   onClick={(e) => smoothScroll(e, link.href)}
-                  className="block px-4 py-3 text-sm font-medium text-text-tertiary hover:text-text-primary hover:bg-bg-tertiary rounded-lg transition-all duration-200"
+                  className="block px-4 py-3 text-sm font-medium text-text-tertiary hover:text-text-primary hover:bg-bg-tertiary rounded-lg transition-all duration-200 hover:drop-shadow-sm"
                 >
                   {link.label}
                 </a>
