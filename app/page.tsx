@@ -330,7 +330,7 @@ export default function HomePage() {
       </section>
 
       {/* Why CoreReceptionAI - Founder Section */}
-      <section id="about" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-bg-secondary border-b border-slate-200 pattern-hexgrid">
+      <section id="about" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-bg-secondary border-b border-slate-200">
         <div className="relative mx-auto max-w-4xl">
           <div className="text-center mb-12">
             <div className="badge badge-outline mb-6">
