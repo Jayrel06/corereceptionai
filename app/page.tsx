@@ -100,36 +100,36 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Problem Statement Section - Clean, Professional */}
-      <section className="relative py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-slate-50 border-b border-slate-200">
+      {/* Problem Statement Section - Enhanced with Visual Hierarchy */}
+      <section className="relative py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-bg-secondary border-b border-slate-200">
         <div className="relative mx-auto max-w-7xl">
           <div className="text-center mb-16">
-            <div className="inline-block px-4 py-1.5 bg-red-50 border border-red-200 rounded-full text-sm font-medium text-red-700 mb-6">
+            <div className="badge badge-outline mb-6 text-error border-error-light bg-error-light">
               The Hidden Cost
             </div>
-            <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
-              Your Business Is Losing Revenue<br className="hidden sm:block" /> <span className="text-red-600">Right Now</span>
+            <h2 className="text-h1 text-text-primary mb-4">
+              Your Business Is Losing Revenue<br className="hidden sm:block" /> <span className="text-error">Right Now</span>
             </h2>
-            <p className="text-xl text-slate-600 max-w-2xl mx-auto">
+            <p className="text-body-lg text-text-tertiary max-w-2xl mx-auto">
               Every missed call, delayed follow-up, and manual task is costing you money
             </p>
           </div>
 
           <div className="grid gap-8 md:grid-cols-3">
             {/* Problem Card 1 */}
-            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg transition-shadow">
-              <div className="flex items-center justify-center w-12 h-12 bg-red-50 rounded-lg mb-6">
-                <Phone className="h-6 w-6 text-red-600" />
+            <div className="group bg-white border-2 border-slate-200 rounded-2xl p-8 hover:border-error hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1">
+              <div className="flex items-center justify-center w-14 h-14 bg-error-light rounded-xl mb-6 group-hover:scale-110 transition-transform duration-300">
+                <Phone className="h-7 w-7 text-error" />
               </div>
               <div className="space-y-3">
-                <div className="text-5xl font-bold text-slate-900">
+                <div className="text-display text-text-primary leading-none">
                   68%
                 </div>
-                <p className="text-xl font-semibold text-slate-900">
+                <p className="text-h4 text-text-primary">
                   of calls go to voicemail
                 </p>
                 <div className="pt-4 border-t border-slate-200">
-                  <p className="text-red-600 font-semibold text-base">
+                  <p className="text-error font-semibold text-body">
                     $15K-$35K lost revenue/year
                   </p>
                 </div>
@@ -137,19 +137,19 @@ export default function HomePage() {
             </div>
 
             {/* Problem Card 2 */}
-            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg transition-shadow">
-              <div className="flex items-center justify-center w-12 h-12 bg-orange-50 rounded-lg mb-6">
-                <Clock className="h-6 w-6 text-orange-600" />
+            <div className="group bg-white border-2 border-slate-200 rounded-2xl p-8 hover:border-warning hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1">
+              <div className="flex items-center justify-center w-14 h-14 bg-warning-light rounded-xl mb-6 group-hover:scale-110 transition-transform duration-300">
+                <Clock className="h-7 w-7 text-warning" />
               </div>
               <div className="space-y-3">
-                <div className="text-5xl font-bold text-slate-900">
+                <div className="text-display text-text-primary leading-none">
                   15-25
                 </div>
-                <p className="text-xl font-semibold text-slate-900">
+                <p className="text-h4 text-text-primary">
                   hours/week on admin tasks
                 </p>
                 <div className="pt-4 border-t border-slate-200">
-                  <p className="text-orange-600 font-semibold text-base">
+                  <p className="text-warning font-semibold text-body">
                     Time not spent growing business
                   </p>
                 </div>
@@ -157,19 +157,19 @@ export default function HomePage() {
             </div>
 
             {/* Problem Card 3 */}
-            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg transition-shadow">
-              <div className="flex items-center justify-center w-12 h-12 bg-amber-50 rounded-lg mb-6">
-                <Users className="h-6 w-6 text-amber-600" />
+            <div className="group bg-white border-2 border-slate-200 rounded-2xl p-8 hover:border-warning hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1">
+              <div className="flex items-center justify-center w-14 h-14 bg-warning-light rounded-xl mb-6 group-hover:scale-110 transition-transform duration-300">
+                <Users className="h-7 w-7 text-warning" />
               </div>
               <div className="space-y-3">
-                <div className="text-5xl font-bold text-slate-900">
+                <div className="text-display text-text-primary leading-none">
                   Lost
                 </div>
-                <p className="text-xl font-semibold text-slate-900">
+                <p className="text-h4 text-text-primary">
                   Inconsistent follow-up
                 </p>
                 <div className="pt-4 border-t border-slate-200">
-                  <p className="text-amber-600 font-semibold text-base">
+                  <p className="text-warning font-semibold text-body">
                     Customers go to competitors
                   </p>
                 </div>
@@ -179,66 +179,91 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Competitor Comparison Table */}
+      {/* Competitor Comparison Table - Enhanced */}
       <section className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white border-b border-slate-200">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-12">
-            <div className="inline-block px-4 py-1.5 bg-blue-50 border border-blue-200 rounded-full text-sm font-medium text-blue-700 mb-6">
+            <div className="badge badge-primary mb-6">
               Compare Solutions
             </div>
-            <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
-              AI Receptionist vs <span className="text-blue-600">Your Current Solution</span>
+            <h2 className="text-h1 text-text-primary mb-4">
+              AI Receptionist vs <span className="gradient-text">Your Current Solution</span>
             </h2>
-            <p className="text-xl text-slate-600 max-w-2xl mx-auto">
+            <p className="text-body-lg text-text-tertiary max-w-2xl mx-auto">
               See how AI compares to traditional answering services and full-time employees
             </p>
           </div>
 
           <div className="overflow-x-auto">
-            <table className="w-full border-collapse bg-white rounded-2xl overflow-hidden shadow-xl">
+            <table className="w-full border-collapse bg-white rounded-2xl overflow-hidden shadow-glass border border-slate-200">
               <thead>
-                <tr className="bg-slate-50 border-b-2 border-slate-200">
-                  <th className="px-6 py-4 text-left text-sm font-semibold text-slate-900">Solution</th>
-                  <th className="px-6 py-4 text-center text-sm font-semibold text-slate-900">Monthly Cost</th>
-                  <th className="px-6 py-4 text-center text-sm font-semibold text-slate-900">24/7 Available</th>
-                  <th className="px-6 py-4 text-center text-sm font-semibold text-slate-900">Books Appointments</th>
-                  <th className="px-6 py-4 text-center text-sm font-semibold text-slate-900">Setup Time</th>
+                <tr className="bg-bg-secondary border-b-2 border-slate-200">
+                  <th className="px-6 py-5 text-left text-body-sm font-semibold text-text-primary">Solution</th>
+                  <th className="px-6 py-5 text-center text-body-sm font-semibold text-text-primary">Monthly Cost</th>
+                  <th className="px-6 py-5 text-center text-body-sm font-semibold text-text-primary">24/7 Available</th>
+                  <th className="px-6 py-5 text-center text-body-sm font-semibold text-text-primary">Books Appointments</th>
+                  <th className="px-6 py-5 text-center text-body-sm font-semibold text-text-primary">Setup Time</th>
                 </tr>
               </thead>
               <tbody>
                 {/* AI Receptionist - Highlighted */}
-                <tr className="bg-gradient-to-r from-blue-50 to-white border-2 border-blue-600">
-                  <td className="px-6 py-5 font-bold text-blue-600 flex items-center gap-2">
-                    AI Receptionist
+                <tr className="bg-gradient-to-r from-primary-50 to-white border-2 border-primary">
+                  <td className="px-6 py-6">
+                    <div className="flex items-center gap-2">
+                      <Zap className="h-5 w-5 text-primary" />
+                      <span className="font-bold text-primary text-body">AI Receptionist</span>
+                    </div>
                   </td>
-                  <td className="px-6 py-5 text-center font-semibold text-slate-900">$200</td>
-                  <td className="px-6 py-5 text-center"><span className="inline-flex items-center justify-center w-6 h-6 bg-green-100 rounded-full"><Check className="h-4 w-4 text-green-600" /></span></td>
-                  <td className="px-6 py-5 text-center"><span className="inline-flex items-center justify-center w-6 h-6 bg-green-100 rounded-full"><Check className="h-4 w-4 text-green-600" /></span></td>
-                  <td className="px-6 py-5 text-center font-medium text-green-600">1-2 weeks</td>
+                  <td className="px-6 py-6 text-center font-bold text-text-primary text-body">$200</td>
+                  <td className="px-6 py-6 text-center">
+                    <span className="inline-flex items-center justify-center w-8 h-8 bg-success-light rounded-full">
+                      <Check className="h-5 w-5 text-success" />
+                    </span>
+                  </td>
+                  <td className="px-6 py-6 text-center">
+                    <span className="inline-flex items-center justify-center w-8 h-8 bg-success-light rounded-full">
+                      <Check className="h-5 w-5 text-success" />
+                    </span>
+                  </td>
+                  <td className="px-6 py-6 text-center">
+                    <span className="font-semibold text-success text-body-sm">1-2 weeks</span>
+                  </td>
                 </tr>
 
                 {/* Answering Service */}
-                <tr className="border-b border-slate-100 hover:bg-slate-50 transition-colors">
-                  <td className="px-6 py-5 text-slate-700">Answering Service</td>
-                  <td className="px-6 py-5 text-center font-semibold text-red-600">$600+</td>
-                  <td className="px-6 py-5 text-center"><span className="inline-flex items-center justify-center w-6 h-6 bg-green-100 rounded-full"><Check className="h-4 w-4 text-green-600" /></span></td>
-                  <td className="px-6 py-5 text-center"><span className="inline-flex items-center justify-center w-6 h-6 bg-red-100 rounded-full text-red-600 font-bold text-sm">X</span></td>
-                  <td className="px-6 py-5 text-center text-slate-600">2-3 weeks</td>
+                <tr className="border-b border-slate-100 hover:bg-bg-tertiary transition-colors duration-200">
+                  <td className="px-6 py-5 text-text-secondary text-body">Answering Service</td>
+                  <td className="px-6 py-5 text-center font-semibold text-error text-body">$600+</td>
+                  <td className="px-6 py-5 text-center">
+                    <span className="inline-flex items-center justify-center w-8 h-8 bg-success-light rounded-full">
+                      <Check className="h-5 w-5 text-success" />
+                    </span>
+                  </td>
+                  <td className="px-6 py-5 text-center">
+                    <span className="inline-flex items-center justify-center w-8 h-8 bg-error-light rounded-full text-error font-bold text-sm">X</span>
+                  </td>
+                  <td className="px-6 py-5 text-center text-text-tertiary text-body-sm">2-3 weeks</td>
                 </tr>
 
                 {/* Full-Time Employee */}
-                <tr className="hover:bg-slate-50 transition-colors">
-                  <td className="px-6 py-5 text-slate-700">Full-Time Employee</td>
-                  <td className="px-6 py-5 text-center font-semibold text-red-600">$3,500+</td>
-                  <td className="px-6 py-5 text-center"><span className="inline-flex items-center justify-center w-6 h-6 bg-red-100 rounded-full text-red-600 font-bold text-sm">X</span></td>
-                  <td className="px-6 py-5 text-center"><span className="inline-flex items-center justify-center w-6 h-6 bg-green-100 rounded-full"><Check className="h-4 w-4 text-green-600" /></span></td>
-                  <td className="px-6 py-5 text-center text-slate-600">4-6 weeks</td>
+                <tr className="hover:bg-bg-tertiary transition-colors duration-200">
+                  <td className="px-6 py-5 text-text-secondary text-body">Full-Time Employee</td>
+                  <td className="px-6 py-5 text-center font-semibold text-error text-body">$3,500+</td>
+                  <td className="px-6 py-5 text-center">
+                    <span className="inline-flex items-center justify-center w-8 h-8 bg-error-light rounded-full text-error font-bold text-sm">X</span>
+                  </td>
+                  <td className="px-6 py-5 text-center">
+                    <span className="inline-flex items-center justify-center w-8 h-8 bg-success-light rounded-full">
+                      <Check className="h-5 w-5 text-success" />
+                    </span>
+                  </td>
+                  <td className="px-6 py-5 text-center text-text-tertiary text-body-sm">4-6 weeks</td>
                 </tr>
               </tbody>
             </table>
           </div>
 
-          <p className="text-center mt-6 text-sm text-slate-500">
+          <p className="text-center mt-6 text-body-sm text-text-tertiary">
             * Costs based on industry averages for small-medium businesses
           </p>
 
@@ -247,7 +272,7 @@ export default function HomePage() {
               href="https://calendly.com/jasonriello-corereceptionai/30min"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center px-8 py-4 bg-blue-600 text-white text-lg font-semibold rounded-xl hover:bg-blue-700 transition-all hover:-translate-y-1 shadow-lg shadow-blue-600/30 hover:shadow-xl hover:shadow-blue-600/40 group"
+              className="inline-flex items-center justify-center px-8 py-4 bg-primary text-white text-lg font-semibold rounded-xl hover:bg-primary-dark transition-all duration-200 hover:-translate-y-1 shadow-glow-sm hover:shadow-glow group"
             >
               See If AI Is Right For You
               <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
