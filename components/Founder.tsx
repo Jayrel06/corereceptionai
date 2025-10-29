@@ -25,7 +25,7 @@ export default function Founder({ onBookCall }: FounderProps) {
                     <div className="w-32 h-32 mx-auto mb-4 rounded-full bg-gradient-to-br from-teal-400 to-blue-400 flex items-center justify-center">
                       <span className="text-6xl font-bold text-white">JR</span>
                     </div>
-                    <p className="text-white text-xl font-bold">Jason Riel</p>
+                    <p className="text-white text-xl font-bold">Jason</p>
                     <p className="text-teal-400 text-sm">Founder & AI Operations Architect</p>
                   </div>
                 </div>
@@ -40,7 +40,7 @@ export default function Founder({ onBookCall }: FounderProps) {
 
               <div className="absolute -bottom-4 -left-4 w-40 p-4 bg-white/10 backdrop-blur-md rounded-xl border border-white/20 shadow-xl">
                 <TrendingUp className="w-6 h-6 text-teal-400 mb-2" />
-                <div className="text-2xl font-bold text-white">425%</div>
+                <div className="text-2xl font-bold text-white">ROI in 30 Days</div>
                 <div className="text-xs text-slate-300">Average ROI</div>
               </div>
             </div>

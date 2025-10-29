@@ -50,7 +50,7 @@ export default function Hero({ onBookCall, onCalculate }: HeroProps) {
             {/* Key Metrics */}
             <div className="grid grid-cols-3 gap-4 mb-8">
               <div className="text-center p-3 bg-white/5 rounded-lg backdrop-blur-sm border border-white/10">
-                <div className="text-2xl font-bold text-teal-400">425%</div>
+                <div className="text-2xl font-bold text-teal-400">ROI in 30 Days</div>
                 <div className="text-xs text-slate-400">Avg ROI</div>
               </div>
               <div className="text-center p-3 bg-white/5 rounded-lg backdrop-blur-sm border border-white/10">
@@ -106,7 +106,7 @@ export default function Hero({ onBookCall, onCalculate }: HeroProps) {
               {/* Card 3 - With AI */}
               <div className="absolute top-64 right-8 w-64 p-6 bg-gradient-to-br from-teal-500/20 to-blue-500/20 backdrop-blur-md rounded-2xl border border-teal-500/30 shadow-2xl transform rotate-1 hover:rotate-0 transition-all hover:scale-105">
                 <TrendingUp className="w-8 h-8 text-teal-400 mb-3" />
-                <div className="text-3xl font-bold text-white mb-2">425%</div>
+                <div className="text-3xl font-bold text-white mb-2">ROI in 30 Days</div>
                 <div className="text-sm text-slate-300">ROI with AI</div>
                 <div className="text-xs text-teal-400 mt-2">+$180K annual revenue</div>
               </div>

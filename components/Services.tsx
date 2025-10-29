@@ -188,7 +188,7 @@ export default function Services({ onBookCall }: ServicesProps) {
                 <TrendingUp className="w-8 h-8 text-white" />
               </div>
               <p className="font-bold text-navy-900 mb-2 text-lg">Proven ROI</p>
-              <p className="text-sm text-slate-600">Average 425% return in first year</p>
+              <p className="text-sm text-slate-600">Average ROI in 30 Days return in first year</p>
             </div>
           </div>
         </div>

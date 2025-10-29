@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import AuditBanner from "@/components/AuditBanner";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -18,7 +19,7 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: "AI Operations Consulting for Moving, HVAC, Roofing | CoreReceptionAI",
-  description: "Transform your service business with AI. Start with 24/7 reception ($200/mo), scale to full automation. 425% average ROI. Moving, HVAC, roofing, plumbing specialists.",
+  description: "Transform your service business with AI. Start with 24/7 reception ($200/mo), scale to full automation. ROI in 30 Days average ROI. Moving, HVAC, roofing, plumbing specialists.",
   keywords: ["AI operations consulting", "AI receptionist", "service business automation", "HVAC automation", "moving company AI", "roofing automation", "plumbing AI", "workflow automation", "AI consulting"],
   authors: [{ name: "Jason - CoreReceptionAI" }],
   creator: "CoreReceptionAI",
@@ -31,13 +32,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://corereceptionai.com",
     title: "Stop Losing $15K/Month to Missed Calls | CoreReceptionAI",
-    description: "AI consulting that transforms service businesses. 24/7 reception, workflow automation, 425% ROI. Book free assessment.",
+    description: "AI consulting that transforms service businesses. 24/7 reception, workflow automation, ROI in 30 Days. Book free assessment.",
     siteName: "CoreReceptionAI",
   },
   twitter: {
     card: "summary_large_image",
     title: "Stop Losing $15K/Month to Missed Calls | CoreReceptionAI",
-    description: "AI consulting that transforms service businesses. 24/7 reception, workflow automation, 425% ROI. Book free assessment.",
+    description: "AI consulting that transforms service businesses. 24/7 reception, workflow automation, ROI in 30 Days. Book free assessment.",
   },
 };
 
@@ -51,6 +52,10 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} ${jetbrainsMono.variable}`} suppressHydrationWarning>
       <head>
+        {/* Calendly Widget */}
+        <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet" />
+        <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+
         {/* Google Analytics 4 */}
         {ga4Id && (
           <>
@@ -134,6 +139,7 @@ export default function RootLayout({
         />
       </head>
       <body suppressHydrationWarning>
+        <AuditBanner />
         {children}
       </body>
     </html>
