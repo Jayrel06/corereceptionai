@@ -1,7 +1,7 @@
 import Button from '@/components/ui/Button';
 import Link from 'next/link';
 import { Phone, Clock, Users, ArrowRight, Check, Zap, TrendingUp, Shield } from 'lucide-react';
-import SimpleROICalculator from '@/components/SimpleROICalculator';
+import ROICalculator from '@/components/ROICalculator';
 
 export default function HomePage() {
   return (
@@ -405,7 +405,7 @@ export default function HomePage() {
             </p>
           </div>
 
-          <SimpleROICalculator />
+          <ROICalculator />
         </div>
       </section>
 
