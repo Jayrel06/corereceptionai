@@ -7,7 +7,7 @@ import { trackEvent } from '@/lib/analytics';
 import { logEvent } from '@/lib/selfHostedAnalytics';
 
 interface ROICalculatorProps {
-  onBookCall: () => void;
+  onBookCall?: () => void;
 }
 
 interface IndustryData {
