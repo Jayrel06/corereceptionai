@@ -34,7 +34,7 @@ export default function Services({ onBookCall }: ServicesProps) {
       name: '24/7 AI Receptionist',
       price: '$1,000 setup',
       recurring: '+ $200/month',
-      timeline: 'Live in 48 hours',
+      timeline: 'Live in 1-2 weeks',
       description: 'Never miss another call with natural-sounding AI that books appointments',
       results: [
         '95% call capture rate',

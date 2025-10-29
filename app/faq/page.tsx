@@ -7,7 +7,7 @@ export default function FAQPage() {
       category: 'Getting Started',
       questions: [
         { q: 'How do I know which service I need?', a: 'Book a free strategy call. I will help you identify which automation will have the biggest impact on your business. Most clients start with either the AI Receptionist ($200/month) or a Website + AI Assistant ($2,500-5,000).' },
-        { q: 'How long does implementation take?', a: 'AI Receptionist: 48 hours. Website + AI: 1-2 weeks. Lead Scoring: 3-5 days. Custom Automation: 1-4 weeks depending on complexity.' },
+        { q: 'How long does implementation take?', a: 'AI Receptionist: 1-2 weeks. Website + AI: 1-2 weeks. Lead Scoring: 3-5 days. Custom Automation: 1-4 weeks depending on complexity.' },
         { q: 'Do I need to sign a long-term contract?', a: 'No. The AI Receptionist is month-to-month. Everything else is a one-time fee with no ongoing obligations.' },
       ],
     },

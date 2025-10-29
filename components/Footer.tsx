@@ -28,7 +28,7 @@ export default function Footer() {
               </a>
               <div className="flex items-center gap-2 text-sm" style={{ color: 'var(--gray-medium)' }}>
                 <Clock className="w-4 h-4" />
-                <span>Usually respond within 2 hours</span>
+                <span>Usually respond within 24 hours</span>
               </div>
             </div>
           </div>
@@ -121,7 +121,7 @@ export default function Footer() {
                   borderColor: 'rgba(217, 119, 6, 0.3)',
                 }}
               >
-                Taking 3 New Clients This Month
+                Limited Availability - Schedule Your Consultation
               </span>
             </div>
             <p className="text-sm italic" style={{ color: 'var(--gray-medium)' }}>

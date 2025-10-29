@@ -35,7 +35,7 @@ export default function FAQ() {
     {
       question: 'Can you really build a website like this for $1,000-$3,000?',
       answer:
-        'Yes. This exact website was built in 48 hours. We use efficient processes and proven templates customized for your business. You get: mobile-optimized design, AI chatbot, ROI calculator, contact forms that convert, and full training. It\'s not a $50K custom agency build—it\'s a focused, conversion-optimized site that pays for itself quickly. Perfect for service businesses that need results, not endless revisions.',
+        'Yes. This exact website was built quickly and efficiently. We use efficient processes and proven templates customized for your business. You get: mobile-optimized design, AI chatbot, ROI calculator, contact forms that convert, and full training. It\'s not a $50K custom agency build—it\'s a focused, conversion-optimized site that pays for itself quickly. Perfect for service businesses that need results, not endless revisions.',
     },
     {
       question: 'Why should I trust a new company with no client logos?',

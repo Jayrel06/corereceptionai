@@ -28,7 +28,7 @@ export default function AIReceptionistPage() {
     {
       step: '3',
       title: 'Go Live',
-      description: 'Forward your calls or get a new number. System goes live within 48 hours.',
+      description: 'Forward your calls or get a new number. System goes live within 1-2 weeks.',
     },
   ];
 

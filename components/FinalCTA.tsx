@@ -132,7 +132,7 @@ export default function FinalCTA({ onBookCall }: FinalCTAProps) {
               </div>
               <h3 className="text-xl font-bold text-white">Quick Question?</h3>
               <p className="text-slate-300 text-sm">Email jason@corereceptionai.com</p>
-              <p className="text-xs text-slate-400">Usually respond within 2 hours</p>
+              <p className="text-xs text-slate-400">Usually respond within 24 hours</p>
               <a
                 href="mailto:jason@corereceptionai.com"
                 className="w-full px-6 py-3 border-2 border-white text-white rounded-lg font-semibold hover:bg-white hover:text-navy transition-all text-center"
@@ -157,7 +157,7 @@ export default function FinalCTA({ onBookCall }: FinalCTAProps) {
               >
                 Book Now
               </button>
-              <p className="text-xs text-amber-400 font-semibold">Taking 3 new clients this month</p>
+              <p className="text-xs text-amber-400 font-semibold">Limited Availability - Schedule Your Consultation</p>
             </div>
           </div>
 
@@ -421,7 +421,7 @@ export default function FinalCTA({ onBookCall }: FinalCTAProps) {
                       </div>
                       <div className="flex items-center gap-2 text-sm text-slate-600">
                         <Clock className="w-4 h-4 text-teal" aria-hidden="true" />
-                        <span>Usually respond within 2 hours</span>
+                        <span>Usually respond within 24 hours</span>
                       </div>
                     </div>
                   </div>

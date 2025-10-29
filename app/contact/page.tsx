@@ -49,7 +49,7 @@ export default function ContactPage() {
               </div>
               <div className="flex items-center gap-3" style={{ color: 'var(--gray-dark)' }}>
                 <span>✓</span>
-                <span>Usually respond within 2 hours</span>
+                <span>Usually respond within 24 hours</span>
               </div>
             </div>
             <button

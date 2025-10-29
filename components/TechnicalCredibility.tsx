@@ -70,7 +70,7 @@ export default function TechnicalCredibility() {
           <div className="flex items-center justify-center gap-2 text-slate-400 italic">
             <Sparkles className="w-5 h-5 text-teal flex-shrink-0" aria-hidden="true" />
             <p className="text-sm md:text-base">
-              This website? Built by us in 48 hours using the same process we use for clients. Every element you
+              This website? Built by us efficiently using the same process we use for clients. Every element you
               see—from the calculator to the forms—is what we can build for your business.
             </p>
           </div>

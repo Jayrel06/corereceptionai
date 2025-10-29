@@ -19,7 +19,7 @@ export default function ServicesPage() {
       description: '24/7 phone answering service that sounds human. Never miss another call. Routes to you only for qualified opportunities.',
       href: '/services/ai-receptionist',
       price: '$200/month',
-      timeline: '48 hours',
+      timeline: '1-2 weeks',
     },
     {
       icon: Target,

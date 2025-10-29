@@ -1,10 +1,13 @@
 import Button from '@/components/ui/Button';
 import Link from 'next/link';
 import { Phone, Clock, Users, ArrowRight, Check, Zap, TrendingUp, Shield } from 'lucide-react';
+import Navigation from './components/Navigation';
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen">
+    <>
+      <Navigation />
+    <div className="min-h-screen pt-16">
       {/* Hero Section - Premium Dark Gradient with Floating Elements */}
       <section className="relative overflow-hidden bg-gradient-to-br from-[#0A1628] via-[#0F1F3D] to-[#0A1628] px-4 py-24 sm:px-6 lg:px-8 lg:py-32">
         {/* Animated Background Pattern */}
@@ -96,7 +99,7 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="grid gap-8 md:grid-cols-3">
+          <div className="grid gap-8 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
             {/* Problem Card 1 - Enhanced with gradients and depth */}
             <div className="group relative bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl border border-gray-100 transition-all duration-300 hover:-translate-y-1">
               <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-red-500 to-red-600 rounded-t-2xl"></div>
@@ -175,7 +178,7 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="grid gap-8 md:grid-cols-3">
+          <div className="grid gap-8 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
             {/* Service Card 1 - Starter */}
             <div className="group relative bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl border border-gray-200 transition-all duration-300 hover:-translate-y-1 overflow-hidden">
               <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-teal-400 to-teal-500"></div>
@@ -331,7 +334,7 @@ export default function HomePage() {
               <div className="w-24 h-1 bg-gradient-to-r from-teal-400 to-teal-600 mx-auto rounded-full"></div>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-8 mb-10">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
               <div className="text-center">
                 <div className="w-16 h-16 bg-gradient-to-br from-teal-400 to-teal-600 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-teal-500/30">
                   <Shield className="h-8 w-8 text-white" />
@@ -372,7 +375,7 @@ export default function HomePage() {
       {/* Honest Social Proof - Modern Stats Grid */}
       <section className="px-4 py-20 sm:px-6 lg:px-8 bg-white">
         <div className="mx-auto max-w-7xl">
-          <div className="grid gap-8 md:grid-cols-3">
+          <div className="grid gap-8 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
             <div className="group relative bg-gradient-to-br from-teal-50 to-white rounded-2xl p-8 border-2 border-teal-100 shadow-lg hover:shadow-xl transition-all hover:-translate-y-1">
               <div className="flex flex-col items-center text-center">
                 <div className="text-5xl font-bold bg-gradient-to-r from-teal-600 to-teal-500 bg-clip-text text-transparent mb-3">
@@ -401,6 +404,89 @@ export default function HomePage() {
                 <p className="text-xl font-semibold text-gray-900">Specific Solutions</p>
                 <p className="mt-2 text-sm text-gray-600">Built for your business</p>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      {/* Founder-Led Consulting Section */}
+      <section id="about" className="py-20 bg-gray-50">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-4xl mx-auto">
+            <h2 className="text-3xl font-bold text-gray-900 mb-6 text-center">Founder-Led Consulting</h2>
+            <p className="text-gray-700 text-lg mb-6 text-center leading-relaxed">
+              Work directly with Jason, not a sales team. Every strategy session,
+              every implementation, every optimization call.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-6 justify-center items-center text-gray-600">
+              <span className="flex items-center gap-2">
+                <span className="text-2xl">📧</span>
+                <a href="mailto:jason@corereceptionai.com" className="hover:text-teal-600 transition-colors">
+                  jason@corereceptionai.com
+                </a>
+              </span>
+              <span className="flex items-center gap-2">
+                <span className="text-2xl">⏱️</span>
+                <span>Usually responds within 24 hours</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Technology Stack Section */}
+      <section className="py-20 bg-gradient-to-b from-gray-900 to-gray-800 text-white">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <h3 className="text-3xl font-bold mb-12 text-center">Built On Enterprise Technology</h3>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-5xl mx-auto">
+            <div className="text-center">
+              <div className="text-5xl mb-3">🤖</div>
+              <p className="font-semibold text-lg mb-1">Voice AI</p>
+              <p className="text-sm text-gray-400">Vapi, Retell AI</p>
+            </div>
+            <div className="text-center">
+              <div className="text-5xl mb-3">⚙️</div>
+              <p className="font-semibold text-lg mb-1">Automation</p>
+              <p className="text-sm text-gray-400">n8n, Make.com</p>
+            </div>
+            <div className="text-center">
+              <div className="text-5xl mb-3">🔗</div>
+              <p className="font-semibold text-lg mb-1">Integration</p>
+              <p className="text-sm text-gray-400">Calendar, CRM</p>
+            </div>
+            <div className="text-center">
+              <div className="text-5xl mb-3">☁️</div>
+              <p className="font-semibold text-lg mb-1">Infrastructure</p>
+              <p className="text-sm text-gray-400">Enterprise cloud</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Pricing Transparency Section */}
+      <section className="py-20 bg-white">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-2xl mx-auto">
+            <h3 className="text-3xl font-bold text-gray-900 mb-8 text-center">Typical Investment</h3>
+            <div className="bg-gray-50 rounded-2xl p-8 border-2 border-gray-200 shadow-lg">
+              <div className="space-y-6">
+                <div className="flex justify-between items-center pb-4 border-b border-gray-200">
+                  <span className="text-gray-700 font-medium">Website + AI Chat</span>
+                  <span className="font-bold text-teal-600 text-lg">$1,000 - $3,000</span>
+                </div>
+                <div className="flex justify-between items-center pb-4 border-b border-gray-200">
+                  <span className="text-gray-700 font-medium">AI Receptionist Setup</span>
+                  <span className="font-bold text-teal-600 text-lg">$1,000 + $200/month</span>
+                </div>
+                <div className="flex justify-between items-center">
+                  <span className="text-gray-700 font-medium">Custom Automation</span>
+                  <span className="font-bold text-teal-600 text-lg">$5,000 - $10,000</span>
+                </div>
+              </div>
+              <p className="text-sm text-gray-500 mt-8 text-center italic">
+                Every project starts with a free consultation to determine exact scope and pricing.
+              </p>
             </div>
           </div>
         </div>
@@ -437,5 +523,6 @@ export default function HomePage() {
         </div>
       </section>
     </div>
+    </>
   );
 }

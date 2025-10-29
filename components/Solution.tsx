@@ -16,7 +16,7 @@ export default function Solution() {
       number: '02',
       title: 'Custom Roadmap',
       description:
-        'Within 48 hours, you get a detailed report showing where AI saves time + makes money. We prioritize the highest-ROI opportunities first.',
+        'within 1-2 weeks, you get a detailed report showing where AI saves time + makes money. We prioritize the highest-ROI opportunities first.',
       timeline: '2-3 days',
       investment: '$2,500-$5,000 (for full assessment)',
     },

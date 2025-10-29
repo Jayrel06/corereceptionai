@@ -83,3 +83,16 @@ body {
 .animation-delay-4000 {
   animation-delay: 4s;
 }
+
+/* Mobile Font Sizing */
+@layer base {
+  html {
+    font-size: 16px;
+  }
+  
+  @media (max-width: 640px) {
+    html {
+      font-size: 14px;
+    }
+  }
+}

@@ -35,7 +35,7 @@ export async function POST(request: NextRequest) {
     return NextResponse.json(
       {
         success: true,
-        message: 'Form submitted successfully. We\'ll be in touch within 2 hours!',
+        message: 'Form submitted successfully. We\'ll be in touch within 24 hours!',
       },
       { status: 200 }
     );

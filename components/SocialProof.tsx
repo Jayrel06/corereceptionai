@@ -9,7 +9,7 @@ export default function SocialProof() {
 
         <div className="space-y-6 text-lg" style={{ color: '#2d3748' }}>
           <p>
-            I'm Jason, and I built this entire website in 48 hours to demonstrate what's possible with the right automation systems. CoreReceptionAI launched in November 2024—I'm currently taking on 3 founding clients this month.
+            I'm Jason, founder of CoreReceptionAI. Every system is personally built and optimized for your specific business. CoreReceptionAI launched in November 2024—limited availability for new clients.
           </p>
 
           <p>

@@ -98,7 +98,7 @@ export default function Founder({ onBookCall }: FounderProps) {
               <div className="flex items-start gap-3 p-4 bg-white/5 rounded-xl border border-white/10">
                 <Users className="w-6 h-6 text-teal-400 mt-1 flex-shrink-0" />
                 <div>
-                  <div className="font-bold text-white mb-1">94% Retention</div>
+                  <div className="font-bold text-white mb-1">Direct Founder Access</div>
                   <div className="text-sm text-slate-400">Clients stay because it works</div>
                 </div>
               </div>
