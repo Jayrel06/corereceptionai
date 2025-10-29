@@ -19,6 +19,12 @@ const config: Config = {
           dark: '#020617',     // slate-950
           light: '#1e293b',    // slate-800
         },
+        navy: {
+          900: '#0f172a', // Dark navy for hero sections
+        },
+        gold: {
+          400: '#fbbf24', // Gold accent for highlights
+        },
       },
     },
   },
