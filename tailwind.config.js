@@ -6,28 +6,43 @@ module.exports = {
   ],
   theme: {
     extend: {
-      // Professional Color System - Foundation-First Design System
+      // Professional Color System - Navy/Gold Premium Palette
       colors: {
-        // Primary Blue (use sparingly - CTAs and accents only)
+        // Primary Navy (main brand color)
         primary: {
-          DEFAULT: '#2563eb',      // blue-600
-          dark: '#1e40af',         // blue-700 - hover states
-          light: '#3b82f6',        // blue-500 - backgrounds
-          50: '#eff6ff',
-          100: '#dbeafe',
-          200: '#bfdbfe',
+          DEFAULT: '#0A1628',      // Navy primary - backgrounds, headers
+          dark: '#000000',         // Pure black - emphasis
+          light: '#1E293B',        // Navy light - hover states, cards
+          50: '#F8FAFC',           // Lightest tint
+          100: '#F1F5F9',          // Light backgrounds
+          200: '#E2E8F0',          // Subtle accents
         },
-        // Backgrounds (prefer white, use slate sparingly)
+        // Gold Accent (premium CTAs and highlights)
+        gold: {
+          DEFAULT: '#C5A572',      // Gold accent - CTAs, highlights
+          dark: '#A88D5F',         // Gold dark - hover states
+          light: '#D4BC8E',        // Gold light - backgrounds
+          50: '#FDF8F0',           // Lightest gold tint
+        },
+        // Teal Accent (secondary actions)
+        teal: {
+          DEFAULT: '#14B8A6',      // Teal medium - secondary CTAs
+          dark: '#115E59',         // Teal dark - emphasis
+          light: '#99F6E4',        // Teal light - backgrounds
+        },
+        // Backgrounds
         bg: {
-          primary: '#ffffff',
-          secondary: '#f8fafc',    // slate-50
-          tertiary: '#f1f5f9',     // slate-100
+          primary: '#FAFAF9',      // Stone-50 - main background
+          secondary: '#FFFFFF',    // White - elevated surfaces
+          tertiary: '#F1F5F9',     // Slate-100 - subtle sections
+          elevated: '#FFFFFF',     // White - cards, modals
         },
         // Text hierarchy
         text: {
-          primary: '#0f172a',      // slate-900 - headings
-          secondary: '#334155',    // slate-700 - body
-          tertiary: '#64748b',     // slate-500 - captions
+          primary: '#0A1628',      // Navy primary - headings
+          secondary: '#334155',    // Slate-700 - body
+          tertiary: '#64748B',     // Slate-500 - captions
+          inverse: '#FAFAF9',      // Light text on dark
         },
         // Semantic colors
         success: {
@@ -40,7 +55,7 @@ module.exports = {
           light: '#fef3c7',        // amber-100
         },
         error: {
-          DEFAULT: '#ef4444',      // red-500
+          DEFAULT: '#991B1B',      // burgundy red
           light: '#fee2e2',        // red-100
         },
       },
@@ -87,8 +102,9 @@ module.exports = {
         'card-hover': '0 4px 12px 0 rgb(0 0 0 / 0.1)',
         'button': '0 1px 2px 0 rgb(0 0 0 / 0.05)',
         'glass': '0 8px 32px 0 rgba(31, 38, 135, 0.15)',
-        'glow': '0 0 20px rgba(37, 99, 235, 0.3)',
-        'glow-sm': '0 0 10px rgba(37, 99, 235, 0.2)',
+        'glow': '0 0 20px rgba(197, 165, 114, 0.3)',        // Gold glow
+        'glow-sm': '0 0 10px rgba(197, 165, 114, 0.2)',     // Small gold glow
+        'premium': '0 25px 50px -12px rgba(10, 22, 40, 0.15)', // Navy premium shadow
       },
       // Backdrop blur for glass morphism
       backdropBlur: {
@@ -106,8 +122,8 @@ module.exports = {
           '100%': { opacity: '1', transform: 'translateY(0)' },
         },
         'pulse-glow': {
-          '0%, 100%': { boxShadow: '0 0 10px rgba(37, 99, 235, 0.2)' },
-          '50%': { boxShadow: '0 0 20px rgba(37, 99, 235, 0.4)' },
+          '0%, 100%': { boxShadow: '0 0 10px rgba(197, 165, 114, 0.2)' },
+          '50%': { boxShadow: '0 0 20px rgba(197, 165, 114, 0.4)' },
         },
       },
       animation: {

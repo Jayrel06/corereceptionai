@@ -8,14 +8,23 @@
    Professional B2B SaaS - Stripe/Vercel Inspired
    ============================================ */
 
-/* CSS Variables - Professional Color System */
+/* CSS Variables - Navy/Gold Premium Color System */
 :root {
-  /* Primary Colors */
-  --primary-blue: #2563eb;          /* blue-600 */
-  --primary-blue-dark: #1e40af;     /* blue-700 */
-  --primary-blue-light: #3b82f6;    /* blue-500 */
+  /* Primary Navy */
+  --navy-primary: #0A1628;
+  --navy-light: #1E293B;
 
-  /* Neutral Scale */
+  /* Gold Accent */
+  --gold-accent: #C5A572;
+  --gold-dark: #A88D5F;
+  --gold-light: #D4BC8E;
+
+  /* Teal Accent */
+  --teal-dark: #115E59;
+  --teal-medium: #14B8A6;
+  --teal-light: #99F6E4;
+
+  /* Neutral Slate Scale */
   --slate-50: #f8fafc;
   --slate-100: #f1f5f9;
   --slate-200: #e2e8f0;
@@ -30,18 +39,20 @@
   --success-light: #d1fae5;
   --warning: #f59e0b;     /* amber-500 */
   --warning-light: #fef3c7;
-  --error: #ef4444;       /* red-500 */
+  --error: #991B1B;       /* burgundy */
   --error-light: #fee2e2;
 
   /* Backgrounds */
-  --bg-primary: #ffffff;
-  --bg-secondary: #f8fafc;
-  --bg-tertiary: #f1f5f9;
+  --bg-primary: #FAFAF9;      /* Stone-50 */
+  --bg-secondary: #ffffff;     /* White */
+  --bg-tertiary: #f1f5f9;      /* Slate-100 */
+  --bg-elevated: #ffffff;      /* White */
 
   /* Text */
-  --text-primary: #0f172a;
-  --text-secondary: #334155;
-  --text-tertiary: #64748b;
+  --text-primary: #0A1628;     /* Navy */
+  --text-secondary: #334155;   /* Slate-700 */
+  --text-tertiary: #64748b;    /* Slate-500 */
+  --text-inverse: #FAFAF9;     /* Light on dark */
 }
 
 /* Base Styles */
@@ -72,7 +83,7 @@
 
 /* Component Classes - Professional Button System */
 @layer components {
-  /* PRIMARY BUTTON - Main CTA */
+  /* PRIMARY BUTTON - Gold CTA */
   .btn-primary {
     display: inline-flex;
     align-items: center;
@@ -80,8 +91,8 @@
     padding: 12px 24px;
     font-size: 1rem;
     font-weight: 600;
-    color: white;
-    background: var(--primary-blue);
+    color: var(--navy-primary);
+    background: var(--gold-accent);
     border: none;
     border-radius: 8px;
     cursor: pointer;
@@ -90,16 +101,16 @@
   }
 
   .btn-primary:hover {
-    background: var(--primary-blue-dark);
+    background: var(--gold-dark);
     transform: translateY(-1px);
-    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+    box-shadow: 0 4px 12px rgba(197, 165, 114, 0.3);
   }
 
   .btn-primary:active {
     transform: translateY(0);
   }
 
-  /* SECONDARY BUTTON - Alternative action */
+  /* SECONDARY BUTTON - Navy outline */
   .btn-secondary {
     display: inline-flex;
     align-items: center;
@@ -107,9 +118,9 @@
     padding: 12px 24px;
     font-size: 1rem;
     font-weight: 600;
-    color: var(--primary-blue);
+    color: var(--navy-primary);
     background: white;
-    border: 2px solid var(--primary-blue);
+    border: 2px solid var(--navy-primary);
     border-radius: 8px;
     cursor: pointer;
     transition: all 150ms ease;
@@ -118,7 +129,7 @@
 
   .btn-secondary:hover {
     background: var(--slate-50);
-    border-color: var(--primary-blue-dark);
+    border-color: var(--navy-light);
   }
 
   /* TERTIARY BUTTON - Subtle action */
@@ -184,8 +195,8 @@
   }
 
   .badge-primary {
-    background: var(--primary-blue);
-    color: white;
+    background: var(--gold-accent);
+    color: var(--navy-primary);
   }
 
   .badge-success {
@@ -219,9 +230,9 @@
     background: var(--bg-secondary);
   }
 
-  /* GRADIENT TEXT */
+  /* GRADIENT TEXT - Gold gradient */
   .gradient-text {
-    background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-light) 100%);
+    background: linear-gradient(135deg, var(--gold-accent) 0%, var(--gold-dark) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
