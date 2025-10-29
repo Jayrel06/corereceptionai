@@ -1,136 +1,180 @@
 'use client';
 
 import { useState } from 'react';
-import { Zap, Menu, X, Calendar } from 'lucide-react';
+import Link from 'next/link';
+import { Menu, X, ChevronDown } from 'lucide-react';
 
-interface NavigationProps {
-  onBookCall: () => void;
-}
-
-export default function Navigation({ onBookCall }: NavigationProps) {
+export default function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [servicesDropdownOpen, setServicesDropdownOpen] = useState(false);
 
-  const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-      setMobileMenuOpen(false);
-    }
-  };
-
-  const navLinks = [
-    { label: 'Services', href: 'services' },
-    { label: 'Calculator', href: 'calculator' },
-    { label: 'How It Works', href: 'how-it-works' },
-    { label: 'Book Demo', href: 'book-demo', onClick: onBookCall },
+  const serviceLinks = [
+    { href: '/services/website-ai', label: 'Website + AI Assistant' },
+    { href: '/services/ai-receptionist', label: 'AI Receptionist' },
+    { href: '/services/lead-scoring', label: 'Lead Scoring & Routing' },
+    { href: '/services/custom-automation', label: 'Custom Automation' },
   ];
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
-      <div className="max-w-container mx-auto px-6 py-4">
-        <div className="flex items-center justify-between">
+    <nav className="fixed top-0 left-0 right-0 bg-white border-b border-gray-200 z-50 shadow-sm">
+      <div className="max-w-7xl mx-auto px-6">
+        <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <button
-            onClick={() => scrollToSection('hero')}
-            className="flex items-center gap-2 text-navy font-semibold text-xl hover:text-teal transition-colors"
-            aria-label="CoreReceptionAI Home"
-          >
-            <Zap className="w-6 h-6 text-teal" aria-hidden="true" />
-            <span>CoreReceptionAI</span>
-          </button>
+          <Link href="/" className="text-2xl font-bold" style={{ color: 'var(--navy-primary)' }}>
+            CoreReceptionAI
+          </Link>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-8">
-            {/* Nav Links */}
-            <div className="flex items-center gap-6">
-              {navLinks.map((link) => (
-                <button
-                  key={link.label}
-                  onClick={() => {
-                    if (link.onClick) {
-                      link.onClick();
-                    } else {
-                      scrollToSection(link.href);
-                    }
-                  }}
-                  className="text-slate-600 hover:text-navy font-medium transition-colors"
-                >
-                  {link.label}
-                </button>
-              ))}
-            </div>
-
-            {/* Badge */}
-            <div className="animate-pulse-subtle">
-              <span className="inline-flex items-center px-3 py-1 rounded-full bg-amber-100 text-navy text-sm font-medium">
-                Taking 3 New Clients This Month
-              </span>
-            </div>
-
-            {/* CTA Button */}
-            <button
-              onClick={onBookCall}
-              className="flex items-center gap-2 px-6 py-3 bg-teal-bright text-white rounded-lg font-semibold hover:bg-teal-dark transition-all shadow-md hover:shadow-lg"
-              aria-label="Book Strategy Call"
+            <Link
+              href="/"
+              className="text-base font-medium transition-colors hover:text-blue-600"
+              style={{ color: 'var(--gray-dark)' }}
             >
-              <Calendar className="w-5 h-5" aria-hidden="true" />
-              <span>Book Strategy Call</span>
-            </button>
+              Home
+            </Link>
+
+            {/* Services Dropdown */}
+            <div
+              className="relative"
+              onMouseEnter={() => setServicesDropdownOpen(true)}
+              onMouseLeave={() => setServicesDropdownOpen(false)}
+            >
+              <button
+                className="flex items-center gap-1 text-base font-medium transition-colors hover:text-blue-600"
+                style={{ color: 'var(--gray-dark)' }}
+              >
+                Services
+                <ChevronDown className="w-4 h-4" />
+              </button>
+
+              {/* Dropdown Menu */}
+              {servicesDropdownOpen && (
+                <div className="absolute top-full left-0 mt-2 w-64 bg-white rounded-lg shadow-xl border border-gray-200 py-2">
+                  <Link
+                    href="/services"
+                    className="block px-4 py-2 text-sm font-medium transition-colors hover:bg-gray-50"
+                    style={{ color: 'var(--navy-primary)' }}
+                  >
+                    All Services
+                  </Link>
+                  <div className="border-t border-gray-200 my-2"></div>
+                  {serviceLinks.map((service) => (
+                    <Link
+                      key={service.href}
+                      href={service.href}
+                      className="block px-4 py-2 text-sm transition-colors hover:bg-gray-50"
+                      style={{ color: 'var(--gray-dark)' }}
+                    >
+                      {service.label}
+                    </Link>
+                  ))}
+                </div>
+              )}
+            </div>
+
+            <Link
+              href="/about"
+              className="text-base font-medium transition-colors hover:text-blue-600"
+              style={{ color: 'var(--gray-dark)' }}
+            >
+              About
+            </Link>
+
+            <Link
+              href="/faq"
+              className="text-base font-medium transition-colors hover:text-blue-600"
+              style={{ color: 'var(--gray-dark)' }}
+            >
+              FAQ
+            </Link>
+
+            {/* Contact Button */}
+            <Link
+              href="/contact"
+              className="px-6 py-3 text-white font-semibold rounded-lg transition-all hover:shadow-lg"
+              style={{
+                backgroundColor: 'var(--blue-accent)',
+                boxShadow: '0 2px 8px rgba(49, 130, 206, 0.25)'
+              }}
+            >
+              Contact
+            </Link>
           </div>
 
           {/* Mobile Menu Button */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="md:hidden p-2 text-navy hover:text-teal transition-colors"
-            aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
-            aria-expanded={mobileMenuOpen}
+            className="md:hidden p-2"
+            style={{ color: 'var(--navy-primary)' }}
           >
-            {mobileMenuOpen ? (
-              <X className="w-6 h-6" aria-hidden="true" />
-            ) : (
-              <Menu className="w-6 h-6" aria-hidden="true" />
-            )}
+            {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
         </div>
 
         {/* Mobile Menu */}
         {mobileMenuOpen && (
-          <div className="md:hidden mt-4 pb-4 border-t border-slate-200 pt-4">
-            <div className="flex flex-col gap-4">
-              {/* Mobile Nav Links */}
-              {navLinks.map((link) => (
-                <button
-                  key={link.label}
-                  onClick={() => {
-                    if (link.onClick) {
-                      link.onClick();
-                    } else {
-                      scrollToSection(link.href);
-                    }
-                  }}
-                  className="text-left text-slate-600 hover:text-navy font-medium py-2 transition-colors"
-                >
-                  {link.label}
-                </button>
-              ))}
+          <div className="md:hidden py-4 border-t border-gray-200">
+            <Link
+              href="/"
+              className="block py-2 text-base font-medium"
+              style={{ color: 'var(--gray-dark)' }}
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              Home
+            </Link>
 
-              {/* Mobile Badge */}
-              <div className="mt-2">
-                <span className="inline-flex items-center px-3 py-1 rounded-full bg-amber-100 text-navy text-sm font-medium">
-                  Taking 3 New Clients This Month
-                </span>
-              </div>
-
-              {/* Mobile CTA Button */}
-              <button
-                onClick={onBookCall}
-                className="flex items-center justify-center gap-2 px-6 py-3 bg-teal-bright text-white rounded-lg font-semibold hover:bg-teal-dark transition-all shadow-md w-full mt-2"
-                aria-label="Book Strategy Call"
+            {/* Mobile Services Section */}
+            <div className="py-2">
+              <Link
+                href="/services"
+                className="block text-base font-medium mb-2"
+                style={{ color: 'var(--navy-primary)' }}
+                onClick={() => setMobileMenuOpen(false)}
               >
-                <Calendar className="w-5 h-5" aria-hidden="true" />
-                <span>Book Strategy Call</span>
-              </button>
+                All Services
+              </Link>
+              <div className="pl-4 space-y-2">
+                {serviceLinks.map((service) => (
+                  <Link
+                    key={service.href}
+                    href={service.href}
+                    className="block text-sm"
+                    style={{ color: 'var(--gray-dark)' }}
+                    onClick={() => setMobileMenuOpen(false)}
+                  >
+                    {service.label}
+                  </Link>
+                ))}
+              </div>
             </div>
+
+            <Link
+              href="/about"
+              className="block py-2 text-base font-medium"
+              style={{ color: 'var(--gray-dark)' }}
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              About
+            </Link>
+
+            <Link
+              href="/faq"
+              className="block py-2 text-base font-medium"
+              style={{ color: 'var(--gray-dark)' }}
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              FAQ
+            </Link>
+
+            <Link
+              href="/contact"
+              className="block mt-4 px-6 py-3 text-white font-semibold rounded-lg text-center"
+              style={{ backgroundColor: 'var(--blue-accent)' }}
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              Contact
+            </Link>
           </div>
         )}
       </div>

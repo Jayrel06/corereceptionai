@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import AuditBanner from "@/components/AuditBanner";
+import Navigation from "@/components/Navigation";
+import Footer from "@/components/Footer";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -140,7 +142,9 @@ export default function RootLayout({
       </head>
       <body suppressHydrationWarning>
         <AuditBanner />
+        <Navigation />
         {children}
+        <Footer />
       </body>
     </html>
   );

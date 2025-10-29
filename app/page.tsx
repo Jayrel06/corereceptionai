@@ -1,7 +1,6 @@
 'use client';
 
 import { useState } from 'react';
-import Navigation from '@/components/Navigation';
 import Hero from '@/components/Hero';
 import SocialProof from '@/components/SocialProof';
 import Problem from '@/components/Problem';
@@ -14,7 +13,6 @@ import Founder from '@/components/Founder';
 import FAQ from '@/components/FAQ';
 import TechnicalCredibility from '@/components/TechnicalCredibility';
 import FinalCTA from '@/components/FinalCTA';
-import Footer from '@/components/Footer';
 import CalendlyModal from '@/components/CalendlyModal';
 import StickyCTA from '@/components/StickyCTA';
 
@@ -52,9 +50,6 @@ export default function Home() {
 
   return (
     <main className="min-h-screen">
-      {/* Navigation */}
-      <Navigation onBookCall={handleBookCall} />
-
       {/* Hero Section */}
       <Hero onBookCall={handleBookCall} onCalculate={handleCalculate} />
 
@@ -90,9 +85,6 @@ export default function Home() {
 
       {/* Final CTA */}
       <FinalCTA onBookCall={handleBookCall} />
-
-      {/* Footer */}
-      <Footer onBookCall={handleBookCall} />
 
       {/* Calendly Modal */}
       <CalendlyModal isOpen={isCalendlyOpen} onClose={handleCloseCalendly} />

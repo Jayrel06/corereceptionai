@@ -2,6 +2,19 @@
 @tailwind components;
 @tailwind utilities;
 
+/* CoreReceptionAI Color System */
+:root {
+  --navy-primary: #1a365d;
+  --blue-accent: #3182ce;
+  --blue-electric: #2c5282;
+  --white: #ffffff;
+  --gray-light: #f7fafc;
+  --gray-medium: #e2e8f0;
+  --gray-dark: #2d3748;
+  --success-green: #38a169;
+  --warning-yellow: #d69e2e;
+}
+
 /* Simple CSS only - no @apply directives */
 body {
   font-family: system-ui, -apple-system, sans-serif;
