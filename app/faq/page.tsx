@@ -1,7 +1,11 @@
-import Card from '@/components/ui/Card';
-import Button from '@/components/ui/Button';
+'use client';
+import { useState } from 'react';
+import { ChevronDown } from 'lucide-react';
+import Link from 'next/link';
 
 export default function FAQPage() {
+  const [openIndex, setOpenIndex] = useState<string | null>(null);
+
   const faqs = [
     {
       category: 'Getting Started',
@@ -38,47 +42,69 @@ export default function FAQPage() {
   ];
 
   return (
-    <div className="min-h-screen pt-32 pb-20 px-6" style={{ backgroundColor: 'var(--gray-light)' }}>
-      <div className="max-w-4xl mx-auto">
-        <h1 className="text-5xl font-bold mb-6 text-center" style={{ color: 'var(--navy-primary)' }}>
-          Frequently Asked Questions
-        </h1>
-        <p className="text-xl text-center mb-12" style={{ color: 'var(--gray-dark)' }}>
-          Everything you need to know about working with CoreReceptionAI.
-        </p>
+    <div className="min-h-screen">
+      {/* Hero Section with Gradient */}
+      <section className="relative bg-gradient-to-br from-navy-900 via-slate-900 to-navy-900 px-4 py-24 sm:px-6 lg:px-8 lg:py-32 overflow-hidden">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(6,182,212,0.1)_0%,transparent_65%)]"></div>
+        <div className="relative mx-auto max-w-5xl">
+          <div className="text-center">
+            <h1 className="text-5xl sm:text-6xl font-bold text-white mb-6">Frequently Asked Questions</h1>
+            <p className="text-xl text-slate-300 max-w-3xl mx-auto">Everything you need to know about working with CoreReceptionAI.</p>
+          </div>
+        </div>
+      </section>
 
-        <div className="space-y-12">
-          {faqs.map((section, sIndex) => (
-            <div key={sIndex}>
-              <h2 className="text-2xl font-bold mb-6" style={{ color: 'var(--navy-primary)' }}>
-                {section.category}
-              </h2>
-              <div className="space-y-6">
-                {section.questions.map((faq, qIndex) => (
-                  <Card key={qIndex} variant="bordered">
-                    <h3 className="text-lg font-bold mb-3" style={{ color: 'var(--navy-primary)' }}>
-                      {faq.q}
-                    </h3>
-                    <p style={{ color: 'var(--gray-dark)' }}>{faq.a}</p>
-                  </Card>
-                ))}
+      {/* FAQ Accordion */}
+      <section className="px-4 py-20 sm:px-6 lg:px-8 bg-gradient-to-b from-slate-50 to-white">
+        <div className="max-w-4xl mx-auto">
+          <div className="space-y-12">
+            {faqs.map((section, sIndex) => (
+              <div key={sIndex}>
+                <h2 className="text-2xl font-bold mb-6 text-slate-900">
+                  {section.category}
+                </h2>
+                <div className="space-y-4">
+                  {section.questions.map((faq, qIndex) => {
+                    const index = `${sIndex}-${qIndex}`;
+                    const isOpen = openIndex === index;
+                    
+                    return (
+                      <div key={qIndex} className="bg-white border border-slate-200 rounded-lg overflow-hidden hover:border-primary-200 transition-all duration-200">
+                        <button
+                          onClick={() => setOpenIndex(isOpen ? null : index)}
+                          className="w-full px-6 py-5 flex items-center justify-between text-left hover:bg-slate-50 transition-colors"
+                        >
+                          <span className="text-lg font-bold text-slate-900 pr-8">{faq.q}</span>
+                          <ChevronDown 
+                            className={`flex-shrink-0 h-5 w-5 text-primary transition-transform duration-200 ${isOpen ? 'rotate-180' : ''}`}
+                          />
+                        </button>
+                        {isOpen && (
+                          <div className="px-6 pb-5 pt-2">
+                            <p className="text-slate-700 leading-relaxed">{faq.a}</p>
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
               </div>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
+      </section>
 
-        <div className="mt-16 text-center p-12 rounded-xl" style={{ backgroundColor: 'white' }}>
-          <h2 className="text-3xl font-bold mb-4" style={{ color: 'var(--navy-primary)' }}>
-            Still have questions?
-          </h2>
-          <p className="text-lg mb-6" style={{ color: 'var(--gray-dark)' }}>
-            Book a free 30-minute call and I will answer all your questions.
-          </p>
-          <Button href="/contact" size="lg">
+      {/* CTA Section with Gradient */}
+      <section className="relative bg-gradient-to-br from-teal-600 via-emerald-600 to-teal-700 px-4 py-20 sm:px-6 lg:px-8 overflow-hidden">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.1)_0%,transparent_60%)]"></div>
+        <div className="relative max-w-4xl mx-auto text-center">
+          <h2 className="text-4xl font-bold text-white mb-6">Still have questions?</h2>
+          <p className="text-xl text-teal-50 mb-8 max-w-2xl mx-auto">Book a free 30-minute call and I will answer all your questions.</p>
+          <Link href="/contact" className="inline-flex items-center justify-center px-8 py-4 bg-white text-teal-700 text-lg font-semibold rounded-lg hover:bg-slate-50 hover:-translate-y-1 transition-all duration-200 shadow-glow">
             Book Free Strategy Call
-          </Button>
+          </Link>
         </div>
-      </div>
+      </section>
     </div>
   );
 }

@@ -22,9 +22,6 @@ export default function AboutPage() {
           </h2>
           <div className="space-y-6" style={{ color: 'var(--gray-dark)' }}>
             <p className="text-lg">
-              I'm Jason, and I started CoreReceptionAI after spending two years building automation systems for my own service business.
-            </p>
-            <p className="text-lg">
               I wasn't trying to build an AI consulting company. I was trying to solve a problem: my business was growing, but I couldn't hire fast enough. Every call I missed was money left on the table. Every manual task was time I couldn't spend on high-value work.
             </p>
             <p className="text-lg">
