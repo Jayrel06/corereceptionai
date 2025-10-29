@@ -130,8 +130,8 @@ export default function BookStrategyCallPage() {
                   {/* Calendly inline widget */}
                   <div
                     className="calendly-inline-widget"
-                    data-url="https://calendly.com/your-link"
-                    style={{ minWidth: '320px', height: '630px' }}
+                    data-url="https://calendly.com/jasonriello-corereceptionai/30min"
+                    style={{ minWidth: '320px', height: '700px' }}
                   />
                 </div>
               </div>
