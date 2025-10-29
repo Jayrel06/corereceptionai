@@ -2,97 +2,190 @@
 @tailwind components;
 @tailwind utilities;
 
-/* CoreReceptionAI Color System */
+/* ============================================
+   CoreReceptionAI Design System
+   Professional B2B SaaS - Stripe/Vercel Inspired
+   ============================================ */
+
+/* CSS Variables - Professional Color System */
 :root {
-  --navy-primary: #1a365d;
-  --blue-accent: #3182ce;
-  --blue-electric: #2c5282;
-  --white: #ffffff;
-  --gray-light: #f7fafc;
-  --gray-medium: #e2e8f0;
-  --gray-dark: #2d3748;
-  --success-green: #38a169;
-  --warning-yellow: #d69e2e;
+  /* Primary Colors */
+  --primary-blue: #2563eb;          /* blue-600 */
+  --primary-blue-dark: #1e40af;     /* blue-700 */
+  --primary-blue-light: #3b82f6;    /* blue-500 */
+
+  /* Neutral Scale */
+  --slate-50: #f8fafc;
+  --slate-100: #f1f5f9;
+  --slate-200: #e2e8f0;
+  --slate-300: #cbd5e1;
+  --slate-500: #64748b;
+  --slate-600: #475569;
+  --slate-700: #334155;
+  --slate-900: #0f172a;
+
+  /* Semantic Colors */
+  --success: #10b981;     /* green-500 */
+  --warning: #f59e0b;     /* amber-500 */
+  --error: #ef4444;       /* red-500 */
+
+  /* Backgrounds */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8fafc;
+  --bg-tertiary: #f1f5f9;
+
+  /* Text */
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-tertiary: #64748b;
 }
 
-/* Simple CSS only - no @apply directives */
-body {
-  font-family: system-ui, -apple-system, sans-serif;
-}
-
-/* Custom utility for text balancing */
-.text-balance {
-  text-wrap: balance;
-}
-
-/* Custom Animations */
-@keyframes float {
-  0%, 100% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-20px);
-  }
-}
-
-@keyframes gradient-shift {
-  0%, 100% {
-    background-position: 0% 50%;
-  }
-  50% {
-    background-position: 100% 50%;
-  }
-}
-
-/* Animation utilities */
-.animate-float {
-  animation: float 6s ease-in-out infinite;
-}
-
-.animate-gradient {
-  background-size: 200% 200%;
-  animation: gradient-shift 8s ease infinite;
-}
-
-/* Glass morphism utilities */
-.glass {
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-}
-
-.glass-dark {
-  background: rgba(0, 0, 0, 0.2);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-}
-
-/* Gradient text utility */
-.gradient-text {
-  background: linear-gradient(135deg, #14b8a6, #06b6d4);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-/* Animation delay utilities */
-.animation-delay-2000 {
-  animation-delay: 2s;
-}
-
-.animation-delay-4000 {
-  animation-delay: 4s;
-}
-
-/* Mobile Font Sizing */
+/* Base Styles */
 @layer base {
   html {
     font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
-  
-  @media (max-width: 640px) {
-    html {
-      font-size: 14px;
+
+  body {
+    font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+    color: var(--text-secondary);
+    background: var(--bg-primary);
+  }
+
+  /* Typography Hierarchy */
+  h1, h2, h3, h4, h5, h6 {
+    color: var(--text-primary);
+    font-weight: 700;
+  }
+
+  p {
+    color: var(--text-secondary);
+    max-width: 75ch;
+  }
+}
+
+/* Component Classes - Professional Button System */
+@layer components {
+  /* PRIMARY BUTTON - Main CTA */
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
+    background: var(--primary-blue);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 150ms ease;
+    text-decoration: none;
+  }
+
+  .btn-primary:hover {
+    background: var(--primary-blue-dark);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+  }
+
+  .btn-primary:active {
+    transform: translateY(0);
+  }
+
+  /* SECONDARY BUTTON - Alternative action */
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--primary-blue);
+    background: white;
+    border: 2px solid var(--primary-blue);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 150ms ease;
+    text-decoration: none;
+  }
+
+  .btn-secondary:hover {
+    background: var(--slate-50);
+    border-color: var(--primary-blue-dark);
+  }
+
+  /* TERTIARY BUTTON - Subtle action */
+  .btn-tertiary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: all 150ms ease;
+    text-decoration: none;
+  }
+
+  .btn-tertiary:hover {
+    color: var(--text-primary);
+    background: var(--slate-100);
+  }
+
+  /* CARD COMPONENT - Clean, professional */
+  .card {
+    background: white;
+    border: 1px solid var(--slate-200);
+    border-radius: 12px;
+    padding: 32px;
+    transition: box-shadow 200ms ease;
+  }
+
+  .card:hover {
+    box-shadow: 0 4px 12px 0 rgb(0 0 0 / 0.1);
+  }
+
+  /* SECTION CONTAINER - Consistent spacing */
+  .section {
+    padding: 80px 16px;
+  }
+
+  @media (min-width: 1024px) {
+    .section {
+      padding: 96px 32px;
     }
+  }
+
+  /* SECTION BACKGROUND ALTERNATION */
+  .section-white {
+    background: white;
+  }
+
+  .section-slate {
+    background: var(--bg-secondary);
+  }
+}
+
+/* Utility Classes */
+@layer utilities {
+  /* Text balance for headlines */
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Max line length for readability */
+  .max-line-length {
+    max-width: 75ch;
+  }
+
+  /* Subtle transition for interactive elements */
+  .transition-smooth {
+    transition: all 150ms ease;
   }
 }

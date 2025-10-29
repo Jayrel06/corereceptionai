@@ -42,17 +42,17 @@ export default function Navigation() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'bg-slate-950/95 backdrop-blur-xl border-b border-slate-800/50 shadow-2xl'
-          : 'bg-slate-950/80 backdrop-blur-sm'
+          ? 'bg-white/95 backdrop-blur-xl border-b border-slate-200 shadow-sm'
+          : 'bg-white/80 backdrop-blur-sm'
       }`}
     >
       <nav className="max-w-7xl mx-auto px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link
             href="/"
             onClick={(e) => smoothScroll(e, '#home')}
-            className="text-xl font-semibold tracking-tight text-white hover:text-blue-400 transition-colors cursor-pointer"
+            className="text-xl font-semibold tracking-tight text-slate-900 hover:text-blue-600 transition-colors cursor-pointer"
           >
             CoreReceptionAI
           </Link>
@@ -64,7 +64,7 @@ export default function Navigation() {
                 key={link.href}
                 href={link.href}
                 onClick={(e) => smoothScroll(e, link.href)}
-                className="px-4 py-2 text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800/50 rounded-lg transition-all"
+                className="px-4 py-2 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-all"
               >
                 {link.label}
               </a>
@@ -77,7 +77,7 @@ export default function Navigation() {
               href="https://calendly.com/jasonriello-corereceptionai/30min"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-6 py-2.5 bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold rounded-lg transition-colors shadow-lg shadow-blue-600/20"
+              className="inline-flex items-center justify-center px-6 py-2.5 bg-blue-600 text-white text-sm font-semibold rounded-lg hover:bg-blue-700 transition-all shadow-sm"
             >
               Book Strategy Call
             </a>
@@ -86,7 +86,7 @@ export default function Navigation() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
-            className="lg:hidden p-2 text-slate-400 hover:text-white transition-colors"
+            className="lg:hidden p-2 text-slate-600 hover:text-slate-900 transition-colors"
             aria-label="Toggle menu"
           >
             <svg
@@ -110,14 +110,14 @@ export default function Navigation() {
 
       {/* Mobile Full Menu */}
       {mobileOpen && (
-        <div className="lg:hidden border-t border-slate-800/50 bg-slate-950/98 backdrop-blur-xl">
+        <div className="lg:hidden border-t border-slate-200 bg-white/98 backdrop-blur-xl">
           <div className="px-6 py-6 space-y-1 max-w-7xl mx-auto">
             {navLinks.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
                 onClick={(e) => smoothScroll(e, link.href)}
-                className="block px-4 py-3 text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800/50 rounded-lg transition-all"
+                className="block px-4 py-3 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-all"
               >
                 {link.label}
               </a>
@@ -127,7 +127,7 @@ export default function Navigation() {
                 href="https://calendly.com/jasonriello-corereceptionai/30min"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block w-full px-6 py-3 text-center text-sm font-semibold bg-blue-600 hover:bg-blue-500 text-white rounded-lg transition-colors"
+                className="flex items-center justify-center w-full px-6 py-3 bg-blue-600 text-white text-sm font-semibold rounded-lg hover:bg-blue-700 transition-all shadow-sm"
               >
                 Book Strategy Call
               </a>

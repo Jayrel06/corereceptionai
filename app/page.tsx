@@ -5,113 +5,130 @@ import { Phone, Clock, Users, ArrowRight, Check, Zap, TrendingUp, Shield } from 
 export default function HomePage() {
   return (
     <div className="min-h-screen">
-      {/* Hero Section - Premium Dark Gradient with Floating Elements */}
-      <section id="home" className="relative overflow-hidden bg-gradient-to-br from-[#0A1628] via-[#0F1F3D] to-[#0A1628] px-4 py-24 sm:px-6 lg:px-8 lg:py-32">
-        {/* Animated Background Pattern */}
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-teal-900/20 via-transparent to-transparent"></div>
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#14b8a610_1px,transparent_1px),linear-gradient(to_bottom,#14b8a610_1px,transparent_1px)] bg-[size:4rem_4rem]"></div>
+      {/* Hero Section - Clean, Professional, Stripe-Inspired */}
+      <section id="home" className="relative bg-white px-4 py-24 sm:px-6 lg:px-8 lg:py-32 overflow-hidden border-b border-slate-200">
+        {/* Subtle background gradient */}
+        <div className="absolute inset-0 bg-gradient-to-b from-slate-50/50 via-transparent to-transparent"></div>
 
-        <div className="relative mx-auto max-w-7xl">
+        <div className="relative mx-auto max-w-5xl">
           <div className="text-center">
-            {/* Floating Stats Cards - Glass Morphism */}
-            <div className="mb-12 flex flex-wrap items-center justify-center gap-4">
-              <div className="group backdrop-blur-xl bg-white/5 border border-white/10 rounded-xl px-6 py-3 shadow-xl hover:shadow-2xl hover:bg-white/10 transition-all duration-300">
-                <div className="flex items-center gap-3">
-                  <TrendingUp className="h-5 w-5 text-teal-400" />
-                  <div className="text-left">
-                    <div className="text-2xl font-bold text-white">$15K-$35K</div>
-                    <div className="text-xs text-gray-400">Recovered Revenue</div>
-                  </div>
-                </div>
-              </div>
-
-              <div className="group backdrop-blur-xl bg-white/5 border border-white/10 rounded-xl px-6 py-3 shadow-xl hover:shadow-2xl hover:bg-white/10 transition-all duration-300">
-                <div className="flex items-center gap-3">
-                  <Clock className="h-5 w-5 text-teal-400" />
-                  <div className="text-left">
-                    <div className="text-2xl font-bold text-white">15-25 hrs</div>
-                    <div className="text-xs text-gray-400">Time Saved/Week</div>
-                  </div>
-                </div>
-              </div>
-
-              <div className="group backdrop-blur-xl bg-white/5 border border-white/10 rounded-xl px-6 py-3 shadow-xl hover:shadow-2xl hover:bg-white/10 transition-all duration-300">
-                <div className="flex items-center gap-3">
-                  <Zap className="h-5 w-5 text-teal-400" />
-                  <div className="text-left">
-                    <div className="text-2xl font-bold text-white">24/7</div>
-                    <div className="text-xs text-gray-400">Always Available</div>
-                  </div>
-                </div>
-              </div>
+            {/* Badge */}
+            <div className="inline-flex items-center gap-2 px-4 py-2 bg-blue-50 border border-blue-200 rounded-full text-sm font-medium text-blue-700 mb-8">
+              <span className="relative flex h-2 w-2">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+              </span>
+              Taking 10 New Clients This Month
             </div>
 
-            <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl">
-              Scale Your Business With AI—
-              <span className="block mt-2 bg-gradient-to-r from-teal-400 to-teal-300 bg-clip-text text-transparent">
-                Without Hiring
-              </span>
+            {/* Headline - 60px desktop, 40px mobile */}
+            <h1 className="text-5xl md:text-7xl font-bold text-slate-900 text-balance leading-tight tracking-tight">
+              Scale Your Business With AI<span className="text-blue-600">—</span>
+              <span className="block mt-2 bg-gradient-to-r from-blue-600 via-blue-500 to-blue-600 bg-clip-text text-transparent">Without Hiring</span>
             </h1>
 
-            <p className="mx-auto mt-8 max-w-2xl text-lg leading-relaxed text-gray-300 sm:text-xl">
+            {/* Subheadline - 20px, max 48ch */}
+            <p className="mx-auto mt-8 max-w-[48ch] text-xl text-slate-600 leading-relaxed">
               AI-powered receptionist + custom automation built specifically for your roofing, HVAC, or service business.
             </p>
 
-            <p className="mx-auto mt-4 max-w-xl text-xl font-semibold text-white">
-              Save 15-25 hours per week. Never miss another customer.
-            </p>
+            {/* Secondary value prop with icons */}
+            <div className="flex items-center justify-center gap-6 mt-6 text-sm text-slate-700 flex-wrap">
+              <div className="flex items-center gap-2">
+                <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center">
+                  <Check className="h-3 w-3 text-green-600" />
+                </div>
+                <span className="font-medium">15-25 hrs saved/week</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center">
+                  <Check className="h-3 w-3 text-green-600" />
+                </div>
+                <span className="font-medium">Never miss a customer</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center">
+                  <Check className="h-3 w-3 text-green-600" />
+                </div>
+                <span className="font-medium">1-2 week setup</span>
+              </div>
+            </div>
 
+            {/* CTA Buttons - Enhanced */}
             <div className="mt-12 flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <Button
+              <a
                 href="https://calendly.com/jasonriello-corereceptionai/30min"
-                size="lg"
-                className="group relative bg-gradient-to-r from-teal-500 to-teal-600 hover:from-teal-600 hover:to-teal-700 text-white px-8 py-6 text-lg font-semibold rounded-xl shadow-2xl hover:shadow-teal-500/50 transition-all duration-300 hover:scale-105"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center justify-center px-8 py-4 bg-blue-600 text-white text-lg font-semibold rounded-xl hover:bg-blue-700 transition-all hover:-translate-y-1 shadow-lg shadow-blue-600/30 hover:shadow-xl hover:shadow-blue-600/40"
               >
                 Book Free Strategy Call
                 <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
-              </Button>
+              </a>
 
-              <Button
+              <Link
                 href="/services"
-                size="lg"
-                variant="outline"
-                className="backdrop-blur-xl bg-white/5 border-2 border-white/20 text-white hover:bg-white/10 hover:border-white/30 px-8 py-6 text-lg font-semibold rounded-xl shadow-xl transition-all duration-300"
+                className="inline-flex items-center justify-center px-8 py-4 bg-white text-slate-700 text-lg font-semibold rounded-xl border border-slate-300 hover:border-slate-400 hover:bg-slate-50 transition-all shadow-sm"
               >
                 View Our Services
-              </Button>
+              </Link>
+            </div>
+
+            {/* Trust indicators - enhanced */}
+            <div className="mt-16 flex flex-wrap items-center justify-center gap-6 text-xs text-slate-500">
+              <div className="flex items-center gap-1.5">
+                <div className="w-4 h-4 bg-slate-100 rounded-full flex items-center justify-center">
+                  <Check className="h-2.5 w-2.5 text-slate-600" />
+                </div>
+                <span>No credit card required</span>
+              </div>
+              <div className="flex items-center gap-1.5">
+                <div className="w-4 h-4 bg-slate-100 rounded-full flex items-center justify-center">
+                  <Check className="h-2.5 w-2.5 text-slate-600" />
+                </div>
+                <span>Cancel anytime</span>
+              </div>
+              <div className="flex items-center gap-1.5">
+                <div className="w-4 h-4 bg-slate-100 rounded-full flex items-center justify-center">
+                  <Check className="h-2.5 w-2.5 text-slate-600" />
+                </div>
+                <span>Setup in 1-2 weeks</span>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Problem Statement Section - Enhanced Visual Depth */}
-      <section className="relative px-4 py-20 sm:px-6 lg:px-8 bg-gradient-to-b from-white to-gray-50">
-        <div className="mx-auto max-w-7xl">
+      {/* Problem Statement Section - Clean, Professional */}
+      <section className="relative py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-slate-50 border-b border-slate-200">
+        <div className="relative mx-auto max-w-7xl">
           <div className="text-center mb-16">
-            <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl mb-4">
-              Your Business Is Losing Revenue Right Now
+            <div className="inline-block px-4 py-1.5 bg-red-50 border border-red-200 rounded-full text-sm font-medium text-red-700 mb-6">
+              The Hidden Cost
+            </div>
+            <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+              Your Business Is Losing Revenue<br className="hidden sm:block" /> <span className="text-red-600">Right Now</span>
             </h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+            <p className="text-xl text-slate-600 max-w-2xl mx-auto">
               Every missed call, delayed follow-up, and manual task is costing you money
             </p>
           </div>
 
           <div className="grid gap-8 md:grid-cols-3">
-            {/* Problem Card 1 - Enhanced with gradients and depth */}
-            <div className="group relative bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl border border-gray-100 transition-all duration-300 hover:-translate-y-1">
-              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-red-500 to-red-600 rounded-t-2xl"></div>
-              <div className="flex items-center justify-center w-16 h-16 bg-gradient-to-br from-red-500 to-red-600 rounded-2xl mb-6 shadow-lg shadow-red-500/30 group-hover:shadow-xl group-hover:shadow-red-500/40 transition-all">
-                <Phone className="h-8 w-8 text-white" />
+            {/* Problem Card 1 */}
+            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg transition-shadow">
+              <div className="flex items-center justify-center w-12 h-12 bg-red-50 rounded-lg mb-6">
+                <Phone className="h-6 w-6 text-red-600" />
               </div>
               <div className="space-y-3">
-                <div className="text-5xl font-bold bg-gradient-to-r from-red-600 to-red-500 bg-clip-text text-transparent">
+                <div className="text-5xl font-bold text-slate-900">
                   68%
                 </div>
-                <p className="text-xl font-semibold text-gray-900">
+                <p className="text-xl font-semibold text-slate-900">
                   of calls go to voicemail
                 </p>
-                <div className="pt-4 border-t border-gray-100">
-                  <p className="text-red-600 font-bold text-lg">
+                <div className="pt-4 border-t border-slate-200">
+                  <p className="text-red-600 font-semibold text-base">
                     $15K-$35K lost revenue/year
                   </p>
                 </div>
@@ -119,20 +136,19 @@ export default function HomePage() {
             </div>
 
             {/* Problem Card 2 */}
-            <div className="group relative bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl border border-gray-100 transition-all duration-300 hover:-translate-y-1">
-              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-orange-500 to-orange-600 rounded-t-2xl"></div>
-              <div className="flex items-center justify-center w-16 h-16 bg-gradient-to-br from-orange-500 to-orange-600 rounded-2xl mb-6 shadow-lg shadow-orange-500/30 group-hover:shadow-xl group-hover:shadow-orange-500/40 transition-all">
-                <Clock className="h-8 w-8 text-white" />
+            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg transition-shadow">
+              <div className="flex items-center justify-center w-12 h-12 bg-orange-50 rounded-lg mb-6">
+                <Clock className="h-6 w-6 text-orange-600" />
               </div>
               <div className="space-y-3">
-                <div className="text-5xl font-bold bg-gradient-to-r from-orange-600 to-orange-500 bg-clip-text text-transparent">
+                <div className="text-5xl font-bold text-slate-900">
                   15-25
                 </div>
-                <p className="text-xl font-semibold text-gray-900">
+                <p className="text-xl font-semibold text-slate-900">
                   hours/week on admin tasks
                 </p>
-                <div className="pt-4 border-t border-gray-100">
-                  <p className="text-orange-600 font-bold text-lg">
+                <div className="pt-4 border-t border-slate-200">
+                  <p className="text-orange-600 font-semibold text-base">
                     Time not spent growing business
                   </p>
                 </div>
@@ -140,20 +156,19 @@ export default function HomePage() {
             </div>
 
             {/* Problem Card 3 */}
-            <div className="group relative bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl border border-gray-100 transition-all duration-300 hover:-translate-y-1">
-              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-yellow-500 to-yellow-600 rounded-t-2xl"></div>
-              <div className="flex items-center justify-center w-16 h-16 bg-gradient-to-br from-yellow-500 to-yellow-600 rounded-2xl mb-6 shadow-lg shadow-yellow-500/30 group-hover:shadow-xl group-hover:shadow-yellow-500/40 transition-all">
-                <Users className="h-8 w-8 text-white" />
+            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg transition-shadow">
+              <div className="flex items-center justify-center w-12 h-12 bg-amber-50 rounded-lg mb-6">
+                <Users className="h-6 w-6 text-amber-600" />
               </div>
               <div className="space-y-3">
-                <div className="text-5xl font-bold bg-gradient-to-r from-yellow-600 to-yellow-500 bg-clip-text text-transparent">
+                <div className="text-5xl font-bold text-slate-900">
                   Lost
                 </div>
-                <p className="text-xl font-semibold text-gray-900">
+                <p className="text-xl font-semibold text-slate-900">
                   Inconsistent follow-up
                 </p>
-                <div className="pt-4 border-t border-gray-100">
-                  <p className="text-yellow-600 font-bold text-lg">
+                <div className="pt-4 border-t border-slate-200">
+                  <p className="text-amber-600 font-semibold text-base">
                     Customers go to competitors
                   </p>
                 </div>
@@ -163,217 +178,326 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Service Cards Section - Premium Glass Morphism Design */}
-      <section id="services" className="relative px-4 py-20 sm:px-6 lg:px-8 bg-gradient-to-b from-gray-50 to-white">
-        <div className="mx-auto max-w-7xl">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl mb-4">
-              Complete AI Operations Transformation
+      {/* Competitor Comparison Table */}
+      <section className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white border-b border-slate-200">
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center mb-12">
+            <div className="inline-block px-4 py-1.5 bg-blue-50 border border-blue-200 rounded-full text-sm font-medium text-blue-700 mb-6">
+              Compare Solutions
+            </div>
+            <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+              AI Receptionist vs <span className="text-blue-600">Your Current Solution</span>
             </h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+            <p className="text-xl text-slate-600 max-w-2xl mx-auto">
+              See how AI compares to traditional answering services and full-time employees
+            </p>
+          </div>
+
+          <div className="overflow-x-auto">
+            <table className="w-full border-collapse bg-white rounded-2xl overflow-hidden shadow-xl">
+              <thead>
+                <tr className="bg-slate-50 border-b-2 border-slate-200">
+                  <th className="px-6 py-4 text-left text-sm font-semibold text-slate-900">Solution</th>
+                  <th className="px-6 py-4 text-center text-sm font-semibold text-slate-900">Monthly Cost</th>
+                  <th className="px-6 py-4 text-center text-sm font-semibold text-slate-900">24/7 Available</th>
+                  <th className="px-6 py-4 text-center text-sm font-semibold text-slate-900">Books Appointments</th>
+                  <th className="px-6 py-4 text-center text-sm font-semibold text-slate-900">Setup Time</th>
+                </tr>
+              </thead>
+              <tbody>
+                {/* AI Receptionist - Highlighted */}
+                <tr className="bg-gradient-to-r from-blue-50 to-white border-2 border-blue-600">
+                  <td className="px-6 py-5 font-bold text-blue-600 flex items-center gap-2">
+                    <span className="text-lg">⭐</span> AI Receptionist
+                  </td>
+                  <td className="px-6 py-5 text-center font-semibold text-slate-900">$200</td>
+                  <td className="px-6 py-5 text-center text-2xl">✅</td>
+                  <td className="px-6 py-5 text-center text-2xl">✅</td>
+                  <td className="px-6 py-5 text-center font-medium text-green-600">1-2 weeks</td>
+                </tr>
+
+                {/* Answering Service */}
+                <tr className="border-b border-slate-100 hover:bg-slate-50 transition-colors">
+                  <td className="px-6 py-5 text-slate-700">Answering Service</td>
+                  <td className="px-6 py-5 text-center font-semibold text-red-600">$600+</td>
+                  <td className="px-6 py-5 text-center text-2xl">✅</td>
+                  <td className="px-6 py-5 text-center text-2xl opacity-30">❌</td>
+                  <td className="px-6 py-5 text-center text-slate-600">2-3 weeks</td>
+                </tr>
+
+                {/* Full-Time Employee */}
+                <tr className="hover:bg-slate-50 transition-colors">
+                  <td className="px-6 py-5 text-slate-700">Full-Time Employee</td>
+                  <td className="px-6 py-5 text-center font-semibold text-red-600">$3,500+</td>
+                  <td className="px-6 py-5 text-center text-2xl opacity-30">❌</td>
+                  <td className="px-6 py-5 text-center text-2xl">✅</td>
+                  <td className="px-6 py-5 text-center text-slate-600">4-6 weeks</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p className="text-center mt-6 text-sm text-slate-500">
+            * Costs based on industry averages for small-medium businesses
+          </p>
+
+          <div className="text-center mt-10">
+            <a
+              href="https://calendly.com/jasonriello-corereceptionai/30min"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center px-8 py-4 bg-blue-600 text-white text-lg font-semibold rounded-xl hover:bg-blue-700 transition-all hover:-translate-y-1 shadow-lg shadow-blue-600/30 hover:shadow-xl hover:shadow-blue-600/40 group"
+            >
+              See If AI Is Right For You
+              <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Service Cards Section - Clean, Professional */}
+      <section id="services" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-slate-50 border-b border-slate-200">
+
+        <div className="relative mx-auto max-w-7xl">
+          <div className="text-center mb-16">
+            <div className="inline-block px-4 py-1.5 bg-blue-50 border border-blue-200 rounded-full text-sm font-medium text-blue-700 mb-6">
+              Our Services
+            </div>
+            <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+              Complete AI Operations <span className="text-blue-600">Transformation</span>
+            </h2>
+            <p className="text-xl text-slate-600 max-w-2xl mx-auto">
               From simple call answering to full business automation—built specifically for your industry
             </p>
           </div>
 
           <div className="grid gap-8 md:grid-cols-3">
-            {/* Service Card 1 - Starter */}
-            <div className="group relative bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl border border-gray-200 transition-all duration-300 hover:-translate-y-1 overflow-hidden">
-              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-teal-400 to-teal-500"></div>
-
+            {/* Service Card 1 - AI Receptionist */}
+            <div className="group bg-white border border-slate-200 rounded-2xl p-8 hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
               <div className="mb-6">
-                <h3 className="text-2xl font-bold text-gray-900 mb-2">AI Receptionist</h3>
-                <p className="text-gray-600">Perfect entry point for automation</p>
+                <h3 className="text-h4 text-slate-900 mb-2">AI Receptionist</h3>
+                <p className="text-slate-600">Perfect entry point for automation</p>
               </div>
 
               <ul className="space-y-4 mb-8">
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-6 h-6 bg-teal-100 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-4 w-4 text-teal-600" />
+                  <div className="flex-shrink-0 w-6 h-6 bg-blue-50 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-4 w-4 text-blue-600" />
                   </div>
-                  <span className="ml-3 text-gray-700">24/7 call answering with natural conversations</span>
+                  <span className="ml-3 text-slate-700">24/7 call answering with natural conversations</span>
                 </li>
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-6 h-6 bg-teal-100 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-4 w-4 text-teal-600" />
+                  <div className="flex-shrink-0 w-6 h-6 bg-blue-50 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-4 w-4 text-blue-600" />
                   </div>
-                  <span className="ml-3 text-gray-700">Appointment scheduling & calendar sync</span>
+                  <span className="ml-3 text-slate-700">Appointment scheduling & calendar sync</span>
                 </li>
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-6 h-6 bg-teal-100 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-4 w-4 text-teal-600" />
+                  <div className="flex-shrink-0 w-6 h-6 bg-blue-50 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-4 w-4 text-blue-600" />
                   </div>
-                  <span className="ml-3 text-gray-700">Emergency call routing & escalation</span>
+                  <span className="ml-3 text-slate-700">Emergency call routing & escalation</span>
                 </li>
               </ul>
 
-              <div className="border-t border-gray-100 pt-6 mb-6">
+              <div className="border-t border-slate-200 pt-6 mb-6">
                 <div className="flex items-baseline gap-2">
-                  <span className="text-3xl font-bold text-gray-900">$200</span>
-                  <span className="text-gray-600">/month</span>
+                  <span className="text-3xl font-bold text-slate-900">$200</span>
+                  <span className="text-slate-600">/month</span>
                 </div>
-                <p className="text-sm text-gray-500 mt-1">48-hour setup</p>
+                <p className="text-sm text-slate-500 mt-1">48-hour setup</p>
               </div>
 
-              <Button href="/services/ai-receptionist" className="w-full bg-gradient-to-r from-teal-500 to-teal-600 hover:from-teal-600 hover:to-teal-700 text-white shadow-lg hover:shadow-xl transition-all group">
+              <Link href="/services/ai-receptionist" className="inline-flex items-center justify-center w-full px-6 py-3 bg-blue-600 text-white text-sm font-semibold rounded-lg hover:bg-blue-700 transition-all shadow-sm group">
                 Learn More
                 <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
-              </Button>
+              </Link>
             </div>
 
-            {/* Service Card 2 - Most Popular with enhanced styling */}
-            <div className="group relative bg-gradient-to-br from-teal-50 to-white rounded-2xl p-8 shadow-xl hover:shadow-2xl border-2 border-teal-500 transition-all duration-300 hover:-translate-y-2 overflow-hidden">
-              <div className="absolute top-0 right-0 bg-gradient-to-r from-teal-500 to-teal-600 text-white px-4 py-1.5 text-sm font-bold rounded-bl-xl shadow-lg">
-                MOST POPULAR
-              </div>
-
-              <div className="mb-6 mt-2">
-                <h3 className="text-2xl font-bold text-gray-900 mb-2">Lead Scoring</h3>
-                <p className="text-gray-600">Focus on high-value opportunities</p>
+            {/* Service Card 2 - Lead Scoring (Featured) */}
+            <div className="group relative bg-gradient-to-br from-blue-50 to-white border-2 border-blue-600 rounded-2xl p-8 hover:shadow-2xl hover:shadow-blue-600/20 hover:-translate-y-2 transition-all duration-300">
+              <div className="mb-6">
+                <div className="inline-block px-3 py-1 bg-blue-600 text-white text-xs font-semibold rounded-full mb-3">
+                  MOST POPULAR
+                </div>
+                <h3 className="text-h4 text-slate-900 mb-2">Lead Scoring</h3>
+                <p className="text-slate-600">Focus on high-value opportunities</p>
               </div>
 
               <ul className="space-y-4 mb-8">
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-6 h-6 bg-teal-500 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-4 w-4 text-white" />
+                  <div className="flex-shrink-0 w-6 h-6 bg-blue-100 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-4 w-4 text-blue-600" />
                   </div>
-                  <span className="ml-3 text-gray-700">Automatic lead qualification</span>
+                  <span className="ml-3 text-slate-700">Automatic lead qualification</span>
                 </li>
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-6 h-6 bg-teal-500 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-4 w-4 text-white" />
+                  <div className="flex-shrink-0 w-6 h-6 bg-blue-100 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-4 w-4 text-blue-600" />
                   </div>
-                  <span className="ml-3 text-gray-700">Smart routing to right team member</span>
+                  <span className="ml-3 text-slate-700">Smart routing to right team member</span>
                 </li>
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-6 h-6 bg-teal-500 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-4 w-4 text-white" />
+                  <div className="flex-shrink-0 w-6 h-6 bg-blue-100 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-4 w-4 text-blue-600" />
                   </div>
-                  <span className="ml-3 text-gray-700">Automated nurture sequences</span>
+                  <span className="ml-3 text-slate-700">Automated nurture sequences</span>
                 </li>
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-6 h-6 bg-teal-500 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-4 w-4 text-white" />
+                  <div className="flex-shrink-0 w-6 h-6 bg-blue-100 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-4 w-4 text-blue-600" />
                   </div>
-                  <span className="ml-3 text-gray-700">CRM integration</span>
+                  <span className="ml-3 text-slate-700">CRM integration</span>
                 </li>
               </ul>
 
-              <div className="border-t border-teal-200 pt-6 mb-6">
+              <div className="border-t border-slate-200 pt-6 mb-6">
                 <div className="flex items-baseline gap-2">
-                  <span className="text-3xl font-bold text-gray-900">$500-$1,500</span>
+                  <span className="text-3xl font-bold text-slate-900">$500-$1,500</span>
                 </div>
-                <p className="text-sm text-gray-600 mt-1">One-time setup, 3-5 days</p>
+                <p className="text-sm text-slate-600 mt-1">One-time setup, 3-5 days</p>
               </div>
 
-              <Button href="/services/lead-scoring" className="w-full bg-gradient-to-r from-teal-600 to-teal-700 hover:from-teal-700 hover:to-teal-800 text-white shadow-xl hover:shadow-2xl transition-all group">
+              <Link href="/services/lead-scoring" className="inline-flex items-center justify-center w-full px-6 py-3 bg-blue-600 text-white text-sm font-semibold rounded-lg hover:bg-blue-700 transition-all shadow-sm group">
                 See Examples
                 <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
-              </Button>
+              </Link>
             </div>
 
-            {/* Service Card 3 - Enterprise */}
-            <div className="group relative bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl border border-gray-200 transition-all duration-300 hover:-translate-y-1 overflow-hidden">
-              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-gray-700 to-gray-900"></div>
-
+            {/* Service Card 3 - Custom Automation */}
+            <div className="group bg-white border border-slate-200 rounded-2xl p-8 hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
               <div className="mb-6">
-                <h3 className="text-2xl font-bold text-gray-900 mb-2">Custom Automation</h3>
-                <p className="text-gray-600">Build exactly what you need</p>
+                <h3 className="text-h4 text-slate-900 mb-2">Custom Automation</h3>
+                <p className="text-slate-600">Build exactly what you need</p>
               </div>
 
               <ul className="space-y-4 mb-8">
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-6 h-6 bg-gray-100 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-4 w-4 text-gray-700" />
+                  <div className="flex-shrink-0 w-6 h-6 bg-blue-50 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-4 w-4 text-blue-600" />
                   </div>
-                  <span className="ml-3 text-gray-700">Full system integration</span>
+                  <span className="ml-3 text-slate-700">Full system integration</span>
                 </li>
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-6 h-6 bg-gray-100 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-4 w-4 text-gray-700" />
+                  <div className="flex-shrink-0 w-6 h-6 bg-blue-50 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-4 w-4 text-blue-600" />
                   </div>
-                  <span className="ml-3 text-gray-700">Industry-specific workflows</span>
+                  <span className="ml-3 text-slate-700">Industry-specific workflows</span>
                 </li>
                 <li className="flex items-start">
-                  <div className="flex-shrink-0 w-6 h-6 bg-gray-100 rounded-full flex items-center justify-center mt-0.5">
-                    <Check className="h-4 w-4 text-gray-700" />
+                  <div className="flex-shrink-0 w-6 h-6 bg-blue-50 rounded-full flex items-center justify-center mt-0.5">
+                    <Check className="h-4 w-4 text-blue-600" />
                   </div>
-                  <span className="ml-3 text-gray-700">Ongoing optimization</span>
+                  <span className="ml-3 text-slate-700">Ongoing optimization</span>
                 </li>
               </ul>
 
-              <div className="border-t border-gray-100 pt-6 mb-6">
+              <div className="border-t border-slate-200 pt-6 mb-6">
                 <div className="flex items-baseline gap-2">
-                  <span className="text-3xl font-bold text-gray-900">Custom</span>
+                  <span className="text-3xl font-bold text-slate-900">Custom</span>
                 </div>
-                <p className="text-sm text-gray-500 mt-1">Quote based on scope</p>
+                <p className="text-sm text-slate-500 mt-1">Quote based on scope</p>
               </div>
 
-              <Button href="/contact" className="w-full bg-gradient-to-r from-gray-800 to-gray-900 hover:from-gray-900 hover:to-black text-white shadow-lg hover:shadow-xl transition-all group">
+              <Link href="/contact" className="inline-flex items-center justify-center w-full px-6 py-3 bg-white text-blue-600 text-sm font-semibold rounded-lg border-2 border-blue-600 hover:bg-slate-50 transition-all shadow-sm group">
                 Book Consultation
                 <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
-              </Button>
+              </Link>
             </div>
           </div>
         </div>
       </section>
 
 
-      {/* ROI Calculator Section */}
-      <section id="calculator" className="py-24 px-4 sm:px-6 lg:px-8 bg-slate-900">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-4xl font-bold text-white mb-6">
-            Calculate Your ROI
+      {/* ROI Calculator Section - Enhanced with visual depth */}
+      <section id="calculator" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-slate-50 border-b border-slate-200">
+
+        <div className="relative max-w-4xl mx-auto text-center">
+          <div className="inline-block px-4 py-1.5 bg-green-50 border border-green-200 rounded-full text-sm font-medium text-green-700 mb-6">
+            Free ROI Analysis
+          </div>
+
+          <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-6">
+            Calculate Your <span className="text-blue-600">ROI</span>
           </h2>
-          <p className="text-xl text-slate-400 mb-12">
+          <p className="text-xl text-slate-600 mb-12 max-w-2xl mx-auto">
             See exactly how much revenue you're losing to missed calls and manual processes
           </p>
+
+          {/* Stats preview cards */}
+          <div className="grid md:grid-cols-3 gap-6 mb-12">
+            <div className="bg-white border border-slate-200 rounded-xl p-6 hover:shadow-lg transition-shadow">
+              <div className="text-3xl font-bold text-blue-600 mb-2">15-25 hrs</div>
+              <p className="text-sm text-slate-600">Saved per week</p>
+            </div>
+            <div className="bg-white border border-slate-200 rounded-xl p-6 hover:shadow-lg transition-shadow">
+              <div className="text-3xl font-bold text-green-600 mb-2">$15K+</div>
+              <p className="text-sm text-slate-600">Revenue recovered</p>
+            </div>
+            <div className="bg-white border border-slate-200 rounded-xl p-6 hover:shadow-lg transition-shadow">
+              <div className="text-3xl font-bold text-purple-600 mb-2">1-2 weeks</div>
+              <p className="text-sm text-slate-600">To full deployment</p>
+            </div>
+          </div>
+
           <a
             href="https://calendly.com/jasonriello-corereceptionai/30min"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block px-8 py-4 bg-blue-600 hover:bg-blue-500 text-white font-semibold rounded-lg transition-colors shadow-lg"
+            className="inline-flex items-center justify-center px-8 py-4 bg-blue-600 text-white text-lg font-semibold rounded-xl hover:bg-blue-700 transition-all hover:-translate-y-1 shadow-lg shadow-blue-600/30 hover:shadow-xl hover:shadow-blue-600/40 group"
           >
             Book Free ROI Analysis
+            <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
           </a>
         </div>
       </section>
 
-      {/* FAQ Section */}
-      <section id="faq" className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">
-            Frequently Asked Questions
-          </h2>
-          <div className="space-y-8">
-            <div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-3">
+      {/* FAQ Section - Enhanced with card layout */}
+      <section id="faq" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white border-b border-slate-200">
+
+        <div className="relative max-w-4xl mx-auto">
+          <div className="text-center mb-12">
+            <div className="inline-block px-4 py-1.5 bg-slate-100 border border-slate-200 rounded-full text-sm font-medium text-slate-700 mb-6">
+              Common Questions
+            </div>
+            <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+              Frequently Asked Questions
+            </h2>
+          </div>
+
+          <div className="space-y-4">
+            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg hover:border-blue-200 transition-all">
+              <h3 className="text-xl font-semibold text-slate-900 mb-3">
                 How quickly can you get our AI receptionist live?
               </h3>
-              <p className="text-gray-600 leading-relaxed">
+              <p className="text-slate-600 leading-relaxed">
                 Most AI receptionist implementations are live within 1-2 weeks. We start with a discovery call to understand your business, then build and test the system before going live.
               </p>
             </div>
-            <div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-3">
+
+            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg hover:border-blue-200 transition-all">
+              <h3 className="text-xl font-semibold text-slate-900 mb-3">
                 Do you work with businesses outside of HVAC, roofing, and plumbing?
               </h3>
-              <p className="text-gray-600 leading-relaxed">
+              <p className="text-slate-600 leading-relaxed">
                 Yes. While we specialize in service businesses, our automation solutions work for any business that handles customer calls, appointments, and follow-ups.
               </p>
             </div>
-            <div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-3">
+
+            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg hover:border-blue-200 transition-all">
+              <h3 className="text-xl font-semibold text-slate-900 mb-3">
                 What if the AI can't handle a complex question?
               </h3>
-              <p className="text-gray-600 leading-relaxed">
+              <p className="text-slate-600 leading-relaxed">
                 The AI is trained to recognize when it needs human help. It will politely transfer urgent or complex calls to your team, while handling routine questions and bookings automatically.
               </p>
             </div>
-            <div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-3">
+
+            <div className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg hover:border-blue-200 transition-all">
+              <h3 className="text-xl font-semibold text-slate-900 mb-3">
                 How does pricing work?
               </h3>
-              <p className="text-gray-600 leading-relaxed">
+              <p className="text-slate-600 leading-relaxed">
                 AI Receptionist starts at $1,000 setup + $200/month. Websites range from $1,000-$3,000. Custom automation is $5,000-$10,000 depending on scope. Every project starts with a free consultation.
               </p>
             </div>
@@ -381,122 +505,152 @@ export default function HomePage() {
         </div>
       </section>
 
-{/* Why CoreReceptionAI - Founder Section with Premium Design */}
-      <section id="about" className="relative px-4 py-20 sm:px-6 lg:px-8 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 overflow-hidden">
-        {/* Background Pattern */}
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff05_1px,transparent_1px),linear-gradient(to_bottom,#ffffff05_1px,transparent_1px)] bg-[size:4rem_4rem]"></div>
+      {/* Why CoreReceptionAI - Founder Section - Enhanced */}
+      <section id="about" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-slate-50 border-b border-slate-200">
 
         <div className="relative mx-auto max-w-5xl">
-          <div className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-3xl p-12 shadow-2xl">
-            <div className="text-center mb-8">
-              <h2 className="text-3xl font-bold text-white sm:text-4xl mb-4">
-                Built by a Founder Who Gets It
-              </h2>
-              <div className="w-24 h-1 bg-gradient-to-r from-teal-400 to-teal-600 mx-auto rounded-full"></div>
+          <div className="text-center mb-12">
+            <div className="inline-block px-4 py-1.5 bg-blue-50 border border-blue-200 rounded-full text-sm font-medium text-blue-700 mb-6">
+              The CoreReceptionAI Difference
             </div>
-
-            <div className="grid md:grid-cols-3 gap-8 mb-10">
-              <div className="text-center">
-                <div className="w-16 h-16 bg-gradient-to-br from-teal-400 to-teal-600 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-teal-500/30">
-                  <Shield className="h-8 w-8 text-white" />
-                </div>
-                <p className="text-lg text-gray-200 font-semibold">Every system personally built by Jason</p>
-              </div>
-
-              <div className="text-center">
-                <div className="w-16 h-16 bg-gradient-to-br from-teal-400 to-teal-600 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-teal-500/30">
-                  <Zap className="h-8 w-8 text-white" />
-                </div>
-                <p className="text-lg text-gray-200 font-semibold">No templates, no agencies, no guesswork</p>
-              </div>
-
-              <div className="text-center">
-                <div className="w-16 h-16 bg-gradient-to-br from-teal-400 to-teal-600 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-teal-500/30">
-                  <TrendingUp className="h-8 w-8 text-white" />
-                </div>
-                <p className="text-lg text-gray-200 font-semibold">Your business is unique—your AI should be too</p>
-              </div>
-            </div>
-
-            <div className="text-center">
-              <Button
-                href="/about"
-                size="lg"
-                variant="outline"
-                className="backdrop-blur-xl bg-white/10 border-2 border-white/20 text-white hover:bg-white/20 hover:border-white/30 px-8 py-6 text-lg font-semibold rounded-xl shadow-xl transition-all"
-              >
-                Meet Jason
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Button>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Honest Social Proof - Modern Stats Grid */}
-      <section id="process" className="px-4 py-20 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-7xl">
-          <div className="grid gap-8 md:grid-cols-3">
-            <div className="group relative bg-gradient-to-br from-teal-50 to-white rounded-2xl p-8 border-2 border-teal-100 shadow-lg hover:shadow-xl transition-all hover:-translate-y-1">
-              <div className="flex flex-col items-center text-center">
-                <div className="text-5xl font-bold bg-gradient-to-r from-teal-600 to-teal-500 bg-clip-text text-transparent mb-3">
-                  1-2 weeks
-                </div>
-                <p className="text-xl font-semibold text-gray-900">Fast Implementation</p>
-                <p className="mt-2 text-sm text-gray-600">Most projects delivered quickly</p>
-              </div>
-            </div>
-
-            <div className="group relative bg-gradient-to-br from-blue-50 to-white rounded-2xl p-8 border-2 border-blue-100 shadow-lg hover:shadow-xl transition-all hover:-translate-y-1">
-              <div className="flex flex-col items-center text-center">
-                <div className="text-5xl font-bold bg-gradient-to-r from-blue-600 to-blue-500 bg-clip-text text-transparent mb-3">
-                  Direct
-                </div>
-                <p className="text-xl font-semibold text-gray-900">Founder Access</p>
-                <p className="mt-2 text-sm text-gray-600">Work directly with Jason</p>
-              </div>
-            </div>
-
-            <div className="group relative bg-gradient-to-br from-purple-50 to-white rounded-2xl p-8 border-2 border-purple-100 shadow-lg hover:shadow-xl transition-all hover:-translate-y-1">
-              <div className="flex flex-col items-center text-center">
-                <div className="text-5xl font-bold bg-gradient-to-r from-purple-600 to-purple-500 bg-clip-text text-transparent mb-3">
-                  Industry
-                </div>
-                <p className="text-xl font-semibold text-gray-900">Specific Solutions</p>
-                <p className="mt-2 text-sm text-gray-600">Built for your business</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Final CTA - Premium Dark Section with Glass Morphism */}
-      <section id="contact" className="relative px-4 py-24 sm:px-6 lg:px-8 bg-gradient-to-br from-[#0A1628] via-[#0F1F3D] to-[#0A1628] overflow-hidden">
-        {/* Background Effects */}
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-teal-900/20 via-transparent to-transparent"></div>
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#14b8a608_1px,transparent_1px),linear-gradient(to_bottom,#14b8a608_1px,transparent_1px)] bg-[size:4rem_4rem]"></div>
-
-        <div className="relative mx-auto max-w-4xl">
-          <div className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-3xl p-12 shadow-2xl text-center">
-            <h2 className="text-4xl font-bold text-white sm:text-5xl mb-6">
-              Ready to Scale Without Hiring?
+            <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+              Built by a Founder <span className="text-blue-600">Who Gets It</span>
             </h2>
-            <p className="text-xl text-gray-300 mb-10 max-w-2xl mx-auto leading-relaxed">
-              Book a 30-minute strategy call to see exactly how AI can transform your operations
-            </p>
+          </div>
 
-            <Button
-              href="https://calendly.com/jasonriello-corereceptionai/30min"
-              size="lg"
-              className="group relative bg-gradient-to-r from-teal-500 via-teal-600 to-teal-500 hover:from-teal-600 hover:via-teal-700 hover:to-teal-600 text-white px-12 py-7 text-xl font-bold rounded-xl shadow-2xl hover:shadow-teal-500/50 transition-all duration-300 hover:scale-105"
-            >
-              Book Your Free Call
-              <ArrowRight className="ml-3 h-6 w-6 group-hover:translate-x-2 transition-transform" />
-            </Button>
+          <div className="grid md:grid-cols-3 gap-6 mb-10">
+            <div className="bg-white border border-slate-200 rounded-xl p-8 text-center hover:shadow-lg hover:-translate-y-1 transition-all">
+              <div className="w-14 h-14 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-blue-600/30">
+                <Shield className="h-7 w-7 text-white" />
+              </div>
+              <p className="text-base text-slate-700 font-semibold">Every system personally built by Jason</p>
+            </div>
 
-            <p className="mt-8 text-sm text-gray-400">
-              No sales pitch. Just a real conversation about your business.
-            </p>
+            <div className="bg-white border border-slate-200 rounded-xl p-8 text-center hover:shadow-lg hover:-translate-y-1 transition-all">
+              <div className="w-14 h-14 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-blue-600/30">
+                <Zap className="h-7 w-7 text-white" />
+              </div>
+              <p className="text-base text-slate-700 font-semibold">No templates, no agencies, no guesswork</p>
+            </div>
+
+            <div className="bg-white border border-slate-200 rounded-xl p-8 text-center hover:shadow-lg hover:-translate-y-1 transition-all">
+              <div className="w-14 h-14 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-blue-600/30">
+                <TrendingUp className="h-7 w-7 text-white" />
+              </div>
+              <p className="text-base text-slate-700 font-semibold">Your business is unique—your AI should be too</p>
+            </div>
+          </div>
+
+          <div className="text-center">
+            <Link href="/about" className="inline-flex items-center justify-center px-8 py-3 bg-white text-blue-600 text-base font-semibold rounded-lg border-2 border-blue-600 hover:bg-slate-50 transition-all shadow-sm group">
+              Meet Jason
+              <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* How It Works - Process/Stats - Enhanced */}
+      <section id="process" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white border-b border-slate-200">
+
+        <div className="relative mx-auto max-w-7xl">
+          <div className="text-center mb-12">
+            <div className="inline-block px-4 py-1.5 bg-blue-50 border border-blue-200 rounded-full text-sm font-medium text-blue-700 mb-6">
+              Why Choose Us
+            </div>
+            <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+              The CoreReceptionAI <span className="text-blue-600">Advantage</span>
+            </h2>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-3">
+            <div className="group bg-white border-2 border-blue-600 rounded-2xl p-8 hover:shadow-2xl hover:shadow-blue-600/20 hover:-translate-y-1 transition-all text-center">
+              <div className="text-6xl font-bold bg-gradient-to-r from-blue-600 to-blue-500 bg-clip-text text-transparent mb-4">
+                1-2 weeks
+              </div>
+              <p className="text-xl font-semibold text-slate-900 mb-2">Fast Implementation</p>
+              <p className="text-sm text-slate-600">Most projects delivered quickly</p>
+            </div>
+
+            <div className="group bg-white border-2 border-blue-600 rounded-2xl p-8 hover:shadow-2xl hover:shadow-blue-600/20 hover:-translate-y-1 transition-all text-center">
+              <div className="text-6xl font-bold bg-gradient-to-r from-blue-600 to-blue-500 bg-clip-text text-transparent mb-4">
+                Direct
+              </div>
+              <p className="text-xl font-semibold text-slate-900 mb-2">Founder Access</p>
+              <p className="text-sm text-slate-600">Work directly with Jason</p>
+            </div>
+
+            <div className="group bg-white border-2 border-blue-600 rounded-2xl p-8 hover:shadow-2xl hover:shadow-blue-600/20 hover:-translate-y-1 transition-all text-center">
+              <div className="text-6xl font-bold bg-gradient-to-r from-blue-600 to-blue-500 bg-clip-text text-transparent mb-4">
+                Industry
+              </div>
+              <p className="text-xl font-semibold text-slate-900 mb-2">Specific Solutions</p>
+              <p className="text-sm text-slate-600">Built for your business</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Final CTA - Enhanced with dramatic visual impact */}
+      <section id="contact" className="relative py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 overflow-hidden">
+        {/* Animated gradient orbs */}
+        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-purple-600/20 rounded-full blur-3xl"></div>
+
+        {/* Grid pattern overlay */}
+        <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff08_1px,transparent_1px),linear-gradient(to_bottom,#ffffff08_1px,transparent_1px)] bg-[size:64px_64px]"></div>
+
+        <div className="relative mx-auto max-w-4xl text-center">
+          <div className="inline-flex items-center gap-2 px-4 py-2 bg-blue-500/10 border border-blue-500/30 rounded-full text-sm font-medium text-blue-400 mb-8">
+            <span className="relative flex h-2 w-2">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+            </span>
+            Limited Availability
+          </div>
+
+          <h2 className="text-5xl md:text-6xl font-bold text-white mb-6 leading-tight">
+            Ready to Scale <span className="bg-gradient-to-r from-blue-400 via-blue-300 to-blue-400 bg-clip-text text-transparent">Without Hiring?</span>
+          </h2>
+
+          <p className="text-xl text-slate-300 mb-10 max-w-2xl mx-auto leading-relaxed">
+            Book a 30-minute strategy call to see exactly how AI can transform your operations
+          </p>
+
+          <a
+            href="https://calendly.com/jasonriello-corereceptionai/30min"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center px-10 py-5 bg-gradient-to-r from-blue-600 to-blue-500 text-white text-lg font-semibold rounded-xl hover:from-blue-500 hover:to-blue-400 transition-all hover:-translate-y-1 shadow-2xl shadow-blue-600/50 hover:shadow-blue-500/60 group"
+          >
+            Book Your Free Call
+            <ArrowRight className="ml-3 h-6 w-6 group-hover:translate-x-1 transition-transform" />
+          </a>
+
+          <p className="mt-8 text-sm text-slate-400">
+            No sales pitch. Just a real conversation about your business.
+          </p>
+
+          {/* Trust indicators */}
+          <div className="flex flex-wrap items-center justify-center gap-6 mt-12 text-xs text-slate-400">
+            <div className="flex items-center gap-1.5">
+              <div className="w-4 h-4 bg-slate-700 rounded-full flex items-center justify-center">
+                <Check className="h-2.5 w-2.5 text-slate-300" />
+              </div>
+              <span>30-minute free consultation</span>
+            </div>
+            <div className="flex items-center gap-1.5">
+              <div className="w-4 h-4 bg-slate-700 rounded-full flex items-center justify-center">
+                <Check className="h-2.5 w-2.5 text-slate-300" />
+              </div>
+              <span>Custom ROI analysis included</span>
+            </div>
+            <div className="flex items-center gap-1.5">
+              <div className="w-4 h-4 bg-slate-700 rounded-full flex items-center justify-center">
+                <Check className="h-2.5 w-2.5 text-slate-300" />
+              </div>
+              <span>No commitment required</span>
+            </div>
           </div>
         </div>
       </section>
