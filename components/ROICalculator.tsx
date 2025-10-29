@@ -233,8 +233,6 @@ export default function ROICalculator({ onBookCall }: ROICalculatorProps = {}) {
                 <p className="text-xs text-slate-500 mt-1">Most service sites: 1-3%</p>
               </div>
             </div>
-              </div>
-            </div>
           </div>
 
           {/* Right Side - Results */}
