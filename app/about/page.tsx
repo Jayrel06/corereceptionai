@@ -4,31 +4,12 @@ import Button from '@/components/ui/Button';
 export default function AboutPage() {
   return (
     <div className="min-h-screen">
-      {/* Hero Section - Animated */}
-      <section className="relative min-h-[40vh] flex items-center justify-center overflow-hidden" style={{ backgroundColor: '#0f172a' }}>
-        {/* Background Pattern */}
-        <div className="absolute inset-0 opacity-[0.03]">
-          <div className="absolute inset-0" style={{
-            backgroundImage: 'radial-gradient(circle at 2px 2px, rgb(180, 144, 82) 1px, transparent 0)',
-            backgroundSize: '32px 32px'
-          }} />
-        </div>
-
-        {/* Animated gradient orbs */}
-        <div className="absolute top-20 left-20 w-96 h-96 rounded-full blur-3xl animate-float" style={{ backgroundColor: 'rgba(212, 175, 55, 0.05)' }} />
-        <div className="absolute bottom-20 right-20 w-96 h-96 rounded-full blur-3xl animate-float-delayed" style={{ backgroundColor: 'rgba(212, 175, 55, 0.05)' }} />
-
-        {/* Content */}
-        <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
-          <div className="inline-block mb-4 animate-fade-in">
-            <span className="text-sm font-medium tracking-wider uppercase" style={{ color: '#D4AF37' }}>
-              AI operations consulting for service businesses
-            </span>
-          </div>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 animate-fade-in-delay-1">
-            Built by a founder who spent 2 years automating his own business,{' '}
-            <span style={{ color: '#D4AF37' }}>now helping others do the same.</span>
-          </h1>
+      {/* Hero - Minimal */}
+      <section className="py-16" style={{ backgroundColor: '#0f172a' }}>
+        <div className="max-w-4xl mx-auto px-6 text-center">
+          <p className="text-sm font-medium tracking-wider uppercase" style={{ color: '#D4AF37' }}>
+            About CoreReceptionAI
+          </p>
         </div>
       </section>
 

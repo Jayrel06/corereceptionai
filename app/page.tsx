@@ -30,7 +30,7 @@ export default function HomePage() {
 
             {/* Subheadline - 20px, max 48ch */}
             <p className="mx-auto mt-8 max-w-[48ch] text-xl text-slate-600 leading-relaxed animate-fade-in-delay-2">
-              AI-powered receptionist + custom automation built specifically for your roofing, HVAC, or service business.
+              AI-powered receptionist + custom automation built to handle calls, scheduling, and follow-ups automatically.
             </p>
 
             {/* Secondary value prop with icons */}
@@ -39,19 +39,19 @@ export default function HomePage() {
                 <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center">
                   <Check className="h-3 w-3 text-green-600" />
                 </div>
-                <span className="font-medium">15-25 hrs saved/week</span>
+                <span className="font-medium">Automated call handling</span>
               </div>
               <div className="flex items-center gap-2">
                 <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center">
                   <Check className="h-3 w-3 text-green-600" />
                 </div>
-                <span className="font-medium">Never miss a customer</span>
+                <span className="font-medium">24/7 availability</span>
               </div>
               <div className="flex items-center gap-2">
                 <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center">
                   <Check className="h-3 w-3 text-green-600" />
                 </div>
-                <span className="font-medium">1-2 week setup</span>
+                <span className="font-medium">Fast 1-2 week setup</span>
               </div>
             </div>
 
@@ -99,86 +99,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-
-      {/* Problem Statement Section - Enhanced with Visual Hierarchy */}
-      <section className="relative py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-bg-secondary border-b border-slate-200 pattern-dots">
-        <div className="relative mx-auto max-w-7xl">
-          <div className="text-center mb-16">
-            <div className="badge badge-outline mb-6 text-error border-error-light bg-error-light">
-              The Hidden Cost
-            </div>
-            <h2 className="text-h1 text-text-primary mb-4">
-              Your Business Is Losing Revenue<br className="hidden sm:block" /> <span className="text-error">Right Now</span>
-            </h2>
-            <p className="text-body-lg text-text-tertiary max-w-2xl mx-auto">
-              Every missed call, delayed follow-up, and manual task is costing you money
-            </p>
-          </div>
-
-          <div className="grid gap-8 md:grid-cols-3">
-            {/* Problem Card 1 */}
-            <div className="group bg-white border-2 border-slate-200 rounded-2xl p-8 hover:border-error hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1 hover-lift">
-              <div className="flex items-center justify-center w-14 h-14 bg-error-light rounded-xl mb-6 group-hover:scale-110 transition-transform duration-300">
-                <Phone className="h-7 w-7 text-error" />
-              </div>
-              <div className="space-y-3">
-                <div className="text-display text-text-primary leading-none">
-                  68%
-                </div>
-                <p className="text-h4 text-text-primary">
-                  of calls go to voicemail
-                </p>
-                <div className="pt-4 border-t border-slate-200">
-                  <p className="text-error font-semibold text-body">
-                    $15K-$35K lost revenue/year
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            {/* Problem Card 2 */}
-            <div className="group bg-white border-2 border-slate-200 rounded-2xl p-8 hover:border-warning hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1 hover-lift">
-              <div className="flex items-center justify-center w-14 h-14 bg-warning-light rounded-xl mb-6 group-hover:scale-110 transition-transform duration-300">
-                <Clock className="h-7 w-7 text-warning" />
-              </div>
-              <div className="space-y-3">
-                <div className="text-display text-text-primary leading-none">
-                  15-25
-                </div>
-                <p className="text-h4 text-text-primary">
-                  hours/week on admin tasks
-                </p>
-                <div className="pt-4 border-t border-slate-200">
-                  <p className="text-warning font-semibold text-body">
-                    Time not spent growing business
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            {/* Problem Card 3 */}
-            <div className="group bg-white border-2 border-slate-200 rounded-2xl p-8 hover:border-warning hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1 hover-lift">
-              <div className="flex items-center justify-center w-14 h-14 bg-warning-light rounded-xl mb-6 group-hover:scale-110 transition-transform duration-300">
-                <Users className="h-7 w-7 text-warning" />
-              </div>
-              <div className="space-y-3">
-                <div className="text-display text-text-primary leading-none">
-                  Lost
-                </div>
-                <p className="text-h4 text-text-primary">
-                  Inconsistent follow-up
-                </p>
-                <div className="pt-4 border-t border-slate-200">
-                  <p className="text-warning font-semibold text-body">
-                    Customers go to competitors
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
 
 
       <section id="services" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-slate-50 border-b border-slate-200">
@@ -468,7 +388,8 @@ export default function HomePage() {
       </section>
 
       {/* How It Works - Process/Stats - Enhanced */}
-      <section id="process" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white border-b border-slate-200 pattern-noise">
+      <section id="how-it-works" className="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white border-b border-slate-200 pattern-noise">
+      {/* Also accessible via id="how-it-works" */}
 
         <div className="relative mx-auto max-w-7xl">
           <div className="text-center mb-12">
@@ -499,10 +420,10 @@ export default function HomePage() {
 
             <div className="group bg-white border-2 border-gold rounded-2xl p-8 hover:shadow-2xl hover:shadow-glow hover:-translate-y-1 transition-all text-center animate-fade-in-delay-3 hover-border-glow">
               <div className="text-6xl font-bold gradient-text mb-4">
-                Industry
+                Custom
               </div>
-              <p className="text-xl font-semibold text-slate-900 mb-2">Specific Solutions</p>
-              <p className="text-sm text-slate-600">Built for your business</p>
+              <p className="text-xl font-semibold text-slate-900 mb-2">Tailored Solutions</p>
+              <p className="text-sm text-slate-600">Every workflow customized for how you actually work</p>
             </div>
           </div>
         </div>
