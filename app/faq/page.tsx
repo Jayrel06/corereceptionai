@@ -1,6 +1,6 @@
 'use client';
 import { useState } from 'react';
-import { ChevronDown } from 'lucide-react';
+import { ChevronDown, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 
 export default function FAQPage() {
@@ -42,14 +42,19 @@ export default function FAQPage() {
   ];
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
       {/* Hero Section - Thin Navy Stripe */}
-      <section className="bg-gradient-to-r from-[#0A1628] to-[#1a2942] py-8">
-        <div className="container mx-auto px-4">
-          <h1 className="text-3xl font-bold text-white text-center">
+      <section className="py-16" style={{ backgroundColor: '#0f172a' }}>
+        <div className="max-w-4xl mx-auto px-6 text-center">
+          <div className="inline-block mb-4">
+            <span className="text-sm font-medium tracking-wider uppercase" style={{ color: '#D4AF37' }}>
+              Support
+            </span>
+          </div>
+          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
             Frequently Asked Questions
           </h1>
-          <p className="text-white/80 text-center mt-2 max-w-2xl mx-auto">
+          <p className="text-xl text-gray-300">
             Everything you need to know about working with CoreReceptionAI
           </p>
         </div>
@@ -57,14 +62,16 @@ export default function FAQPage() {
 
 
       {/* FAQ Accordion */}
-      <section className="px-4 py-20 sm:px-6 lg:px-8 bg-gradient-to-b from-slate-50 to-white">
+      <section className="py-20">
         <div className="max-w-4xl mx-auto">
           <div className="space-y-12">
             {faqs.map((section, sIndex) => (
               <div key={sIndex}>
-                <h2 className="text-2xl font-bold mb-6 text-slate-900">
-                  {section.category}
-                </h2>
+                <div className="mb-6 pb-4" style={{ borderBottom: '2px solid #D4AF37' }}>
+                  <h2 className="text-2xl md:text-3xl font-bold" style={{ color: '#0f172a' }}>
+                    {section.category}
+                  </h2>
+                </div>
                 <div className="space-y-4">
                   {section.questions.map((faq, qIndex) => {
                     const index = `${sIndex}-${qIndex}`;
@@ -91,8 +98,8 @@ export default function FAQPage() {
                             isOpen ? 'max-h-96 opacity-100 mt-2' : 'max-h-0 opacity-0'
                           }`}
                         >
-                          <div className="p-6 bg-slate-50 rounded-xl border-2 border-slate-200">
-                            <p className="text-slate-700 leading-relaxed">{faq.a}</p>
+                          <div className="p-6 bg-gradient-to-br from-gray-50 to-white rounded-b-xl border-2 border-t-0 border-gray-200 mt-[-8px]">
+                            <p className="text-gray-700 text-base leading-relaxed">{faq.a}</p>
                           </div>
                         </div>
                       </div>
