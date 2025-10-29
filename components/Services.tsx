@@ -110,7 +110,7 @@ export default function Services({ onBookCall }: ServicesProps) {
               >
                 {service.popular && (
                   <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 px-4 py-1.5 bg-gradient-to-r from-teal-500 to-emerald-500 text-white text-xs font-bold rounded-full shadow-lg flex items-center gap-1">
-                    <span className="text-lg">✦</span> MOST POPULAR
+                    <span className="text-lg"></span> MOST POPULAR
                   </div>
                 )}
 

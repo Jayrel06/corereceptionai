@@ -44,11 +44,11 @@ export default function ContactPage() {
                 <span>30 minutes</span>
               </div>
               <div className="flex items-center gap-3" style={{ color: 'var(--gray-dark)' }}>
-                <span>✓</span>
+                <span></span>
                 <span>No pressure, just a conversation</span>
               </div>
               <div className="flex items-center gap-3" style={{ color: 'var(--gray-dark)' }}>
-                <span>✓</span>
+                <span></span>
                 <span>Usually respond within 24 hours</span>
               </div>
             </div>
@@ -92,11 +92,11 @@ export default function ContactPage() {
                 </a>
               </div>
               <div className="flex items-center gap-3" style={{ color: 'var(--gray-dark)' }}>
-                <span>✓</span>
+                <span></span>
                 <span>Include a brief description of what you need</span>
               </div>
               <div className="flex items-center gap-3" style={{ color: 'var(--gray-dark)' }}>
-                <span>✓</span>
+                <span></span>
                 <span>I will respond within 2-4 hours</span>
               </div>
             </div>

@@ -412,7 +412,7 @@ export default function AnalyticsDashboard() {
                 <span>Export to JSON</span>
               </button>
               <p className="text-xs text-slate-500 text-center">
-                {summary.totalEvents} events • {(new Blob([exportToJSON()]).size / 1024).toFixed(1)} KB
+                {summary.totalEvents} events  {(new Blob([exportToJSON()]).size / 1024).toFixed(1)} KB
               </p>
             </div>
           </div>

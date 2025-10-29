@@ -331,7 +331,7 @@ function TestResultCard({
             </div>
             <p className="text-xs text-slate-500 mt-1">
               {summary.confidence >= 95
-                ? '✓ High confidence'
+                ? ' High confidence'
                 : summary.confidence >= 80
                   ? 'WARNING: Moderate confidence'
                   : '○ Low confidence'}
@@ -354,7 +354,7 @@ function TestResultCard({
             <p className="text-xs text-slate-500 mt-1">
               {summary.sampleSizeNeeded > 0
                 ? `Need ${summary.sampleSizeNeeded} more conversions`
-                : '✓ Sample size reached'}
+                : ' Sample size reached'}
             </p>
           </div>
         </div>

@@ -165,9 +165,9 @@ The A/B testing framework uses a **z-test for proportions** to determine statist
 
 | Confidence | Badge | Action |
 |------------|-------|--------|
-| ≥ 95% | 🟢 **Winner!** | Implement winning variant |
-| 80-94% | 🟡 **Trending** | Continue test, need more data |
-| < 80% | ⚪ **Need Data** | Keep running test |
+| ≥ 95% |  **Winner!** | Implement winning variant |
+| 80-94% |  **Trending** | Continue test, need more data |
+| < 80% |  **Need Data** | Keep running test |
 
 ---
 

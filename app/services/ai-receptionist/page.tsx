@@ -131,13 +131,13 @@ export default function AIReceptionistPage() {
             </p>
             <div className="space-y-2 mb-8 text-left">
               <p className="text-sm" style={{ color: 'var(--gray-dark)' }}>
-                ✓ Setup included (48-hour turnaround)
+                 Setup included (48-hour turnaround)
               </p>
               <p className="text-sm" style={{ color: 'var(--gray-dark)' }}>
-                ✓ No long-term contract
+                 No long-term contract
               </p>
               <p className="text-sm" style={{ color: 'var(--gray-dark)' }}>
-                ✓ Cancel anytime
+                 Cancel anytime
               </p>
             </div>
             <Button href="/contact" size="lg" className="w-full">

@@ -4,122 +4,137 @@ import { useState, useEffect } from 'react'
 import Link from 'next/link'
 
 export default function Navigation() {
-  const [isScrolled, setIsScrolled] = useState(false)
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
+  const [scrolled, setScrolled] = useState(false)
+  const [mobileOpen, setMobileOpen] = useState(false)
 
   useEffect(() => {
-    const handleScroll = () => setIsScrolled(window.scrollY > 10)
-    window.addEventListener('scroll', handleScroll)
+    const handleScroll = () => setScrolled(window.scrollY > 20)
+    window.addEventListener('scroll', handleScroll, { passive: true })
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
-  const scrollToSection = (e: React.MouseEvent, href: string) => {
-    if (href.startsWith('#')) {
-      e.preventDefault()
-      const element = document.querySelector(href)
-      if (element) {
-        const offset = 64
-        const elementPosition = element.getBoundingClientRect().top
-        const offsetPosition = elementPosition + window.pageYOffset - offset
+  const smoothScroll = (e: React.MouseEvent<HTMLAnchorElement>, target: string) => {
+    e.preventDefault()
+    const element = document.querySelector(target)
+    if (!element) return
 
-        window.scrollTo({
-          top: offsetPosition,
-          behavior: 'smooth'
-        })
-        setIsMobileMenuOpen(false)
-      }
-    }
+    const navHeight = 80
+    const elementTop = element.getBoundingClientRect().top + window.pageYOffset
+
+    window.scrollTo({
+      top: elementTop - navHeight,
+      behavior: 'smooth'
+    })
+    setMobileOpen(false)
   }
 
-  const navItems = [
+  const navLinks = [
     { label: 'Home', href: '#home' },
     { label: 'Services', href: '#services' },
     { label: 'How It Works', href: '#process' },
     { label: 'ROI Calculator', href: '#calculator' },
     { label: 'FAQ', href: '#faq' },
-    { label: 'Contact', href: 'mailto:jason@corereceptionai.com' }
+    { label: 'About', href: '#about' },
+    { label: 'Contact', href: '#contact' },
   ]
 
   return (
-    <nav
+    <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? 'shadow-lg' : ''
+        scrolled
+          ? 'bg-slate-950/95 backdrop-blur-xl border-b border-slate-800/50 shadow-2xl'
+          : 'bg-slate-950/80 backdrop-blur-sm'
       }`}
-      style={{
-        background: 'linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(30, 41, 59, 0.95))',
-        backdropFilter: 'blur(12px)',
-        borderBottom: '1px solid rgba(148, 163, 184, 0.1)'
-      }}
     >
-      <div className="container mx-auto px-4">
-        <div className="flex items-center justify-between h-16">
-          <Link href="/" className="text-xl font-bold text-white">
+      <nav className="max-w-7xl mx-auto px-6 lg:px-8">
+        <div className="flex items-center justify-between h-20">
+          {/* Logo */}
+          <Link
+            href="/"
+            onClick={(e) => smoothScroll(e, '#home')}
+            className="text-xl font-semibold tracking-tight text-white hover:text-blue-400 transition-colors cursor-pointer"
+          >
             CoreReceptionAI
           </Link>
 
-          <div className="hidden md:flex items-center space-x-8">
-            {navItems.map((item) => (
+          {/* Desktop Full Navigation Menu */}
+          <div className="hidden lg:flex items-center gap-1">
+            {navLinks.map((link) => (
               <a
-                key={item.href}
-                href={item.href}
-                onClick={(e) => scrollToSection(e, item.href)}
-                className="text-gray-300 hover:text-white transition-colors"
+                key={link.href}
+                href={link.href}
+                onClick={(e) => smoothScroll(e, link.href)}
+                className="px-4 py-2 text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800/50 rounded-lg transition-all"
               >
-                {item.label}
+                {link.label}
               </a>
             ))}
+          </div>
+
+          {/* CTA Button */}
+          <div className="hidden lg:block">
             <a
               href="https://calendly.com/jasonriello-corereceptionai/30min"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-6 py-2 rounded-lg font-semibold text-white transition-all hover:scale-105"
-              style={{ background: 'linear-gradient(135deg, #3b82f6, #8b5cf6)' }}
+              className="px-6 py-2.5 bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold rounded-lg transition-colors shadow-lg shadow-blue-600/20"
             >
               Book Strategy Call
             </a>
           </div>
 
+          {/* Mobile Menu Button */}
           <button
-            className="md:hidden text-white"
-            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+            onClick={() => setMobileOpen(!mobileOpen)}
+            className="lg:hidden p-2 text-slate-400 hover:text-white transition-colors"
             aria-label="Toggle menu"
           >
-            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              {isMobileMenuOpen ? (
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+            <svg
+              className="w-6 h-6"
+              fill="none"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              strokeWidth="2"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              {mobileOpen ? (
+                <path d="M6 18L18 6M6 6l12 12" />
               ) : (
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+                <path d="M4 6h16M4 12h16M4 18h16" />
               )}
             </svg>
           </button>
         </div>
-      </div>
+      </nav>
 
-      {isMobileMenuOpen && (
-        <div className="md:hidden bg-slate-900 border-t border-slate-800">
-          <div className="px-4 py-4 space-y-3">
-            {navItems.map((item) => (
+      {/* Mobile Full Menu */}
+      {mobileOpen && (
+        <div className="lg:hidden border-t border-slate-800/50 bg-slate-950/98 backdrop-blur-xl">
+          <div className="px-6 py-6 space-y-1 max-w-7xl mx-auto">
+            {navLinks.map((link) => (
               <a
-                key={item.href}
-                href={item.href}
-                onClick={(e) => scrollToSection(e, item.href)}
-                className="block py-2 text-gray-300 hover:text-white"
+                key={link.href}
+                href={link.href}
+                onClick={(e) => smoothScroll(e, link.href)}
+                className="block px-4 py-3 text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800/50 rounded-lg transition-all"
               >
-                {item.label}
+                {link.label}
               </a>
             ))}
-            <a
-              href="https://calendly.com/jasonriello-corereceptionai/30min"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block w-full px-6 py-3 text-center rounded-lg font-semibold text-white"
-              style={{ background: 'linear-gradient(135deg, #3b82f6, #8b5cf6)' }}
-            >
-              Book Strategy Call
-            </a>
+            <div className="pt-4">
+              <a
+                href="https://calendly.com/jasonriello-corereceptionai/30min"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block w-full px-6 py-3 text-center text-sm font-semibold bg-blue-600 hover:bg-blue-500 text-white rounded-lg transition-colors"
+              >
+                Book Strategy Call
+              </a>
+            </div>
           </div>
         </div>
       )}
-    </nav>
+    </header>
   )
 }

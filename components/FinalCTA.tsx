@@ -208,7 +208,7 @@ export default function FinalCTA({ onBookCall }: FinalCTAProps) {
                   </div>
                   <p className="text-xs text-slate-500 mt-2 flex items-center gap-1">
                     <Lock className="w-3 h-3" aria-hidden="true" />
-                    Takes 2 minutes • Your info stays private
+                    Takes 2 minutes  Your info stays private
                   </p>
                 </div>
 
